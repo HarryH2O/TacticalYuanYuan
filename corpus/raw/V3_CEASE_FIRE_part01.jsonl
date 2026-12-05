@@ -1,0 +1,40 @@
+{"user": "别打了先停一下", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "停下别开枪了", "reply": "收枪", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血9 弹8] 先别开火啦", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "先别打了呀", "reply": "停手了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "停火停火啊", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "快停手别打了", "reply": "停手了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "别射击了啊", "reply": "停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "收枪别打了", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血75 弹5] 先停一停别打", "reply": "停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "别再开枪了呗", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "停一下别开枪", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血7 弹20] 把枪放下别打", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血10 弹15] 别打了我说", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "住手别开枪", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "停火啊队友", "reply": "收枪不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "别扣扳机了呀", "reply": "收枪不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "先别开枪嘛", "reply": "收了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "停止射击吧", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血30 弹30] 别打了听见没", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血75 弹10] 快别打了呢", "reply": "收枪", "intent": "CEASE_FIRE", "slots": []}
+{"user": "枪先停一停", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "别打了快停枪", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "收手别打啦", "reply": "收枪不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血20 弹0] 先停火再说", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "别开枪了好不好", "reply": "收了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血88 弹0] 停止开火呀", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血35 弹25] 你先别打了呗", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "停停停别开枪", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "别再射击了啊", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "先收枪停一下", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "别打了我求你", "reply": "停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "停火别打了呀", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "别开枪先停手", "reply": "停火", "intent": "CEASE_FIRE", "slots": []}
+{"user": "把枪收起来别打", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "别扣了先停", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血20 弹10] 先别打等一下", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "停手别开火啦", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "别打了我叫停", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "收枪别开火了", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "快停火呀队友", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}

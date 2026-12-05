@@ -1,0 +1,100 @@
+{"user": "往前压，别停", "reply": "我上了", "intent": "PUSH", "slots": []}
+{"user": "冲一波，跟上", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "直接推过去", "reply": "往前走", "intent": "PUSH", "slots": []}
+{"user": "上，别怂", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "一起往前走", "reply": "压过去", "intent": "PUSH", "slots": []}
+{"user": "压上去啊", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "快冲", "reply": "走，别停", "intent": "PUSH", "slots": []}
+{"user": "往前顶", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "推他一波", "reply": "我在前面", "intent": "PUSH", "slots": []}
+{"user": "上上上，快", "reply": "跟上我", "intent": "PUSH", "slots": []}
+{"user": "从高台压上去", "reply": "别掉队", "intent": "PUSH", "slots": ["地点高台"]}
+{"user": "门口直接冲", "reply": "有人我就打", "intent": "PUSH", "slots": ["地点门口"]}
+{"user": "走楼梯，往上推", "reply": "我看住了", "intent": "PUSH", "slots": ["地点楼梯"]}
+{"user": "低地那边压过去", "reply": "打不过就退", "intent": "PUSH", "slots": ["地点低地"]}
+{"user": "房顶上往前走", "reply": "血够我就上", "intent": "PUSH", "slots": ["地点房顶"]}
+{"user": "从洞口冲进去", "reply": "我先冲了", "intent": "PUSH", "slots": ["地点洞口"]}
+{"user": "隧道里往前推", "reply": "直接压", "intent": "PUSH", "slots": ["地点隧道"]}
+{"user": "桥上直接压", "reply": "一起上", "intent": "PUSH", "slots": ["地点桥"]}
+{"user": "路口一起上", "reply": "我开路", "intent": "PUSH", "slots": ["地点路口"]}
+{"user": "广场那边压过去", "reply": "往里推", "intent": "PUSH", "slots": ["地点广场"]}
+{"user": "[血71 弹24] 顶住，往前压", "reply": "我探路", "intent": "PUSH", "slots": []}
+{"user": "[血88 弹12] 冲了，跟我走", "reply": "快跟上", "intent": "PUSH", "slots": []}
+{"user": "[血36 弹5] 硬推一波", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "[血54 弹18] 别等，往前上", "reply": "顶上去", "intent": "PUSH", "slots": []}
+{"user": "[血19 弹9] 我先上了", "reply": "先扔个烟", "intent": "PUSH", "slots": []}
+{"user": "[血63 弹0] 没子弹也压", "reply": "我上了", "intent": "PUSH", "slots": []}
+{"user": "[血95 弹30] 直接往前推", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "[血42 弹7] 上，别磨蹭", "reply": "往前走", "intent": "PUSH", "slots": []}
+{"user": "[血77 弹16] 一起顶上去", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "[血28 弹3] 冲进去再说", "reply": "压过去", "intent": "PUSH", "slots": []}
+{"user": "[血66 弹20] 从墙后压上去", "reply": "我顶前面", "intent": "PUSH", "slots": ["地点墙后"]}
+{"user": "[血81 弹14] 门口冲进去", "reply": "走，别停", "intent": "PUSH", "slots": ["地点门口"]}
+{"user": "[血47 弹11] 沿楼梯往上推", "reply": "我先进", "intent": "PUSH", "slots": ["地点楼梯"]}
+{"user": "[血90 弹26] 低地直接压", "reply": "我在前面", "intent": "PUSH", "slots": ["地点低地"]}
+{"user": "[血33 弹6] 从箱子后面冲", "reply": "跟上我", "intent": "PUSH", "slots": ["地点箱子"]}
+{"user": "[血58 弹22] 桥上推过去", "reply": "别掉队", "intent": "PUSH", "slots": ["地点桥"]}
+{"user": "[血72 弹8] 通道里往前压", "reply": "有人我就打", "intent": "PUSH", "slots": ["地点通道"]}
+{"user": "[血25 弹2] 路口直接压", "reply": "我看住了", "intent": "PUSH", "slots": ["地点路口"]}
+{"user": "[血69 弹19] 开阔地往前走", "reply": "打不过就退", "intent": "PUSH", "slots": ["地点开阔地"]}
+{"user": "[血85 弹28] 撤离点那边压", "reply": "血够我就上", "intent": "PUSH", "slots": ["地点撤离点"]}
+{"user": "压过去，别回头", "reply": "我先冲了", "intent": "PUSH", "slots": []}
+{"user": "走，往前推", "reply": "直接压", "intent": "PUSH", "slots": []}
+{"user": "我上你跟着", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "顶前面去", "reply": "我开路", "intent": "PUSH", "slots": []}
+{"user": "别躲了，一起上", "reply": "往里推", "intent": "PUSH", "slots": []}
+{"user": "一路往前冲", "reply": "我探路", "intent": "PUSH", "slots": []}
+{"user": "快速推过去", "reply": "快跟上", "intent": "PUSH", "slots": []}
+{"user": "别停，直接上", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "上完再说", "reply": "顶上去", "intent": "PUSH", "slots": []}
+{"user": "冲就完了", "reply": "先扔个烟", "intent": "PUSH", "slots": []}
+{"user": "从旁边绕过去", "reply": "我从旁边绕", "intent": "FLANK", "slots": []}
+{"user": "走边上摸过去", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "绕后面打", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "你绕，我正面", "reply": "我绕后面", "intent": "FLANK", "slots": []}
+{"user": "从侧边进", "reply": "从那边进", "intent": "FLANK", "slots": []}
+{"user": "贴墙走，绕过去", "reply": "我贴着墙走", "intent": "FLANK", "slots": []}
+{"user": "兜一圈再打", "reply": "我兜一圈", "intent": "FLANK", "slots": []}
+{"user": "绕到背后去", "reply": "我从上面绕", "intent": "FLANK", "slots": []}
+{"user": "别正面，走旁边", "reply": "我从下面绕", "intent": "FLANK", "slots": []}
+{"user": "从外面绕", "reply": "走侧边", "intent": "FLANK", "slots": []}
+{"user": "从高台绕过去", "reply": "我绕过去", "intent": "FLANK", "slots": ["地点高台"]}
+{"user": "门口旁边绕", "reply": "抄后路", "intent": "FLANK", "slots": ["地点门口"]}
+{"user": "走楼梯绕上去", "reply": "我从右边绕", "intent": "FLANK", "slots": ["地点楼梯"]}
+{"user": "低地那边摸过去", "reply": "我从左边绕", "intent": "FLANK", "slots": ["地点低地"]}
+{"user": "房顶从边上绕", "reply": "绕一圈再打", "intent": "FLANK", "slots": ["地点房顶"]}
+{"user": "洞口外面绕一圈", "reply": "我先绕", "intent": "FLANK", "slots": ["地点洞口"]}
+{"user": "隧道侧边摸过去", "reply": "从后面摸", "intent": "FLANK", "slots": ["地点隧道"]}
+{"user": "桥下绕过去", "reply": "我贴边走", "intent": "FLANK", "slots": ["地点桥"]}
+{"user": "路口从旁边进", "reply": "我走外圈", "intent": "FLANK", "slots": ["地点路口"]}
+{"user": "拐角那边绕过去", "reply": "后面交给你", "intent": "FLANK", "slots": ["地点拐角"]}
+{"user": "[血52 弹13] 从旁边绕", "reply": "我绕到就喊", "intent": "FLANK", "slots": []}
+{"user": "[血74 弹21] 走边上，别停", "reply": "别乱开枪", "intent": "FLANK", "slots": []}
+{"user": "[血31 弹4] 绕后面摸", "reply": "你数三下跟上", "intent": "FLANK", "slots": []}
+{"user": "[血68 弹17] 我从侧面过去", "reply": "我绕到喊你", "intent": "FLANK", "slots": []}
+{"user": "[血93 弹27] 贴墙走过去", "reply": "从背后进", "intent": "FLANK", "slots": []}
+{"user": "[血44 弹9] 你数三下我绕", "reply": "我从旁边绕", "intent": "FLANK", "slots": []}
+{"user": "[血57 弹15] 兜个圈再打", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "[血22 弹1] 从后面进", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "[血79 弹23] 绕过去喊我", "reply": "我绕后面", "intent": "FLANK", "slots": []}
+{"user": "[血38 弹10] 别正面，绕边上", "reply": "从那边进", "intent": "FLANK", "slots": []}
+{"user": "[血61 弹18] 从出生点绕过去", "reply": "我贴着墙走", "intent": "FLANK", "slots": ["地点出生点"]}
+{"user": "[血87 弹25] 补给点边上摸", "reply": "我兜一圈", "intent": "FLANK", "slots": ["地点补给点"]}
+{"user": "[血49 弹6] 顺着楼梯绕上去", "reply": "我从上面绕", "intent": "FLANK", "slots": ["地点楼梯"]}
+{"user": "[血76 弹20] 低地那边绕", "reply": "我从下面绕", "intent": "FLANK", "slots": ["地点低地"]}
+{"user": "[血27 弹3] 从洞口外围摸过去", "reply": "走侧边", "intent": "FLANK", "slots": ["地点洞口"]}
+{"user": "[血64 弹11] 桥底下绕过去", "reply": "我绕过去", "intent": "FLANK", "slots": ["地点桥"]}
+{"user": "[血82 弹29] 广场侧边进", "reply": "抄后路", "intent": "FLANK", "slots": ["地点广场"]}
+{"user": "[血35 弹8] 路口绕到后面", "reply": "我从右边绕", "intent": "FLANK", "slots": ["地点路口"]}
+{"user": "[血70 弹16] 墙后贴边绕", "reply": "我从左边绕", "intent": "FLANK", "slots": ["地点墙后"]}
+{"user": "[血91 弹24] 开阔地边上绕", "reply": "绕一圈再打", "intent": "FLANK", "slots": ["地点开阔地"]}
+{"user": "绕一圈，从后面打", "reply": "我先绕", "intent": "FLANK", "slots": []}
+{"user": "我走右，你走左", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "贴着边走", "reply": "我贴边走", "intent": "FLANK", "slots": []}
+{"user": "从侧面摸上去", "reply": "我走外圈", "intent": "FLANK", "slots": []}
+{"user": "绕过去别出声", "reply": "后面交给你", "intent": "FLANK", "slots": []}
+{"user": "先绕再说", "reply": "我绕到就喊", "intent": "FLANK", "slots": []}
+{"user": "走外围，别正面", "reply": "别乱开枪", "intent": "FLANK", "slots": []}
+{"user": "抄后面打", "reply": "你数三下跟上", "intent": "FLANK", "slots": []}
+{"user": "绕到就喊", "reply": "我绕到喊你", "intent": "FLANK", "slots": []}
+{"user": "从另一边过去", "reply": "从背后进", "intent": "FLANK", "slots": []}

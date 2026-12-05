@@ -1,0 +1,100 @@
+{"user": "去那边", "reply": "哪边？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "往那边打", "reply": "打哪边？", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "趴那个后面", "reply": "哪个后面？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "跟上那个人", "reply": "哪个人？", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "先躲一下", "reply": "躲哪儿？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "去楼上", "reply": "哪栋楼？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "往左走", "reply": "往哪边？", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "守着就行", "reply": "守哪儿？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "打那个", "reply": "打谁？", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "绕一下", "reply": "绕哪边？", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "别动", "reply": "说清楚点", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "去捡东西", "reply": "捡啥？", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "到路口", "reply": "哪个路口？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "跟着我", "reply": "跟谁？", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "堵后门", "reply": "哪个门？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "往后撤", "reply": "撤到哪儿？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "看那边", "reply": "看哪边？", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "先别打", "reply": "那干啥？", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "去那个屋", "reply": "哪间屋？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "帮我把人引开", "reply": "引哪个人？", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "冲上去", "reply": "从哪边冲？", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "换个位置", "reply": "换到哪儿？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "盯住他", "reply": "盯哪个？", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "往中间靠", "reply": "哪边中间？", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "再等等", "reply": "等到啥时候？", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "去拿补给", "reply": "去哪儿拿？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "先看后动", "reply": "先看哪儿？", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "扔个雷", "reply": "扔哪儿？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "和我换", "reply": "换哪个？", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "堵那条路", "reply": "哪条路？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血80 弹15] 往那走", "reply": "往哪走？", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "[血45 弹9] 先看着", "reply": "你指哪儿？", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "[血99 弹30] 去高点", "reply": "具体哪儿？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血60 弹12] 打那个红衣", "reply": "说哪个？", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血30 弹4] 躲起来", "reply": "具体哪儿？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血75 弹20] 绕后面", "reply": "绕哪边？", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "[血50 弹6] 帮一下", "reply": "怎么帮？", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "[血88 弹25] 守那儿", "reply": "守哪儿？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血22 弹11] 先撤", "reply": "撤到哪儿？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血67 弹18] 看楼下", "reply": "看哪层？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血55 弹3] 给我子弹", "reply": "给你多少？", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "[血90 弹28] 打窗户那边", "reply": "哪扇窗？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血40 弹14] 跟着走", "reply": "跟谁？", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血35 弹7] 先别动", "reply": "那干啥？", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "[血70 弹21] 去车后面", "reply": "哪辆车？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血15 弹2] 扶我一下", "reply": "你在哪儿？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血83 弹16] 往右靠过去", "reply": "从哪边？", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "[血58 弹10] 扔那儿", "reply": "扔哪儿？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血25 弹5] 先躲我后面", "reply": "谁躲谁？", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "[血95 弹19] 找个人一起", "reply": "找哪个？", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血17 弹20] 冲过去", "reply": "血太低了，去不了", "intent": "REFUSE", "slots": []}
+{"user": "[血8 弹14] 跟我冲", "reply": "血太少", "intent": "REFUSE", "slots": []}
+{"user": "[血12 弹3] 顶上去", "reply": "血不够", "intent": "REFUSE", "slots": []}
+{"user": "[血9 弹22] 上前", "reply": "没血了", "intent": "REFUSE", "slots": []}
+{"user": "[血6 弹18] 别躲了", "reply": "我血太残", "intent": "REFUSE", "slots": []}
+{"user": "[血11 弹7] 一起上", "reply": "我跑不过去", "intent": "REFUSE", "slots": []}
+{"user": "[血80 弹0] 打他", "reply": "弹没了", "intent": "REFUSE", "slots": []}
+{"user": "[血75 弹1] 开枪", "reply": "没子弹了", "intent": "REFUSE", "slots": []}
+{"user": "[血66 弹2] 打几枪", "reply": "弹夹空的", "intent": "REFUSE", "slots": []}
+{"user": "[血91 弹4] 再打一轮", "reply": "弹不够", "intent": "REFUSE", "slots": []}
+{"user": "[血73 弹0] 扔雷", "reply": "弹完了", "intent": "REFUSE", "slots": []}
+{"user": "[血58 弹1] 继续打", "reply": "弹快空了", "intent": "REFUSE", "slots": []}
+{"user": "[血34 弹3] 换我来", "reply": "弹太少", "intent": "REFUSE", "slots": []}
+{"user": "[血29 弹8] 顶前面", "reply": "血太少，上不去", "intent": "REFUSE", "slots": []}
+{"user": "[血45 弹5] 别停", "reply": "弹太少，打不了", "intent": "REFUSE", "slots": []}
+{"user": "[血5 弹9] 拉我一把", "reply": "血快没了", "intent": "REFUSE", "slots": []}
+{"user": "[血21 弹12] 跟我走", "reply": "血太低，走不了", "intent": "REFUSE", "slots": []}
+{"user": "[血77 弹0] 补一枪", "reply": "没子弹了", "intent": "REFUSE", "slots": []}
+{"user": "[血52 弹2] 守这里", "reply": "弹不够，守不了", "intent": "REFUSE", "slots": []}
+{"user": "[血16 弹16] 去捡枪", "reply": "血太少，去不了", "intent": "REFUSE", "slots": []}
+{"user": "上那个房顶", "reply": "上不去", "intent": "REFUSE", "slots": []}
+{"user": "去对面楼", "reply": "太远了", "intent": "REFUSE", "slots": []}
+{"user": "过桥来", "reply": "过不去", "intent": "REFUSE", "slots": []}
+{"user": "往里走", "reply": "前面堵死", "intent": "REFUSE", "slots": []}
+{"user": "去后山", "reply": "我跑不过去", "intent": "REFUSE", "slots": []}
+{"user": "开那个门", "reply": "门关着", "intent": "REFUSE", "slots": []}
+{"user": "爬到上面", "reply": "那上面够不着", "intent": "REFUSE", "slots": []}
+{"user": "扔个雷过去", "reply": "手雷没了", "intent": "REFUSE", "slots": []}
+{"user": "跟我跳下去", "reply": "我在换弹", "intent": "REFUSE", "slots": []}
+{"user": "往前顶", "reply": "那边有人", "intent": "REFUSE", "slots": []}
+{"user": "去右边", "reply": "路口有人", "intent": "REFUSE", "slots": []}
+{"user": "进屋搜", "reply": "楼里全是人", "intent": "REFUSE", "slots": []}
+{"user": "走小路", "reply": "那有人守", "intent": "REFUSE", "slots": []}
+{"user": "站门口", "reply": "前面全是人", "intent": "REFUSE", "slots": []}
+{"user": "翻窗户过去", "reply": "我卡住了", "intent": "REFUSE", "slots": []}
+{"user": "回头打", "reply": "我在躲", "intent": "REFUSE", "slots": []}
+{"user": "爬过来", "reply": "我这边堵着", "intent": "REFUSE", "slots": []}
+{"user": "去地下室", "reply": "门打不开", "intent": "REFUSE", "slots": []}
+{"user": "上台阶", "reply": "跳不上去", "intent": "REFUSE", "slots": []}
+{"user": "去捡空投", "reply": "太远跑不到", "intent": "REFUSE", "slots": []}
+{"user": "丢个雷", "reply": "没雷了", "intent": "REFUSE", "slots": []}
+{"user": "冲楼里", "reply": "里面全是人", "intent": "REFUSE", "slots": []}
+{"user": "从墙那边绕", "reply": "绕不过去", "intent": "REFUSE", "slots": []}
+{"user": "贴着墙走", "reply": "过不来", "intent": "REFUSE", "slots": []}
+{"user": "探头看看", "reply": "上面有人", "intent": "REFUSE", "slots": []}
+{"user": "换把枪", "reply": "没补给", "intent": "REFUSE", "slots": []}
+{"user": "去救他", "reply": "刚被打回", "intent": "REFUSE", "slots": []}
+{"user": "先上去", "reply": "我刚复活", "intent": "REFUSE", "slots": []}
+{"user": "拉我上来", "reply": "够不到", "intent": "REFUSE", "slots": []}
+{"user": "守着别走", "reply": "我正忙着", "intent": "REFUSE", "slots": []}

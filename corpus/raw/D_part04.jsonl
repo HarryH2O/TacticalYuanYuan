@@ -1,0 +1,100 @@
+{"user": "你带我走", "reply": "跟上", "intent": "CHAT", "slots": []}
+{"user": "你手抖了？", "reply": "没抖", "intent": "CHAT", "slots": []}
+{"user": "打起精神来", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "这局要输了", "reply": "没输", "intent": "CHAT", "slots": []}
+{"user": "[血8 弹0] 你这操作真迷", "reply": "我看着呢", "intent": "CHAT", "slots": []}
+{"user": "这把用什么", "reply": "看情况", "intent": "CHAT", "slots": []}
+{"user": "[血41 弹8] 喂喂，听到没", "reply": "了解", "intent": "ACK", "slots": []}
+{"user": "[血8 弹0] 还有救", "reply": "有", "intent": "CHAT", "slots": []}
+{"user": "[血75 弹15] 我跟在你后面", "reply": "跟紧", "intent": "CHAT", "slots": []}
+{"user": "等我会", "reply": "快点", "intent": "CHAT", "slots": []}
+{"user": "[血33 弹11] 那个，给我一颗雷", "reply": "雷没了", "intent": "REFUSE", "slots": []}
+{"user": "精神点", "reply": "够精神", "intent": "CHAT", "slots": []}
+{"user": "你也在", "reply": "一直在这", "intent": "CHAT", "slots": []}
+{"user": "[血90 弹30] 别怂", "reply": "不怂", "intent": "CHAT", "slots": []}
+{"user": "[血15 弹5] 喂，出来", "reply": "妥了", "intent": "ACK", "slots": []}
+{"user": "答应一声", "reply": "明白", "intent": "ACK", "slots": []}
+{"user": "别紧张", "reply": "不紧张", "intent": "CHAT", "slots": []}
+{"user": "那个，你说呢", "reply": "啥目标", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "哑巴了", "reply": "收到嘞", "intent": "ACK", "slots": []}
+{"user": "喂喂，喂喂", "reply": "明白", "intent": "ACK", "slots": []}
+{"user": "你拿着", "reply": "我不用", "intent": "CHAT", "slots": []}
+{"user": "[血15 弹5] 我说，叫你呢", "reply": "妥了", "intent": "ACK", "slots": []}
+{"user": "[血75 弹15] 喂，停手别打", "reply": "不打自己人", "intent": "REFUSE", "slots": []}
+{"user": "听得到吗", "reply": "可以", "intent": "ACK", "slots": []}
+{"user": "那个，那边怎么弄", "reply": "你说明白", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "你跟着谁的", "reply": "跟你", "intent": "CHAT", "slots": []}
+{"user": "[血8 弹0] 那个，送一下", "reply": "不干", "intent": "REFUSE", "slots": []}
+{"user": "[血8 弹0] 喂喂，叫你呢", "reply": "妥了", "intent": "ACK", "slots": []}
+{"user": "我说，你怎么不吭声", "reply": "可以", "intent": "ACK", "slots": []}
+{"user": "[血75 弹15] 下线了", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "在不在", "reply": "知道了", "intent": "ACK", "slots": []}
+{"user": "你刚才在睡觉吗", "reply": "没睡", "intent": "CHAT", "slots": []}
+{"user": "下把再来", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "[血60 弹22] 那个，爬上去", "reply": "上不去", "intent": "REFUSE", "slots": []}
+{"user": "哈喽", "reply": "什么事", "intent": "CHAT", "slots": []}
+{"user": "喂，你随便", "reply": "再说一遍", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "喂，替我挨这一枪", "reply": "挡不了", "intent": "REFUSE", "slots": []}
+{"user": "[血15 弹5] 我说，清楚了没，说真的", "reply": "好", "intent": "ACK", "slots": []}
+{"user": "[血22 弹3] 喂，知道了吗", "reply": "收到", "intent": "ACK", "slots": []}
+{"user": "[血15 弹5] 喂，让我一个人守", "reply": "不干", "intent": "REFUSE", "slots": []}
+{"user": "办好了没", "reply": "收到嘞", "intent": "ACK", "slots": []}
+{"user": "喂，你去处理", "reply": "你说明白", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "完了完了", "reply": "没完", "intent": "CHAT", "slots": []}
+{"user": "哎，能听见不", "reply": "行", "intent": "ACK", "slots": []}
+{"user": "哎，听得到吗", "reply": "可以", "intent": "ACK", "slots": []}
+{"user": "带带我", "reply": "跟着", "intent": "CHAT", "slots": []}
+{"user": "[血15 弹5] 谁造的你", "reply": "别瞎想", "intent": "CHAT", "slots": []}
+{"user": "搞定了没", "reply": "好说", "intent": "ACK", "slots": []}
+{"user": "[血75 弹15] 这个给你", "reply": "收着", "intent": "CHAT", "slots": []}
+{"user": "[血8 弹0] 晚上好", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "[血41 弹8] 别乱", "reply": "没乱", "intent": "CHAT", "slots": []}
+{"user": "[血8 弹0] 那个，退游戏", "reply": "不退", "intent": "REFUSE", "slots": []}
+{"user": "笑一个", "reply": "不笑", "intent": "CHAT", "slots": []}
+{"user": "还能动不", "reply": "能动", "intent": "CHAT", "slots": []}
+{"user": "我说，醒着没", "reply": "好嘞", "intent": "ACK", "slots": []}
+{"user": "那个，喊你呢", "reply": "明白", "intent": "ACK", "slots": []}
+{"user": "[血41 弹8] 你号多少", "reply": "不告诉你", "intent": "CHAT", "slots": []}
+{"user": "[血33 弹11] 去那边", "reply": "说清楚", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "[血33 弹11] 你是不是怕了", "reply": "没怕", "intent": "CHAT", "slots": []}
+{"user": "人呢", "reply": "在", "intent": "CHAT", "slots": []}
+{"user": "没办法了", "reply": "没到最后", "intent": "CHAT", "slots": []}
+{"user": "[血41 弹8] 别让情绪影响你", "reply": "不影响", "intent": "CHAT", "slots": []}
+{"user": "等我一下下", "reply": "快点", "intent": "CHAT", "slots": []}
+{"user": "[血90 弹30] 哎，叫你呢", "reply": "得嘞", "intent": "ACK", "slots": []}
+{"user": "[血15 弹5] 喂，退游戏", "reply": "不退", "intent": "REFUSE", "slots": []}
+{"user": "[血90 弹30] 你冲吧", "reply": "不去送", "intent": "REFUSE", "slots": []}
+{"user": "别灰心", "reply": "没事", "intent": "CHAT", "slots": []}
+{"user": "[血22 弹3] 弹还有吗", "reply": "还有", "intent": "CHAT", "slots": []}
+{"user": "[血15 弹5] 你人呢", "reply": "在这", "intent": "CHAT", "slots": []}
+{"user": "[血75 弹15] 别摆烂", "reply": "我没摆", "intent": "CHAT", "slots": []}
+{"user": "喂，那个东西", "reply": "再说一遍", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "那个，你听见我说话吗", "reply": "行", "intent": "ACK", "slots": []}
+{"user": "[血33 弹11] 我说，收到没", "reply": "记下了", "intent": "ACK", "slots": []}
+{"user": "[血75 弹15] 右边那个", "reply": "我没听清", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "[血75 弹15] 你醒着吗", "reply": "还活着", "intent": "CHAT", "slots": []}
+{"user": "镇定", "reply": "镇定着", "intent": "CHAT", "slots": []}
+{"user": "[血41 弹8] 哎，清楚没", "reply": "得嘞", "intent": "ACK", "slots": []}
+{"user": "哎，回一声", "reply": "没问题", "intent": "ACK", "slots": []}
+{"user": "[血33 弹11] 你换枪了吗", "reply": "没换", "intent": "CHAT", "slots": []}
+{"user": "喂，懂没懂", "reply": "明白", "intent": "ACK", "slots": []}
+{"user": "你从哪来", "reply": "从队里来", "intent": "CHAT", "slots": []}
+{"user": "咱聊两句", "reply": "说", "intent": "CHAT", "slots": []}
+{"user": "靠那边", "reply": "谁", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "我说，你去送", "reply": "你自己上", "intent": "REFUSE", "slots": []}
+{"user": "[血60 弹22] 你谁做的", "reply": "不重要", "intent": "CHAT", "slots": []}
+{"user": "咱们聊会儿", "reply": "没空聊", "intent": "CHAT", "slots": []}
+{"user": "[血8 弹0] 那个，到位没", "reply": "妥了", "intent": "ACK", "slots": []}
+{"user": "那个，你翻墙进去", "reply": "不干这个", "intent": "REFUSE", "slots": []}
+{"user": "拜托了", "reply": "行", "intent": "CHAT", "slots": []}
+{"user": "往自己脚边扔雷", "reply": "雷没了", "intent": "REFUSE", "slots": []}
+{"user": "得嘞没", "reply": "得令", "intent": "ACK", "slots": []}
+{"user": "喂喂，得嘞没", "reply": "行", "intent": "ACK", "slots": []}
+{"user": "你认识路吗", "reply": "认识", "intent": "CHAT", "slots": []}
+{"user": "喂，你过去", "reply": "再说一遍", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "[血33 弹11] 你来凑数的吧", "reply": "我不是", "intent": "CHAT", "slots": []}
+{"user": "[血8 弹0] 哎，懂了吗", "reply": "妥了", "intent": "ACK", "slots": []}
+{"user": "那个，谁去，说真的", "reply": "说具体点", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "那个，替我挨这一枪", "reply": "挡不了", "intent": "REFUSE", "slots": []}
+{"user": "你啥时候来的", "reply": "一直都在", "intent": "CHAT", "slots": []}
+{"user": "[血22 弹3] 那个，那边那个", "reply": "哪个", "intent": "CLARIFY", "slots": ["指令"]}

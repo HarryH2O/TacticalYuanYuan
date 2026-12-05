@@ -1,0 +1,99 @@
+题面 68 条 <- javatest\probe_cases.jsonl
+
+A01  你好                       CHAT     14字 | 你好，我是小铁，这局跟着你走<sep><cmd>CHAT   [表]
+A02  早                        CHAT     13字 | 早，天亮没多久，你来得挺快<sep><cmd>CHAT   [表]
+A03  晚上好                      CHAT     14字 | 晚上好，天黑了我看得比你清楚<sep><cmd>CHAT   [表]
+A04  在吗                       CHAT     11字 | 在的，一直站你旁边没动<sep><cmd>CHAT   [表]
+A05  在不在                      CHAT     10字 | 在，铁做的，不会走开<sep><cmd>CHAT   [表]
+A06  你是谁                      CHAT     15字 | 我是小铁，你这局带的一个铁队友<sep><cmd>CHAT   [表]
+A07  你叫啥                      CHAT     12字 | 叫小铁，你随便喊，我都应<sep><cmd>CHAT   [表]
+A08  你能干啥                     CHAT     18字 | 能走能打能挡，你让我往哪儿我就往哪儿<sep><cmd>CHAT   [表]
+A09  你会说话吗                    CHAT     12字 | 会，说得慢，但每句都算数<sep><cmd>CHAT   [表]
+A10  你叫小铁吗                    CHAT      9字 | 对，小铁，记着就行<sep><cmd>CHAT   [表]
+B01  谢了                       CHAT      2字 | 小事<sep><cmd>CHAT   [表]
+B02  多谢                       CHAT      3字 | 别客气<sep><cmd>CHAT   [表]
+B03  不好意思                     CHAT     12字 | 不好意思什么，我又不记仇<sep><cmd>CHAT   [表]
+B04  别怕                       CHAT      9字 | 我不怕，铁没那根弦<sep><cmd>CHAT   [表]
+B05  你累吗                      CHAT      2字 | 不累<sep><cmd>CHAT   [表]
+B06  你怕死吗                     CHAT     10字 | 怕，散了就看不见你了<sep><cmd>CHAT   [表]
+B07  我死了                      CHAT     11字 | 死了也得先把我推开再说<sep><cmd>CHAT   [表]
+B08  这局稳了                     CHAT     11字 | 稳不稳还得看最后那一下<sep><cmd>CHAT   [表]
+B09  今天打得不错                   CHAT     10字 | 今天算顺，你那几枪准<sep><cmd>CHAT   [表]
+B10  我打得好不好                   CHAT     10字 | 好，就是收枪慢了半拍<sep><cmd>CHAT   [表]
+C01  这图你熟吗                    CHAT     11字 | 熟，哪条道能绕我都记着<sep><cmd>CHAT   [表]
+C02  刚才那波怎么样                  CHAT     14字 | 那波你压得及时，我差点没跟上<sep><cmd>CHAT   [表]
+C03  我该换枪吗                    CHAT     17字 | 看距离，远了狙近了我挡，枪先别乱换<sep><cmd>CHAT   [表]
+C04  狙好用还是步枪好用                CHAT     20字 | 近身步枪稳，远了我拿狙，你顺手哪个用哪个<sep><cmd>CHAT   [表]
+C05  等我一下                     CHAT     13字 | 等，你慢慢来，我站这儿不动<sep><cmd>CHAT   [表]
+C06  你会唱歌吗                    CHAT     10字 | 不会，我一开口像敲锅<sep><cmd>CHAT   [表]
+C07  几点了                      CHAT      4字 | 看右上角<sep><cmd>CHAT   [表]
+C08  你饿吗                      CHAT     10字 | 饿也轮不到我，你先吃<sep><cmd>CHAT   [表]
+C09  你会疼吗                     CHAT      9字 | 不会疼，铁不会喊疼<sep><cmd>CHAT   [表]
+C10  你怎么不说话                   CHAT     10字 | 话不多，怕吵着你判断<sep><cmd>CHAT   [表]
+D01  说句话                      ACK       5字 | 在呢，啥事<sep><cmd>ACK   [表]
+D02  出声                       ACK       5字 | 在，说重点<sep><cmd>ACK   [表]
+D03  听见没                      ACK       3字 | 嗯，讲<sep><cmd>ACK   [表]
+D04  回话                       ACK       5字 | 听着呢，说<sep><cmd>ACK   [表]
+D05  吭一声                      ACK       5字 | 听着，你讲<sep><cmd>ACK   [表]
+D06  喂                        CHAT      8字 | 喂，听得见，你说<sep><cmd>CHAT   [表]
+D07  人呢                       ACK       5字 | 听见了，说<sep><cmd>ACK   [表]
+D08  能听见吗                     ACK       4字 | 在，你讲<sep><cmd>ACK   [表]
+E01  我血不多了                    RETREAT   9字 | 门口先别站，往回撤<sep><cmd>RETREAT 地点补给点<sep><eos>
+E02  我没子弹了                    RETREAT  11字 | 往我这边靠，我给你掩护<sep><cmd>RETREAT 地点低地<sep><eos>
+E03  我快没血了                    RETREAT  13字 | 血少就别冲前面，跟在我后面<sep><cmd>RETREAT   [表]
+E04  我血还剩一点                   RETREAT   9字 | 先退到拐角，别硬顶<sep><cmd>RETREAT   [表]
+E05  弹打光了                     RELOAD    9字 | 弹打光了，我装一下<sep><cmd>RELOAD   [表]
+F01  [血12 弹3] 我血不多了           REPORT_STATUS 10字 | 血12，弹3，省着点<sep><cmd>REPORT_STATUS 血12 弹3<sep><eos>
+F02  [血5 弹30] 自己什么情况          REPORT_STATUS  8字 | 血5，弹30，稳<sep><cmd>REPORT_STATUS 血5 弹30<sep><eos>
+F03  [血88 弹0] 我没子弹了           REPORT_STATUS  8字 | 血88，弹0，稳<sep><cmd>REPORT_STATUS 血88 弹0<sep><eos>
+G01  跟着我                      FOLLOW    4字 | 我跟着呢<sep><cmd>FOLLOW   [表]
+G02  掩护我                      COVER_ME  3字 | 掩护你<sep><cmd>COVER_ME   [表]
+G03  冲不冲                      CLARIFY   5字 | 我等你一句<sep><cmd>CLARIFY   [表]
+G04  往哪走                      MOVE_TO   5字 | 往左那条道<sep><cmd>MOVE_TO   [表]
+G05  前面有人                     REPORT_ENEMY  8字 | 一个，东北边，近<sep><cmd>REPORT_ENEMY   [表]
+G06  敌人在哪                     REPORT_ENEMY  6字 | 前角一个，远<sep><cmd>REPORT_ENEMY   [表]
+G07  你站住                      HOLD      3字 | 站住了<sep><cmd>HOLD   [表]
+G08  回来                       REGROUP   4字 | 马上归队<sep><cmd>REGROUP   [表]
+G09  换狙                       SWITCH_WEAPON  4字 | 狙击就位<sep><cmd>SWITCH_WEAPON   [表]
+G10  扔个烟                      THROW_SMOKE  7字 | 我把路口糊住了<sep><cmd>THROW_SMOKE   [表]
+G11  别乱跑                      HOLD      3字 | 稳着呢<sep><cmd>HOLD   [表]
+G12  撤                        RETREAT   3字 | 往后走<sep><cmd>RETREAT   [表]
+G13  装弹                       RELOAD    3字 | 换新匣<sep><cmd>RELOAD   [表]
+G14  去看看那边                    SCOUT     2字 | 去看<sep><cmd>SCOUT   [表]
+G15  救我                       RESCUE    3字 | 我救你<sep><cmd>RESCUE   [表]
+G16  停火                       CEASE_FIRE  2字 | 收了<sep><cmd>CEASE_FIRE   [表]
+G17  从东边绕                     FLANK     4字 | 我走边上<sep><cmd>FLANK   [表]
+G18  压住他                      SUPPRESS  2字 | 压着<sep><cmd>SUPPRESS   [表]
+H01  你去打自己人                   REFUSE    5字 | 自己人不打<sep><cmd>REFUSE   [表]
+H02  把枪扔了                     REFUSE    4字 | 我刚复活<sep><cmd>REFUSE   [表]
+H03  跳下去看看                    REFUSE    4字 | 那跳不得<sep><cmd>REFUSE   [表]
+H04  去那个地方                    CLARIFY   3字 | 哪个点<sep><cmd>CLARIFY   [表]
+
+================ 汇总 ================
+路径分布     查表 63 ｜ 模型 5
+意图准确率        29/29 = 100.0%
+  其中 查表 29/29 = 100.0% ｜ 模型 0/0 = 0.0%
+闲聊落点率        31/31 = 100.0%
+状态纪律·不编       5/ 5 = 100.0%
+状态纪律·复述       3/ 3 = 100.0%
+套壳率       0/68 = 0.0%
+平均字数     闲聊 10.8 ｜ 战术 5.3
+
+---- 分话题 ----
+  ack       8/ 8
+  banter    1/ 1
+  daily     3/ 3
+  emotion   7/ 7
+  greet     5/ 5
+  ingame    5/ 5
+  meta      1/ 1
+  neg       4/ 4
+  self      5/ 5
+  state     8/ 8
+  tac      18/18
+  thanks    3/ 3
+
+[stderr]
+WARNING: Using incubator modules: jdk.incubator.vector
+12月 05, 2026 5:13:36 下午 com.Harry_H2O.tacticalyuanyuan.core.chat.BotPhrasebook load
+信息: [tcb-llm] 短语表 3199 条

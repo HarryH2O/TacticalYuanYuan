@@ -1,0 +1,100 @@
+{"user": "[血87 弹12]高台有人吗", "reply": "高台站着一个", "intent": "REPORT_ENEMY", "slots": ["地点高台", "数量一"]}
+{"user": "[血54 弹8]高台几个", "reply": "高台上俩家伙", "intent": "REPORT_ENEMY", "slots": ["地点高台", "数量两"]}
+{"user": "[血33 弹20]高台那边情况", "reply": "高台边趴着一个", "intent": "REPORT_ENEMY", "slots": ["地点高台", "数量一"]}
+{"user": "台子上有几个敌人", "reply": "台顶一个在瞄", "intent": "REPORT_ENEMY", "slots": ["地点高台", "数量一"]}
+{"user": "上面有人守着吧", "reply": "上面蹲着一个", "intent": "REPORT_ENEMY", "slots": ["地点高台", "数量一"]}
+{"user": "谁在高台上", "reply": "高台那有个影子", "intent": "REPORT_ENEMY", "slots": ["地点高台"]}
+{"user": "低地有敌人没有", "reply": "低地那边冒头了", "intent": "REPORT_ENEMY", "slots": ["地点低地", "距离远"]}
+{"user": "下面几个人", "reply": "低地两个在挪", "intent": "REPORT_ENEMY", "slots": ["地点低地", "数量两"]}
+{"user": "低地那边看得清吗", "reply": "低地一个在跑", "intent": "REPORT_ENEMY", "slots": ["地点低地", "数量一"]}
+{"user": "洼地里是不是有人", "reply": "低地一个刚闪过去", "intent": "REPORT_ENEMY", "slots": ["地点低地", "数量一"]}
+{"user": "[血61 弹5]低地几个", "reply": "低地那有三个", "intent": "REPORT_ENEMY", "slots": ["地点低地", "数量三"]}
+{"user": "[血45 弹14]下面多少人", "reply": "低地人不少好几个", "intent": "REPORT_ENEMY", "slots": ["地点低地", "数量多"]}
+{"user": "[血70 弹9]楼梯口有人", "reply": "楼梯口两个", "intent": "REPORT_ENEMY", "slots": ["地点楼梯", "数量两"]}
+{"user": "楼梯上几个", "reply": "楼梯上蹲着一个", "intent": "REPORT_ENEMY", "slots": ["地点楼梯", "数量一"]}
+{"user": "梯子那边啥情况", "reply": "楼梯拐上来一个", "intent": "REPORT_ENEMY", "slots": ["地点楼梯", "数量一"]}
+{"user": "楼梯间有人没", "reply": "楼梯间一个在动", "intent": "REPORT_ENEMY", "slots": ["地点楼梯", "数量一"]}
+{"user": "上楼的注意没", "reply": "楼梯那下来一个", "intent": "REPORT_ENEMY", "slots": ["地点楼梯", "数量一"]}
+{"user": "阶梯上有人吗", "reply": "台阶上趴着一个", "intent": "REPORT_ENEMY", "slots": ["地点楼梯", "数量一"]}
+{"user": "门口有人把着吗", "reply": "门口有人，一个", "intent": "REPORT_ENEMY", "slots": ["地点门口", "数量一"]}
+{"user": "门那边几个", "reply": "门边站着俩", "intent": "REPORT_ENEMY", "slots": ["地点门口", "数量两"]}
+{"user": "[血29 弹3]门口几个敌人", "reply": "门口三个挤一起", "intent": "REPORT_ENEMY", "slots": ["地点门口", "数量三"]}
+{"user": "[血92 弹25]门口情况咋样", "reply": "门口一个在晃", "intent": "REPORT_ENEMY", "slots": ["地点门口", "数量一"]}
+{"user": "[血18 弹7]门里有人吗", "reply": "门里头一个探头", "intent": "REPORT_ENEMY", "slots": ["地点门口", "数量一"]}
+{"user": "入口那头几个", "reply": "门口好几个在堵", "intent": "REPORT_ENEMY", "slots": ["地点门口", "数量多"]}
+{"user": "房顶上有人吗", "reply": "房顶趴着呢", "intent": "REPORT_ENEMY", "slots": ["地点房顶"]}
+{"user": "屋顶几个", "reply": "屋顶一个在架枪", "intent": "REPORT_ENEMY", "slots": ["地点房顶", "数量一"]}
+{"user": "楼上有人没", "reply": "房顶上俩在走", "intent": "REPORT_ENEMY", "slots": ["地点房顶", "数量两"]}
+{"user": "顶上看见没", "reply": "顶上那个在瞄", "intent": "REPORT_ENEMY", "slots": ["地点房顶", "数量一"]}
+{"user": "房顶那边几个人", "reply": "房顶边上三个", "intent": "REPORT_ENEMY", "slots": ["地点房顶", "数量三"]}
+{"user": "天花板上有动静吗", "reply": "房顶一个影子晃过", "intent": "REPORT_ENEMY", "slots": ["地点房顶", "数量一"]}
+{"user": "[血76 弹11]洞口那有动静吗", "reply": "洞口有人探头", "intent": "REPORT_ENEMY", "slots": ["地点洞口"]}
+{"user": "[血50 弹6]洞口几个", "reply": "洞口一个刚缩回去", "intent": "REPORT_ENEMY", "slots": ["地点洞口", "数量一"]}
+{"user": "[血41 弹18]洞里有人吗", "reply": "洞里两个堵着", "intent": "REPORT_ENEMY", "slots": ["地点洞口", "数量两"]}
+{"user": "那个洞里几个", "reply": "洞口那三个", "intent": "REPORT_ENEMY", "slots": ["地点洞口", "数量三"]}
+{"user": "洞口安全不", "reply": "洞口一个蹲着", "intent": "REPORT_ENEMY", "slots": ["地点洞口", "数量一"]}
+{"user": "隧道里有人吗", "reply": "隧道里听见脚步", "intent": "REPORT_ENEMY", "slots": ["地点隧道", "距离近"]}
+{"user": "隧道那边几个", "reply": "隧道那头一个", "intent": "REPORT_ENEMY", "slots": ["地点隧道", "数量一"]}
+{"user": "地道里几个敌人", "reply": "地道里俩在走", "intent": "REPORT_ENEMY", "slots": ["地点隧道", "数量两"]}
+{"user": "隧道里头有人吗", "reply": "隧道一个在摸过来", "intent": "REPORT_ENEMY", "slots": ["地点隧道", "数量一"]}
+{"user": "隧道深处几个", "reply": "隧道里面好几个", "intent": "REPORT_ENEMY", "slots": ["地点隧道", "数量多"]}
+{"user": "[血64 弹13]桥上有人吗", "reply": "桥那头看见一个", "intent": "REPORT_ENEMY", "slots": ["地点桥", "数量一"]}
+{"user": "[血38 弹4]桥上几个", "reply": "桥中间俩", "intent": "REPORT_ENEMY", "slots": ["地点桥", "数量两"]}
+{"user": "[血81 弹22]过桥那边几个", "reply": "桥对面三个", "intent": "REPORT_ENEMY", "slots": ["地点桥", "数量三"]}
+{"user": "桥底下藏着人没", "reply": "桥下有人影", "intent": "REPORT_ENEMY", "slots": ["地点桥", "距离近"]}
+{"user": "桥面有几个", "reply": "桥上一个在跑", "intent": "REPORT_ENEMY", "slots": ["地点桥", "数量一"]}
+{"user": "那座桥谁在守", "reply": "桥那端蹲着一个", "intent": "REPORT_ENEMY", "slots": ["地点桥", "数量一"]}
+{"user": "路口有人吗", "reply": "路口三个，别过去", "intent": "REPORT_ENEMY", "slots": ["地点路口", "数量三"]}
+{"user": "十字口几个", "reply": "十字口一个在转", "intent": "REPORT_ENEMY", "slots": ["地点路口", "数量一"]}
+{"user": "岔路口那边", "reply": "岔路两个在晃", "intent": "REPORT_ENEMY", "slots": ["地点路口", "数量两"]}
+{"user": "路口几个敌人", "reply": "路口一个站着", "intent": "REPORT_ENEMY", "slots": ["地点路口", "数量一"]}
+{"user": "[血55 弹10]路口那几个", "reply": "路口那边好几个", "intent": "REPORT_ENEMY", "slots": ["地点路口", "数量多"]}
+{"user": "[血27 弹2]拐过去有人没", "reply": "路口边上有个", "intent": "REPORT_ENEMY", "slots": ["地点路口", "数量一"]}
+{"user": "[血73 弹16]广场几个", "reply": "广场中间两个", "intent": "REPORT_ENEMY", "slots": ["地点广场", "数量两"]}
+{"user": "广场上有人吗", "reply": "广场上一个在转圈", "intent": "REPORT_ENEMY", "slots": ["地点广场", "数量一"]}
+{"user": "广场那边几个敌人", "reply": "广场那头三个", "intent": "REPORT_ENEMY", "slots": ["地点广场", "数量三"]}
+{"user": "空场里有人没", "reply": "广场边一个蹲着", "intent": "REPORT_ENEMY", "slots": ["地点广场", "数量一"]}
+{"user": "广场中心几个", "reply": "广场上好几个", "intent": "REPORT_ENEMY", "slots": ["地点广场", "数量多"]}
+{"user": "箱子后面有人吗", "reply": "箱子后面蹲着一个", "intent": "REPORT_ENEMY", "slots": ["地点箱子", "数量一"]}
+{"user": "箱堆那边几个", "reply": "箱堆后两个", "intent": "REPORT_ENEMY", "slots": ["地点箱子", "数量两"]}
+{"user": "箱子那有动静吗", "reply": "箱子边一个在动", "intent": "REPORT_ENEMY", "slots": ["地点箱子", "数量一"]}
+{"user": "[血49 弹7]箱后几个", "reply": "箱子后三个挤着", "intent": "REPORT_ENEMY", "slots": ["地点箱子", "数量三"]}
+{"user": "[血66 弹19]箱子旁边有人", "reply": "箱旁一个探头", "intent": "REPORT_ENEMY", "slots": ["地点箱子", "数量一"]}
+{"user": "[血35 弹1]那堆箱子几个", "reply": "箱子那好几个", "intent": "REPORT_ENEMY", "slots": ["地点箱子", "数量多"]}
+{"user": "墙后面有人吗", "reply": "墙后有个在动", "intent": "REPORT_ENEMY", "slots": ["地点墙后"]}
+{"user": "墙那边几个", "reply": "墙后一个探头", "intent": "REPORT_ENEMY", "slots": ["地点墙后", "数量一"]}
+{"user": "墙根藏着人没", "reply": "墙根蹲着俩", "intent": "REPORT_ENEMY", "slots": ["地点墙后", "数量两"]}
+{"user": "墙角那边几个", "reply": "墙后三个在挪", "intent": "REPORT_ENEMY", "slots": ["地点墙后", "数量三"]}
+{"user": "墙后安全吗", "reply": "墙后有人，不少", "intent": "REPORT_ENEMY", "slots": ["地点墙后", "数量多"]}
+{"user": "拐角有人吗", "reply": "拐角刚过去一个", "intent": "REPORT_ENEMY", "slots": ["地点拐角", "数量一"]}
+{"user": "转角那边几个", "reply": "转角一个在等", "intent": "REPORT_ENEMY", "slots": ["地点拐角", "数量一"]}
+{"user": "[血58 弹11]拐角几个", "reply": "拐角两个贴着墙", "intent": "REPORT_ENEMY", "slots": ["地点拐角", "数量两"]}
+{"user": "[血44 弹5]转过去有人没", "reply": "拐角那有三个", "intent": "REPORT_ENEMY", "slots": ["地点拐角", "数量三"]}
+{"user": "[血90 弹28]拐弯处几个", "reply": "拐弯处一个在瞄", "intent": "REPORT_ENEMY", "slots": ["地点拐角", "数量一"]}
+{"user": "通道里有人吗", "reply": "通道里两个", "intent": "REPORT_ENEMY", "slots": ["地点通道", "数量两"]}
+{"user": "走廊那边几个", "reply": "走廊一个在走", "intent": "REPORT_ENEMY", "slots": ["地点通道", "数量一"]}
+{"user": "过道里几个敌人", "reply": "过道三个", "intent": "REPORT_ENEMY", "slots": ["地点通道", "数量三"]}
+{"user": "这条道有人没", "reply": "通道那头有人影", "intent": "REPORT_ENEMY", "slots": ["地点通道", "距离远"]}
+{"user": "通道深处几个", "reply": "通道里好几个", "intent": "REPORT_ENEMY", "slots": ["地点通道", "数量多"]}
+{"user": "走廊尽头有人吗", "reply": "通道尽头一个蹲着", "intent": "REPORT_ENEMY", "slots": ["地点通道", "数量一"]}
+{"user": "空地上有人吗", "reply": "开阔地上一个在跑", "intent": "REPORT_ENEMY", "slots": ["地点开阔地", "数量一"]}
+{"user": "[血62 弹9]空地几个", "reply": "空地两个在冲", "intent": "REPORT_ENEMY", "slots": ["地点开阔地", "数量两"]}
+{"user": "[血36 弹3]开阔地几个敌人", "reply": "开阔地三个散开", "intent": "REPORT_ENEMY", "slots": ["地点开阔地", "数量三"]}
+{"user": "[血77 弹21]那片空地有人", "reply": "空地上一个站着的", "intent": "REPORT_ENEMY", "slots": ["地点开阔地", "数量一"]}
+{"user": "外面空地几个", "reply": "空地那边好几个", "intent": "REPORT_ENEMY", "slots": ["地点开阔地", "数量多"]}
+{"user": "出生点有人吗", "reply": "出生点那边一个", "intent": "REPORT_ENEMY", "slots": ["地点出生点", "数量一"]}
+{"user": "对面出生地几个", "reply": "出生地俩在走", "intent": "REPORT_ENEMY", "slots": ["地点出生点", "数量两"]}
+{"user": "他们出生点几个", "reply": "出生点三个", "intent": "REPORT_ENEMY", "slots": ["地点出生点", "数量三"]}
+{"user": "重生那头有人没", "reply": "出生点一个在晃", "intent": "REPORT_ENEMY", "slots": ["地点出生点", "数量一"]}
+{"user": "出生那边几个人", "reply": "出生点那边人挺多", "intent": "REPORT_ENEMY", "slots": ["地点出生点", "数量多"]}
+{"user": "撤离点有人吗", "reply": "撤离点守着人", "intent": "REPORT_ENEMY", "slots": ["地点撤离点", "距离中"]}
+{"user": "[血48 弹6]撤离点几个", "reply": "撤离点一个蹲着", "intent": "REPORT_ENEMY", "slots": ["地点撤离点", "数量一"]}
+{"user": "[血69 弹15]撤的地方有人没", "reply": "撤离点俩在守", "intent": "REPORT_ENEMY", "slots": ["地点撤离点", "数量两"]}
+{"user": "[血25 弹2]撤离那几个", "reply": "撤离点三个围着", "intent": "REPORT_ENEMY", "slots": ["地点撤离点", "数量三"]}
+{"user": "撤走那边几个敌人", "reply": "撤离点一个在转", "intent": "REPORT_ENEMY", "slots": ["地点撤离点", "数量一"]}
+{"user": "出口有人守吗", "reply": "撤离点好几个在等", "intent": "REPORT_ENEMY", "slots": ["地点撤离点", "数量多"]}
+{"user": "补给点有人吗", "reply": "补给点有人蹲着", "intent": "REPORT_ENEMY", "slots": ["地点补给点", "距离中"]}
+{"user": "补给站几个", "reply": "补给站一个在摸", "intent": "REPORT_ENEMY", "slots": ["地点补给点", "数量一"]}
+{"user": "补给那边几个人", "reply": "补给点两个在翻", "intent": "REPORT_ENEMY", "slots": ["地点补给点", "数量两"]}
+{"user": "物资点有人没", "reply": "补给点三个在拿东西", "intent": "REPORT_ENEMY", "slots": ["地点补给点", "数量三"]}
+{"user": "补给那头几个敌人", "reply": "补给点那边人不少", "intent": "REPORT_ENEMY", "slots": ["地点补给点", "数量多"]}

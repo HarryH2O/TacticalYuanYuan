@@ -1,0 +1,1185 @@
+{"id": "SEED-INTEL-000001", "turns": [{"role": "user", "text": "[血35 弹11]门口有人吗"}, {"role": "assistant", "text": "门口一个<sep><cmd>REPORT_ENEMY 地点门口<eos>"}]}
+{"id": "SEED-INTEL-000002", "turns": [{"role": "user", "text": "高台几个"}, {"role": "assistant", "text": "高台有狙<sep><cmd>REPORT_ENEMY 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000003", "turns": [{"role": "user", "text": "看一眼路口"}, {"role": "assistant", "text": "路口有人<sep><cmd>REPORT_ENEMY 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000004", "turns": [{"role": "user", "text": "[血58 弹9]低地那边啥情况"}, {"role": "assistant", "text": "低地露头了<sep><cmd>REPORT_ENEMY 地点低地<eos>"}]}
+{"id": "SEED-INTEL-000005", "turns": [{"role": "user", "text": "楼梯上有人没"}, {"role": "assistant", "text": "楼梯上有动静<sep><cmd>REPORT_ENEMY 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000006", "turns": [{"role": "user", "text": "房顶瞅瞅"}, {"role": "assistant", "text": "房顶有人<sep><cmd>REPORT_ENEMY 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000007", "turns": [{"role": "user", "text": "[血27 弹4]洞口有没有人"}, {"role": "assistant", "text": "洞口有人<sep><cmd>REPORT_ENEMY 地点洞口<eos>"}]}
+{"id": "SEED-INTEL-000008", "turns": [{"role": "user", "text": "隧道里啥样"}, {"role": "assistant", "text": "隧道里有人<sep><cmd>REPORT_ENEMY 地点隧道<eos>"}]}
+{"id": "SEED-INTEL-000009", "turns": [{"role": "user", "text": "桥上看看"}, {"role": "assistant", "text": "桥上一个<sep><cmd>REPORT_ENEMY 地点桥<eos>"}]}
+{"id": "SEED-INTEL-000010", "turns": [{"role": "user", "text": "[血71 弹19]广场人多不多"}, {"role": "assistant", "text": "广场有人绕<sep><cmd>REPORT_ENEMY 地点广场 数量多<eos>"}]}
+{"id": "SEED-INTEL-000011", "turns": [{"role": "user", "text": "箱子后面呢"}, {"role": "assistant", "text": "箱后一个<sep><cmd>REPORT_ENEMY 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000012", "turns": [{"role": "user", "text": "墙后有没有人"}, {"role": "assistant", "text": "墙后有人<sep><cmd>REPORT_ENEMY 地点墙后<eos>"}]}
+{"id": "SEED-INTEL-000013", "turns": [{"role": "user", "text": "[血19 弹2]拐角蹲着没"}, {"role": "assistant", "text": "拐角蹲着人<sep><cmd>REPORT_ENEMY 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-000014", "turns": [{"role": "user", "text": "通道里有动静吗"}, {"role": "assistant", "text": "通道有人走<sep><cmd>REPORT_ENEMY 地点通道<eos>"}]}
+{"id": "SEED-INTEL-000015", "turns": [{"role": "user", "text": "开阔地有人跑吗"}, {"role": "assistant", "text": "开阔地有人跑<sep><cmd>REPORT_ENEMY 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-000016", "turns": [{"role": "user", "text": "[血44 弹8]出生点那边呢"}, {"role": "assistant", "text": "出生点有人<sep><cmd>REPORT_ENEMY 地点出生点<eos>"}]}
+{"id": "SEED-INTEL-000017", "turns": [{"role": "user", "text": "撤离点有人守吗"}, {"role": "assistant", "text": "撤离点有人<sep><cmd>REPORT_ENEMY 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-000018", "turns": [{"role": "user", "text": "补给点啥情况"}, {"role": "assistant", "text": "补给点俩<sep><cmd>REPORT_ENEMY 地点补给点<eos>"}]}
+{"id": "SEED-INTEL-000019", "turns": [{"role": "user", "text": "[血62 弹16]门口俩在哪"}, {"role": "assistant", "text": "门口俩<sep><cmd>REPORT_ENEMY 地点门口 数量两<eos>"}]}
+{"id": "SEED-INTEL-000020", "turns": [{"role": "user", "text": "高台一个在哪"}, {"role": "assistant", "text": "高台一个<sep><cmd>REPORT_ENEMY 地点高台 数量一<eos>"}]}
+{"id": "SEED-INTEL-000021", "turns": [{"role": "user", "text": "路口三个"}, {"role": "assistant", "text": "路口三个<sep><cmd>REPORT_ENEMY 地点路口 数量三<eos>"}]}
+{"id": "SEED-INTEL-000022", "turns": [{"role": "user", "text": "[血33 弹6]远处高台有人吗"}, {"role": "assistant", "text": "远处高台有人<sep><cmd>REPORT_ENEMY 地点高台 距离远<eos>"}]}
+{"id": "SEED-INTEL-000023", "turns": [{"role": "user", "text": "近点门口几个"}, {"role": "assistant", "text": "门口近点有人<sep><cmd>REPORT_ENEMY 地点门口 距离近<eos>"}]}
+{"id": "SEED-INTEL-000024", "turns": [{"role": "user", "text": "中距离楼梯咋样"}, {"role": "assistant", "text": "楼梯中距离有人<sep><cmd>REPORT_ENEMY 地点楼梯 距离中<eos>"}]}
+{"id": "SEED-INTEL-000025", "turns": [{"role": "user", "text": "[血50 弹13]低地露头了"}, {"role": "assistant", "text": "低地一个<sep><cmd>REPORT_ENEMY 地点低地<eos>"}]}
+{"id": "SEED-INTEL-000026", "turns": [{"role": "user", "text": "箱子后蹲着谁"}, {"role": "assistant", "text": "箱后蹲着俩<sep><cmd>REPORT_ENEMY 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000027", "turns": [{"role": "user", "text": "桥上那个蹲下了"}, {"role": "assistant", "text": "桥上一个蹲着<sep><cmd>REPORT_ENEMY 地点桥 数量一<eos>"}]}
+{"id": "SEED-INTEL-000028", "turns": [{"role": "user", "text": "[血81 弹24]广场有人绕"}, {"role": "assistant", "text": "广场有人绕圈<sep><cmd>REPORT_ENEMY 地点广场<eos>"}]}
+{"id": "SEED-INTEL-000029", "turns": [{"role": "user", "text": "楼梯口卡人了吗"}, {"role": "assistant", "text": "楼梯口卡了一个<sep><cmd>REPORT_ENEMY 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000030", "turns": [{"role": "user", "text": "房顶是不是有狙"}, {"role": "assistant", "text": "房顶有狙<sep><cmd>REPORT_ENEMY 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000031", "turns": [{"role": "user", "text": "[血21 弹3]洞口是不是有动静"}, {"role": "assistant", "text": "洞口有动静<sep><cmd>REPORT_ENEMY 地点洞口<eos>"}]}
+{"id": "SEED-INTEL-000032", "turns": [{"role": "user", "text": "隧道俩人"}, {"role": "assistant", "text": "隧道俩<sep><cmd>REPORT_ENEMY 地点隧道 数量两<eos>"}]}
+{"id": "SEED-INTEL-000033", "turns": [{"role": "user", "text": "拐角一个"}, {"role": "assistant", "text": "拐角一个<sep><cmd>REPORT_ENEMY 地点拐角 数量一<eos>"}]}
+{"id": "SEED-INTEL-000034", "turns": [{"role": "user", "text": "[血39 弹7]通道有人走"}, {"role": "assistant", "text": "通道一个<sep><cmd>REPORT_ENEMY 地点通道<eos>"}]}
+{"id": "SEED-INTEL-000035", "turns": [{"role": "user", "text": "开阔地有人跑"}, {"role": "assistant", "text": "开阔地一个<sep><cmd>REPORT_ENEMY 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-000036", "turns": [{"role": "user", "text": "出生点有人"}, {"role": "assistant", "text": "出生点一个<sep><cmd>REPORT_ENEMY 地点出生点<eos>"}]}
+{"id": "SEED-INTEL-000037", "turns": [{"role": "user", "text": "[血66 弹21]撤离点有人守"}, {"role": "assistant", "text": "撤离点有人守<sep><cmd>REPORT_ENEMY 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-000038", "turns": [{"role": "user", "text": "补给点俩"}, {"role": "assistant", "text": "补给点有人<sep><cmd>REPORT_ENEMY 地点补给点 数量两<eos>"}]}
+{"id": "SEED-INTEL-000039", "turns": [{"role": "user", "text": "高台上面有人吗"}, {"role": "assistant", "text": "高台上面有人<sep><cmd>REPORT_ENEMY 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000040", "turns": [{"role": "user", "text": "[血12 弹1]门口几个敌人"}, {"role": "assistant", "text": "门口三个<sep><cmd>REPORT_ENEMY 地点门口<eos>"}]}
+{"id": "SEED-INTEL-000041", "turns": [{"role": "user", "text": "低地一个"}, {"role": "assistant", "text": "低地露头了<sep><cmd>REPORT_ENEMY 地点低地 数量一<eos>"}]}
+{"id": "SEED-INTEL-000042", "turns": [{"role": "user", "text": "远处桥上有人"}, {"role": "assistant", "text": "远处桥上有人<sep><cmd>REPORT_ENEMY 地点桥 距离远<eos>"}]}
+{"id": "SEED-INTEL-000043", "turns": [{"role": "user", "text": "[血73 弹17]路口是不是有人过来"}, {"role": "assistant", "text": "路口有人往这边走<sep><cmd>REPORT_ENEMY 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000044", "turns": [{"role": "user", "text": "墙后是不是藏着人"}, {"role": "assistant", "text": "墙后藏着人<sep><cmd>REPORT_ENEMY 地点墙后<eos>"}]}
+{"id": "SEED-INTEL-000045", "turns": [{"role": "user", "text": "箱子三个"}, {"role": "assistant", "text": "箱后三个<sep><cmd>REPORT_ENEMY 地点箱子 数量三<eos>"}]}
+{"id": "SEED-INTEL-000046", "turns": [{"role": "user", "text": "[血55 弹10]广场一堆人"}, {"role": "assistant", "text": "广场一堆人<sep><cmd>REPORT_ENEMY 地点广场 数量多<eos>"}]}
+{"id": "SEED-INTEL-000047", "turns": [{"role": "user", "text": "通道远处有人"}, {"role": "assistant", "text": "通道远处有人<sep><cmd>REPORT_ENEMY 地点通道 距离远<eos>"}]}
+{"id": "SEED-INTEL-000048", "turns": [{"role": "user", "text": "拐角近点有人"}, {"role": "assistant", "text": "拐角近点有人<sep><cmd>REPORT_ENEMY 地点拐角 距离近<eos>"}]}
+{"id": "SEED-INTEL-000049", "turns": [{"role": "user", "text": "补给点中距离呢"}, {"role": "assistant", "text": "补给点中距离有人<sep><cmd>REPORT_ENEMY 地点补给点 距离中<eos>"}]}
+{"id": "SEED-INTEL-000050", "turns": [{"role": "user", "text": "开阔地远处有人动"}, {"role": "assistant", "text": "开阔地远处有人动<sep><cmd>REPORT_ENEMY 地点开阔地 距离远<eos>"}]}
+{"id": "SEED-INTEL-000051", "turns": [{"role": "user", "text": "[血42 弹12]我还能顶吗"}, {"role": "assistant", "text": "我还能顶<sep><cmd>REPORT_STATUS 血42 弹12<eos>"}]}
+{"id": "SEED-INTEL-000052", "turns": [{"role": "user", "text": "我血63还能打"}, {"role": "assistant", "text": "我状态还能打<sep><cmd>REPORT_STATUS 血63<eos>"}]}
+{"id": "SEED-INTEL-000053", "turns": [{"role": "user", "text": "血17弹3要完了"}, {"role": "assistant", "text": "我快没血了<sep><cmd>REPORT_STATUS 血17 弹3<eos>"}]}
+{"id": "SEED-INTEL-000054", "turns": [{"role": "user", "text": "血50弹20报一下"}, {"role": "assistant", "text": "我剩一半血<sep><cmd>REPORT_STATUS 血50 弹20<eos>"}]}
+{"id": "SEED-INTEL-000055", "turns": [{"role": "user", "text": "我血80弹30"}, {"role": "assistant", "text": "我血还行<sep><cmd>REPORT_STATUS 血80 弹30<eos>"}]}
+{"id": "SEED-INTEL-000056", "turns": [{"role": "user", "text": "血9弹0"}, {"role": "assistant", "text": "我弹快空了<sep><cmd>REPORT_STATUS 血9 弹0<eos>"}]}
+{"id": "SEED-INTEL-000057", "turns": [{"role": "user", "text": "[血55 弹8]还能打不"}, {"role": "assistant", "text": "我还能打<sep><cmd>REPORT_STATUS 血55 弹8<eos>"}]}
+{"id": "SEED-INTEL-000058", "turns": [{"role": "user", "text": "我血22挨了一下"}, {"role": "assistant", "text": "我挨了一下<sep><cmd>REPORT_STATUS 血22<eos>"}]}
+{"id": "SEED-INTEL-000059", "turns": [{"role": "user", "text": "血70弹25够用不"}, {"role": "assistant", "text": "弹还够<sep><cmd>REPORT_STATUS 血70 弹25<eos>"}]}
+{"id": "SEED-INTEL-000060", "turns": [{"role": "user", "text": "[血35 弹5]撑得住吗"}, {"role": "assistant", "text": "我撑得住<sep><cmd>REPORT_STATUS 血35 弹5<eos>"}]}
+{"id": "SEED-INTEL-000061", "turns": [{"role": "user", "text": "我血44"}, {"role": "assistant", "text": "我血不多了<sep><cmd>REPORT_STATUS 血44<eos>"}]}
+{"id": "SEED-INTEL-000062", "turns": [{"role": "user", "text": "血90弹18"}, {"role": "assistant", "text": "我状态还行<sep><cmd>REPORT_STATUS 血90 弹18<eos>"}]}
+{"id": "SEED-INTEL-000063", "turns": [{"role": "user", "text": "血12弹1快没了"}, {"role": "assistant", "text": "我血快没了<sep><cmd>REPORT_STATUS 血12 弹1<eos>"}]}
+{"id": "SEED-INTEL-000064", "turns": [{"role": "user", "text": "[血68 弹0]弹空了"}, {"role": "assistant", "text": "我弹快空了<sep><cmd>REPORT_STATUS 血68 弹0<eos>"}]}
+{"id": "SEED-INTEL-000065", "turns": [{"role": "user", "text": "我血30"}, {"role": "assistant", "text": "我血见底了<sep><cmd>REPORT_STATUS 血30<eos>"}]}
+{"id": "SEED-INTEL-000066", "turns": [{"role": "user", "text": "血99弹30满状态"}, {"role": "assistant", "text": "我状态还能打<sep><cmd>REPORT_STATUS 血99 弹30<eos>"}]}
+{"id": "SEED-INTEL-000067", "turns": [{"role": "user", "text": "[血25 弹6]还行吗"}, {"role": "assistant", "text": "我还行<sep><cmd>REPORT_STATUS 血25 弹6<eos>"}]}
+{"id": "SEED-INTEL-000068", "turns": [{"role": "user", "text": "血8挨了一下"}, {"role": "assistant", "text": "我快撑不住了<sep><cmd>REPORT_STATUS 血8<eos>"}]}
+{"id": "SEED-INTEL-000069", "turns": [{"role": "user", "text": "我血75弹28"}, {"role": "assistant", "text": "弹还多一点<sep><cmd>REPORT_STATUS 血75 弹28<eos>"}]}
+{"id": "SEED-INTEL-000070", "turns": [{"role": "user", "text": "[血18 弹2]要顶不住了"}, {"role": "assistant", "text": "我还能顶<sep><cmd>REPORT_STATUS 血18 弹2<eos>"}]}
+{"id": "SEED-INTEL-000071", "turns": [{"role": "user", "text": "血60弹15说说"}, {"role": "assistant", "text": "我没事<sep><cmd>REPORT_STATUS 血60 弹15<eos>"}]}
+{"id": "SEED-INTEL-000072", "turns": [{"role": "user", "text": "血5弹0"}, {"role": "assistant", "text": "我快没血了<sep><cmd>REPORT_STATUS 血5 弹0<eos>"}]}
+{"id": "SEED-INTEL-000073", "turns": [{"role": "user", "text": "[血48 弹11]报个状态"}, {"role": "assistant", "text": "我还顶得住<sep><cmd>REPORT_STATUS 血48 弹11<eos>"}]}
+{"id": "SEED-INTEL-000074", "turns": [{"role": "user", "text": "血36弹9"}, {"role": "assistant", "text": "我弹不多了<sep><cmd>REPORT_STATUS 血36 弹9<eos>"}]}
+{"id": "SEED-INTEL-000075", "turns": [{"role": "user", "text": "[血82 弹22]状态咋样"}, {"role": "assistant", "text": "我状态还能打<sep><cmd>REPORT_STATUS 血82 弹22<eos>"}]}
+{"id": "SEED-INTEL-000076", "turns": [{"role": "user", "text": "血15弹4"}, {"role": "assistant", "text": "我血快没了<sep><cmd>REPORT_STATUS 血15 弹4<eos>"}]}
+{"id": "SEED-INTEL-000077", "turns": [{"role": "user", "text": "我血66"}, {"role": "assistant", "text": "我血还行<sep><cmd>REPORT_STATUS 血66<eos>"}]}
+{"id": "SEED-INTEL-000078", "turns": [{"role": "user", "text": "[血28 弹7]还能顶不"}, {"role": "assistant", "text": "我还能顶<sep><cmd>REPORT_STATUS 血28 弹7<eos>"}]}
+{"id": "SEED-INTEL-000079", "turns": [{"role": "user", "text": "血45弹16"}, {"role": "assistant", "text": "我剩一半血<sep><cmd>REPORT_STATUS 血45 弹16<eos>"}]}
+{"id": "SEED-INTEL-000080", "turns": [{"role": "user", "text": "[血7 弹1]完了"}, {"role": "assistant", "text": "我挨了一下<sep><cmd>REPORT_STATUS 血7 弹1<eos>"}]}
+{"id": "SEED-INTEL-000081", "turns": [{"role": "user", "text": "[血31 弹10]来个人帮下"}, {"role": "assistant", "text": "我这边要人<sep><cmd>REQUEST_SUPPORT<eos>"}]}
+{"id": "SEED-INTEL-000082", "turns": [{"role": "user", "text": "[血46 弹6]谁来帮下"}, {"role": "assistant", "text": "谁来搭把手<sep><cmd>REQUEST_SUPPORT<eos>"}]}
+{"id": "SEED-INTEL-000083", "turns": [{"role": "user", "text": "[血52 弹9]高台要人"}, {"role": "assistant", "text": "高台要支援<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000084", "turns": [{"role": "user", "text": "[血38 弹5]这边顶不住了"}, {"role": "assistant", "text": "这边顶不住<sep><cmd>REQUEST_SUPPORT<eos>"}]}
+{"id": "SEED-INTEL-000085", "turns": [{"role": "user", "text": "[血19 弹3]快来人啊"}, {"role": "assistant", "text": "快来人<sep><cmd>REQUEST_SUPPORT<eos>"}]}
+{"id": "SEED-INTEL-000086", "turns": [{"role": "user", "text": "[血61 弹13]门口来个人"}, {"role": "assistant", "text": "过来搭把手<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-INTEL-000087", "turns": [{"role": "user", "text": "[血64 弹14]楼梯帮我一把"}, {"role": "assistant", "text": "拉我一把<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000088", "turns": [{"role": "user", "text": "[血29 弹5]低地要支援"}, {"role": "assistant", "text": "低地要人<sep><cmd>REQUEST_SUPPORT 地点低地<eos>"}]}
+{"id": "SEED-INTEL-000089", "turns": [{"role": "user", "text": "[血40 弹6]桥上过来"}, {"role": "assistant", "text": "快过来<sep><cmd>REQUEST_SUPPORT 地点桥<eos>"}]}
+{"id": "SEED-INTEL-000090", "turns": [{"role": "user", "text": "广场救一下"}, {"role": "assistant", "text": "救一下<sep><cmd>REQUEST_SUPPORT 地点广场<eos>"}]}
+{"id": "SEED-INTEL-000091", "turns": [{"role": "user", "text": "[血23 弹2]洞口要人"}, {"role": "assistant", "text": "洞口要人<sep><cmd>REQUEST_SUPPORT 地点洞口<eos>"}]}
+{"id": "SEED-INTEL-000092", "turns": [{"role": "user", "text": "谁来搭把手"}, {"role": "assistant", "text": "谁来帮下<sep><cmd>REQUEST_SUPPORT<eos>"}]}
+{"id": "SEED-INTEL-000093", "turns": [{"role": "user", "text": "[血77 弹20]房顶拉我一把"}, {"role": "assistant", "text": "拉我一把<sep><cmd>REQUEST_SUPPORT 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000094", "turns": [{"role": "user", "text": "路口过来一下"}, {"role": "assistant", "text": "过来一下<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000095", "turns": [{"role": "user", "text": "[血14 弹4]箱子那边顶不住"}, {"role": "assistant", "text": "这边顶不住<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000096", "turns": [{"role": "user", "text": "墙后要人"}, {"role": "assistant", "text": "我这边要人<sep><cmd>REQUEST_SUPPORT 地点墙后<eos>"}]}
+{"id": "SEED-INTEL-000097", "turns": [{"role": "user", "text": "[血58 弹11]拐角帮下"}, {"role": "assistant", "text": "帮我一把<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-000098", "turns": [{"role": "user", "text": "帮我顶一下"}, {"role": "assistant", "text": "帮我顶一下<sep><cmd>REQUEST_SUPPORT<eos>"}]}
+{"id": "SEED-INTEL-000099", "turns": [{"role": "user", "text": "[血9 弹0]撤离点拉我"}, {"role": "assistant", "text": "拉我一把<sep><cmd>REQUEST_SUPPORT 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-000100", "turns": [{"role": "user", "text": "[血33 弹7]补给点快来"}, {"role": "assistant", "text": "快来人<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-INTEL-000101", "turns": [{"role": "user", "text": "[血87 弹12]高台有人吗"}, {"role": "assistant", "text": "高台站着一个<sep><cmd>REPORT_ENEMY 地点高台 数量一<eos>"}]}
+{"id": "SEED-INTEL-000102", "turns": [{"role": "user", "text": "[血33 弹20]高台那边情况"}, {"role": "assistant", "text": "高台边趴着一个<sep><cmd>REPORT_ENEMY 地点高台 数量一<eos>"}]}
+{"id": "SEED-INTEL-000103", "turns": [{"role": "user", "text": "台子上有几个敌人"}, {"role": "assistant", "text": "台顶一个在瞄<sep><cmd>REPORT_ENEMY 地点高台 数量一<eos>"}]}
+{"id": "SEED-INTEL-000104", "turns": [{"role": "user", "text": "上面有人守着吧"}, {"role": "assistant", "text": "上面蹲着一个<sep><cmd>REPORT_ENEMY 地点高台 数量一<eos>"}]}
+{"id": "SEED-INTEL-000105", "turns": [{"role": "user", "text": "谁在高台上"}, {"role": "assistant", "text": "高台那有个影子<sep><cmd>REPORT_ENEMY 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000106", "turns": [{"role": "user", "text": "低地有敌人没有"}, {"role": "assistant", "text": "低地那边冒头了<sep><cmd>REPORT_ENEMY 地点低地 距离远<eos>"}]}
+{"id": "SEED-INTEL-000107", "turns": [{"role": "user", "text": "下面几个人"}, {"role": "assistant", "text": "低地两个在挪<sep><cmd>REPORT_ENEMY 地点低地 数量两<eos>"}]}
+{"id": "SEED-INTEL-000108", "turns": [{"role": "user", "text": "低地那边看得清吗"}, {"role": "assistant", "text": "低地一个在跑<sep><cmd>REPORT_ENEMY 地点低地 数量一<eos>"}]}
+{"id": "SEED-INTEL-000109", "turns": [{"role": "user", "text": "洼地里是不是有人"}, {"role": "assistant", "text": "低地一个刚闪过去<sep><cmd>REPORT_ENEMY 地点低地 数量一<eos>"}]}
+{"id": "SEED-INTEL-000110", "turns": [{"role": "user", "text": "[血61 弹5]低地几个"}, {"role": "assistant", "text": "低地那有三个<sep><cmd>REPORT_ENEMY 地点低地 数量三<eos>"}]}
+{"id": "SEED-INTEL-000111", "turns": [{"role": "user", "text": "[血45 弹14]下面多少人"}, {"role": "assistant", "text": "低地人不少好几个<sep><cmd>REPORT_ENEMY 地点低地 数量多<eos>"}]}
+{"id": "SEED-INTEL-000112", "turns": [{"role": "user", "text": "[血70 弹9]楼梯口有人"}, {"role": "assistant", "text": "楼梯口两个<sep><cmd>REPORT_ENEMY 地点楼梯 数量两<eos>"}]}
+{"id": "SEED-INTEL-000113", "turns": [{"role": "user", "text": "楼梯上几个"}, {"role": "assistant", "text": "楼梯上蹲着一个<sep><cmd>REPORT_ENEMY 地点楼梯 数量一<eos>"}]}
+{"id": "SEED-INTEL-000114", "turns": [{"role": "user", "text": "梯子那边啥情况"}, {"role": "assistant", "text": "楼梯拐上来一个<sep><cmd>REPORT_ENEMY 地点楼梯 数量一<eos>"}]}
+{"id": "SEED-INTEL-000115", "turns": [{"role": "user", "text": "楼梯间有人没"}, {"role": "assistant", "text": "楼梯间一个在动<sep><cmd>REPORT_ENEMY 地点楼梯 数量一<eos>"}]}
+{"id": "SEED-INTEL-000116", "turns": [{"role": "user", "text": "上楼的注意没"}, {"role": "assistant", "text": "楼梯那下来一个<sep><cmd>REPORT_ENEMY 地点楼梯 数量一<eos>"}]}
+{"id": "SEED-INTEL-000117", "turns": [{"role": "user", "text": "阶梯上有人吗"}, {"role": "assistant", "text": "台阶上趴着一个<sep><cmd>REPORT_ENEMY 地点楼梯 数量一<eos>"}]}
+{"id": "SEED-INTEL-000118", "turns": [{"role": "user", "text": "门口有人把着吗"}, {"role": "assistant", "text": "门口有人，一个<sep><cmd>REPORT_ENEMY 地点门口 数量一<eos>"}]}
+{"id": "SEED-INTEL-000119", "turns": [{"role": "user", "text": "门那边几个"}, {"role": "assistant", "text": "门边站着俩<sep><cmd>REPORT_ENEMY 地点门口 数量两<eos>"}]}
+{"id": "SEED-INTEL-000120", "turns": [{"role": "user", "text": "[血92 弹25]门口情况咋样"}, {"role": "assistant", "text": "门口一个在晃<sep><cmd>REPORT_ENEMY 地点门口 数量一<eos>"}]}
+{"id": "SEED-INTEL-000121", "turns": [{"role": "user", "text": "[血18 弹7]门里有人吗"}, {"role": "assistant", "text": "门里头一个探头<sep><cmd>REPORT_ENEMY 地点门口 数量一<eos>"}]}
+{"id": "SEED-INTEL-000122", "turns": [{"role": "user", "text": "入口那头几个"}, {"role": "assistant", "text": "门口好几个在堵<sep><cmd>REPORT_ENEMY 地点门口 数量多<eos>"}]}
+{"id": "SEED-INTEL-000123", "turns": [{"role": "user", "text": "房顶上有人吗"}, {"role": "assistant", "text": "房顶趴着呢<sep><cmd>REPORT_ENEMY 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000124", "turns": [{"role": "user", "text": "屋顶几个"}, {"role": "assistant", "text": "屋顶一个在架枪<sep><cmd>REPORT_ENEMY 地点房顶 数量一<eos>"}]}
+{"id": "SEED-INTEL-000125", "turns": [{"role": "user", "text": "楼上有人没"}, {"role": "assistant", "text": "房顶上俩在走<sep><cmd>REPORT_ENEMY 地点房顶 数量两<eos>"}]}
+{"id": "SEED-INTEL-000126", "turns": [{"role": "user", "text": "顶上看见没"}, {"role": "assistant", "text": "顶上那个在瞄<sep><cmd>REPORT_ENEMY 地点房顶 数量一<eos>"}]}
+{"id": "SEED-INTEL-000127", "turns": [{"role": "user", "text": "房顶那边几个人"}, {"role": "assistant", "text": "房顶边上三个<sep><cmd>REPORT_ENEMY 地点房顶 数量三<eos>"}]}
+{"id": "SEED-INTEL-000128", "turns": [{"role": "user", "text": "天花板上有动静吗"}, {"role": "assistant", "text": "房顶一个影子晃过<sep><cmd>REPORT_ENEMY 地点房顶 数量一<eos>"}]}
+{"id": "SEED-INTEL-000129", "turns": [{"role": "user", "text": "[血76 弹11]洞口那有动静吗"}, {"role": "assistant", "text": "洞口有人探头<sep><cmd>REPORT_ENEMY 地点洞口<eos>"}]}
+{"id": "SEED-INTEL-000130", "turns": [{"role": "user", "text": "[血50 弹6]洞口几个"}, {"role": "assistant", "text": "洞口一个刚缩回去<sep><cmd>REPORT_ENEMY 地点洞口 数量一<eos>"}]}
+{"id": "SEED-INTEL-000131", "turns": [{"role": "user", "text": "[血41 弹18]洞里有人吗"}, {"role": "assistant", "text": "洞里两个堵着<sep><cmd>REPORT_ENEMY 地点洞口 数量两<eos>"}]}
+{"id": "SEED-INTEL-000132", "turns": [{"role": "user", "text": "那个洞里几个"}, {"role": "assistant", "text": "洞口那三个<sep><cmd>REPORT_ENEMY 地点洞口 数量三<eos>"}]}
+{"id": "SEED-INTEL-000133", "turns": [{"role": "user", "text": "洞口安全不"}, {"role": "assistant", "text": "洞口一个蹲着<sep><cmd>REPORT_ENEMY 地点洞口 数量一<eos>"}]}
+{"id": "SEED-INTEL-000134", "turns": [{"role": "user", "text": "隧道里有人吗"}, {"role": "assistant", "text": "隧道里听见脚步<sep><cmd>REPORT_ENEMY 地点隧道 距离近<eos>"}]}
+{"id": "SEED-INTEL-000135", "turns": [{"role": "user", "text": "隧道那边几个"}, {"role": "assistant", "text": "隧道那头一个<sep><cmd>REPORT_ENEMY 地点隧道 数量一<eos>"}]}
+{"id": "SEED-INTEL-000136", "turns": [{"role": "user", "text": "地道里几个敌人"}, {"role": "assistant", "text": "地道里俩在走<sep><cmd>REPORT_ENEMY 地点隧道 数量两<eos>"}]}
+{"id": "SEED-INTEL-000137", "turns": [{"role": "user", "text": "隧道里头有人吗"}, {"role": "assistant", "text": "隧道一个在摸过来<sep><cmd>REPORT_ENEMY 地点隧道 数量一<eos>"}]}
+{"id": "SEED-INTEL-000138", "turns": [{"role": "user", "text": "隧道深处几个"}, {"role": "assistant", "text": "隧道里面好几个<sep><cmd>REPORT_ENEMY 地点隧道 数量多<eos>"}]}
+{"id": "SEED-INTEL-000139", "turns": [{"role": "user", "text": "[血64 弹13]桥上有人吗"}, {"role": "assistant", "text": "桥那头看见一个<sep><cmd>REPORT_ENEMY 地点桥 数量一<eos>"}]}
+{"id": "SEED-INTEL-000140", "turns": [{"role": "user", "text": "[血38 弹4]桥上几个"}, {"role": "assistant", "text": "桥中间俩<sep><cmd>REPORT_ENEMY 地点桥 数量两<eos>"}]}
+{"id": "SEED-INTEL-000141", "turns": [{"role": "user", "text": "[血81 弹22]过桥那边几个"}, {"role": "assistant", "text": "桥对面三个<sep><cmd>REPORT_ENEMY 地点桥 数量三<eos>"}]}
+{"id": "SEED-INTEL-000142", "turns": [{"role": "user", "text": "桥底下藏着人没"}, {"role": "assistant", "text": "桥下有人影<sep><cmd>REPORT_ENEMY 地点桥 距离近<eos>"}]}
+{"id": "SEED-INTEL-000143", "turns": [{"role": "user", "text": "桥面有几个"}, {"role": "assistant", "text": "桥上一个在跑<sep><cmd>REPORT_ENEMY 地点桥 数量一<eos>"}]}
+{"id": "SEED-INTEL-000144", "turns": [{"role": "user", "text": "那座桥谁在守"}, {"role": "assistant", "text": "桥那端蹲着一个<sep><cmd>REPORT_ENEMY 地点桥 数量一<eos>"}]}
+{"id": "SEED-INTEL-000145", "turns": [{"role": "user", "text": "路口有人吗"}, {"role": "assistant", "text": "路口三个，别过去<sep><cmd>REPORT_ENEMY 地点路口 数量三<eos>"}]}
+{"id": "SEED-INTEL-000146", "turns": [{"role": "user", "text": "十字口几个"}, {"role": "assistant", "text": "十字口一个在转<sep><cmd>REPORT_ENEMY 地点路口 数量一<eos>"}]}
+{"id": "SEED-INTEL-000147", "turns": [{"role": "user", "text": "岔路口那边"}, {"role": "assistant", "text": "岔路两个在晃<sep><cmd>REPORT_ENEMY 地点路口 数量两<eos>"}]}
+{"id": "SEED-INTEL-000148", "turns": [{"role": "user", "text": "路口几个敌人"}, {"role": "assistant", "text": "路口一个站着<sep><cmd>REPORT_ENEMY 地点路口 数量一<eos>"}]}
+{"id": "SEED-INTEL-000149", "turns": [{"role": "user", "text": "[血55 弹10]路口那几个"}, {"role": "assistant", "text": "路口那边好几个<sep><cmd>REPORT_ENEMY 地点路口 数量多<eos>"}]}
+{"id": "SEED-INTEL-000150", "turns": [{"role": "user", "text": "[血27 弹2]拐过去有人没"}, {"role": "assistant", "text": "路口边上有个<sep><cmd>REPORT_ENEMY 地点路口 数量一<eos>"}]}
+{"id": "SEED-INTEL-000151", "turns": [{"role": "user", "text": "[血73 弹16]广场几个"}, {"role": "assistant", "text": "广场中间两个<sep><cmd>REPORT_ENEMY 地点广场 数量两<eos>"}]}
+{"id": "SEED-INTEL-000152", "turns": [{"role": "user", "text": "广场上有人吗"}, {"role": "assistant", "text": "广场上一个在转圈<sep><cmd>REPORT_ENEMY 地点广场 数量一<eos>"}]}
+{"id": "SEED-INTEL-000153", "turns": [{"role": "user", "text": "广场那边几个敌人"}, {"role": "assistant", "text": "广场那头三个<sep><cmd>REPORT_ENEMY 地点广场 数量三<eos>"}]}
+{"id": "SEED-INTEL-000154", "turns": [{"role": "user", "text": "空场里有人没"}, {"role": "assistant", "text": "广场边一个蹲着<sep><cmd>REPORT_ENEMY 地点广场 数量一<eos>"}]}
+{"id": "SEED-INTEL-000155", "turns": [{"role": "user", "text": "广场中心几个"}, {"role": "assistant", "text": "广场上好几个<sep><cmd>REPORT_ENEMY 地点广场 数量多<eos>"}]}
+{"id": "SEED-INTEL-000156", "turns": [{"role": "user", "text": "箱子后面有人吗"}, {"role": "assistant", "text": "箱子后面蹲着一个<sep><cmd>REPORT_ENEMY 地点箱子 数量一<eos>"}]}
+{"id": "SEED-INTEL-000157", "turns": [{"role": "user", "text": "箱堆那边几个"}, {"role": "assistant", "text": "箱堆后两个<sep><cmd>REPORT_ENEMY 地点箱子 数量两<eos>"}]}
+{"id": "SEED-INTEL-000158", "turns": [{"role": "user", "text": "箱子那有动静吗"}, {"role": "assistant", "text": "箱子边一个在动<sep><cmd>REPORT_ENEMY 地点箱子 数量一<eos>"}]}
+{"id": "SEED-INTEL-000159", "turns": [{"role": "user", "text": "[血49 弹7]箱后几个"}, {"role": "assistant", "text": "箱子后三个挤着<sep><cmd>REPORT_ENEMY 地点箱子 数量三<eos>"}]}
+{"id": "SEED-INTEL-000160", "turns": [{"role": "user", "text": "[血66 弹19]箱子旁边有人"}, {"role": "assistant", "text": "箱旁一个探头<sep><cmd>REPORT_ENEMY 地点箱子 数量一<eos>"}]}
+{"id": "SEED-INTEL-000161", "turns": [{"role": "user", "text": "[血35 弹1]那堆箱子几个"}, {"role": "assistant", "text": "箱子那好几个<sep><cmd>REPORT_ENEMY 地点箱子 数量多<eos>"}]}
+{"id": "SEED-INTEL-000162", "turns": [{"role": "user", "text": "墙后面有人吗"}, {"role": "assistant", "text": "墙后有个在动<sep><cmd>REPORT_ENEMY 地点墙后<eos>"}]}
+{"id": "SEED-INTEL-000163", "turns": [{"role": "user", "text": "墙那边几个"}, {"role": "assistant", "text": "墙后一个探头<sep><cmd>REPORT_ENEMY 地点墙后 数量一<eos>"}]}
+{"id": "SEED-INTEL-000164", "turns": [{"role": "user", "text": "墙根藏着人没"}, {"role": "assistant", "text": "墙根蹲着俩<sep><cmd>REPORT_ENEMY 地点墙后 数量两<eos>"}]}
+{"id": "SEED-INTEL-000165", "turns": [{"role": "user", "text": "墙角那边几个"}, {"role": "assistant", "text": "墙后三个在挪<sep><cmd>REPORT_ENEMY 地点墙后 数量三<eos>"}]}
+{"id": "SEED-INTEL-000166", "turns": [{"role": "user", "text": "墙后安全吗"}, {"role": "assistant", "text": "墙后有人，不少<sep><cmd>REPORT_ENEMY 地点墙后 数量多<eos>"}]}
+{"id": "SEED-INTEL-000167", "turns": [{"role": "user", "text": "拐角有人吗"}, {"role": "assistant", "text": "拐角刚过去一个<sep><cmd>REPORT_ENEMY 地点拐角 数量一<eos>"}]}
+{"id": "SEED-INTEL-000168", "turns": [{"role": "user", "text": "转角那边几个"}, {"role": "assistant", "text": "转角一个在等<sep><cmd>REPORT_ENEMY 地点拐角 数量一<eos>"}]}
+{"id": "SEED-INTEL-000169", "turns": [{"role": "user", "text": "[血58 弹11]拐角几个"}, {"role": "assistant", "text": "拐角两个贴着墙<sep><cmd>REPORT_ENEMY 地点拐角 数量两<eos>"}]}
+{"id": "SEED-INTEL-000170", "turns": [{"role": "user", "text": "[血44 弹5]转过去有人没"}, {"role": "assistant", "text": "拐角那有三个<sep><cmd>REPORT_ENEMY 地点拐角 数量三<eos>"}]}
+{"id": "SEED-INTEL-000171", "turns": [{"role": "user", "text": "[血90 弹28]拐弯处几个"}, {"role": "assistant", "text": "拐弯处一个在瞄<sep><cmd>REPORT_ENEMY 地点拐角 数量一<eos>"}]}
+{"id": "SEED-INTEL-000172", "turns": [{"role": "user", "text": "通道里有人吗"}, {"role": "assistant", "text": "通道里两个<sep><cmd>REPORT_ENEMY 地点通道 数量两<eos>"}]}
+{"id": "SEED-INTEL-000173", "turns": [{"role": "user", "text": "走廊那边几个"}, {"role": "assistant", "text": "走廊一个在走<sep><cmd>REPORT_ENEMY 地点通道 数量一<eos>"}]}
+{"id": "SEED-INTEL-000174", "turns": [{"role": "user", "text": "过道里几个敌人"}, {"role": "assistant", "text": "过道三个<sep><cmd>REPORT_ENEMY 地点通道 数量三<eos>"}]}
+{"id": "SEED-INTEL-000175", "turns": [{"role": "user", "text": "这条道有人没"}, {"role": "assistant", "text": "通道那头有人影<sep><cmd>REPORT_ENEMY 地点通道 距离远<eos>"}]}
+{"id": "SEED-INTEL-000176", "turns": [{"role": "user", "text": "通道深处几个"}, {"role": "assistant", "text": "通道里好几个<sep><cmd>REPORT_ENEMY 地点通道 数量多<eos>"}]}
+{"id": "SEED-INTEL-000177", "turns": [{"role": "user", "text": "走廊尽头有人吗"}, {"role": "assistant", "text": "通道尽头一个蹲着<sep><cmd>REPORT_ENEMY 地点通道 数量一<eos>"}]}
+{"id": "SEED-INTEL-000178", "turns": [{"role": "user", "text": "空地上有人吗"}, {"role": "assistant", "text": "开阔地上一个在跑<sep><cmd>REPORT_ENEMY 地点开阔地 数量一<eos>"}]}
+{"id": "SEED-INTEL-000179", "turns": [{"role": "user", "text": "[血62 弹9]空地几个"}, {"role": "assistant", "text": "空地两个在冲<sep><cmd>REPORT_ENEMY 地点开阔地 数量两<eos>"}]}
+{"id": "SEED-INTEL-000180", "turns": [{"role": "user", "text": "[血36 弹3]开阔地几个敌人"}, {"role": "assistant", "text": "开阔地三个散开<sep><cmd>REPORT_ENEMY 地点开阔地 数量三<eos>"}]}
+{"id": "SEED-INTEL-000181", "turns": [{"role": "user", "text": "[血77 弹21]那片空地有人"}, {"role": "assistant", "text": "空地上一个站着的<sep><cmd>REPORT_ENEMY 地点开阔地 数量一<eos>"}]}
+{"id": "SEED-INTEL-000182", "turns": [{"role": "user", "text": "外面空地几个"}, {"role": "assistant", "text": "空地那边好几个<sep><cmd>REPORT_ENEMY 地点开阔地 数量多<eos>"}]}
+{"id": "SEED-INTEL-000183", "turns": [{"role": "user", "text": "出生点有人吗"}, {"role": "assistant", "text": "出生点那边一个<sep><cmd>REPORT_ENEMY 地点出生点 数量一<eos>"}]}
+{"id": "SEED-INTEL-000184", "turns": [{"role": "user", "text": "对面出生地几个"}, {"role": "assistant", "text": "出生地俩在走<sep><cmd>REPORT_ENEMY 地点出生点 数量两<eos>"}]}
+{"id": "SEED-INTEL-000185", "turns": [{"role": "user", "text": "他们出生点几个"}, {"role": "assistant", "text": "出生点三个<sep><cmd>REPORT_ENEMY 地点出生点 数量三<eos>"}]}
+{"id": "SEED-INTEL-000186", "turns": [{"role": "user", "text": "重生那头有人没"}, {"role": "assistant", "text": "出生点一个在晃<sep><cmd>REPORT_ENEMY 地点出生点 数量一<eos>"}]}
+{"id": "SEED-INTEL-000187", "turns": [{"role": "user", "text": "出生那边几个人"}, {"role": "assistant", "text": "出生点那边人挺多<sep><cmd>REPORT_ENEMY 地点出生点 数量多<eos>"}]}
+{"id": "SEED-INTEL-000188", "turns": [{"role": "user", "text": "撤离点有人吗"}, {"role": "assistant", "text": "撤离点守着人<sep><cmd>REPORT_ENEMY 地点撤离点 距离中<eos>"}]}
+{"id": "SEED-INTEL-000189", "turns": [{"role": "user", "text": "[血48 弹6]撤离点几个"}, {"role": "assistant", "text": "撤离点一个蹲着<sep><cmd>REPORT_ENEMY 地点撤离点 数量一<eos>"}]}
+{"id": "SEED-INTEL-000190", "turns": [{"role": "user", "text": "[血69 弹15]撤的地方有人没"}, {"role": "assistant", "text": "撤离点俩在守<sep><cmd>REPORT_ENEMY 地点撤离点 数量两<eos>"}]}
+{"id": "SEED-INTEL-000191", "turns": [{"role": "user", "text": "[血25 弹2]撤离那几个"}, {"role": "assistant", "text": "撤离点三个围着<sep><cmd>REPORT_ENEMY 地点撤离点 数量三<eos>"}]}
+{"id": "SEED-INTEL-000192", "turns": [{"role": "user", "text": "撤走那边几个敌人"}, {"role": "assistant", "text": "撤离点一个在转<sep><cmd>REPORT_ENEMY 地点撤离点 数量一<eos>"}]}
+{"id": "SEED-INTEL-000193", "turns": [{"role": "user", "text": "出口有人守吗"}, {"role": "assistant", "text": "撤离点好几个在等<sep><cmd>REPORT_ENEMY 地点撤离点 数量多<eos>"}]}
+{"id": "SEED-INTEL-000194", "turns": [{"role": "user", "text": "补给点有人吗"}, {"role": "assistant", "text": "补给点有人蹲着<sep><cmd>REPORT_ENEMY 地点补给点 距离中<eos>"}]}
+{"id": "SEED-INTEL-000195", "turns": [{"role": "user", "text": "补给站几个"}, {"role": "assistant", "text": "补给站一个在摸<sep><cmd>REPORT_ENEMY 地点补给点 数量一<eos>"}]}
+{"id": "SEED-INTEL-000196", "turns": [{"role": "user", "text": "补给那边几个人"}, {"role": "assistant", "text": "补给点两个在翻<sep><cmd>REPORT_ENEMY 地点补给点 数量两<eos>"}]}
+{"id": "SEED-INTEL-000197", "turns": [{"role": "user", "text": "物资点有人没"}, {"role": "assistant", "text": "补给点三个在拿东西<sep><cmd>REPORT_ENEMY 地点补给点 数量三<eos>"}]}
+{"id": "SEED-INTEL-000198", "turns": [{"role": "user", "text": "补给那头几个敌人"}, {"role": "assistant", "text": "补给点那边人不少<sep><cmd>REPORT_ENEMY 地点补给点 数量多<eos>"}]}
+{"id": "SEED-INTEL-000199", "turns": [{"role": "user", "text": "你血还有多少"}, {"role": "assistant", "text": "我血还剩一半<sep><cmd>REPORT_STATUS 血50<eos>"}]}
+{"id": "SEED-INTEL-000200", "turns": [{"role": "user", "text": "你血还撑得住吗"}, {"role": "assistant", "text": "我快没血了<sep><cmd>REPORT_STATUS 血8<eos>"}]}
+{"id": "SEED-INTEL-000201", "turns": [{"role": "user", "text": "你血是不是满了"}, {"role": "assistant", "text": "我满血着呢<sep><cmd>REPORT_STATUS 血99<eos>"}]}
+{"id": "SEED-INTEL-000202", "turns": [{"role": "user", "text": "你还剩多少血"}, {"role": "assistant", "text": "我就剩几滴了<sep><cmd>REPORT_STATUS 血4<eos>"}]}
+{"id": "SEED-INTEL-000203", "turns": [{"role": "user", "text": "你子弹还剩多少"}, {"role": "assistant", "text": "弹药不多了<sep><cmd>REPORT_STATUS 弹3<eos>"}]}
+{"id": "SEED-INTEL-000204", "turns": [{"role": "user", "text": "你还有几个弹匣"}, {"role": "assistant", "text": "我还有两个弹匣<sep><cmd>REPORT_STATUS 弹2<eos>"}]}
+{"id": "SEED-INTEL-000205", "turns": [{"role": "user", "text": "你子弹打完了吗"}, {"role": "assistant", "text": "我打空了<sep><cmd>REPORT_STATUS 弹0<eos>"}]}
+{"id": "SEED-INTEL-000206", "turns": [{"role": "user", "text": "你现在在哪儿"}, {"role": "assistant", "text": "我在补给点<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000207", "turns": [{"role": "user", "text": "你躲在哪儿了"}, {"role": "assistant", "text": "我在高台上面<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000208", "turns": [{"role": "user", "text": "你跟在我后面吗"}, {"role": "assistant", "text": "我跟着你呢<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000209", "turns": [{"role": "user", "text": "你那边怎么样"}, {"role": "assistant", "text": "我这边没事<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000210", "turns": [{"role": "user", "text": "你挨了几枪"}, {"role": "assistant", "text": "我挨了两枪<sep><cmd>REPORT_STATUS 血70<eos>"}]}
+{"id": "SEED-INTEL-000211", "turns": [{"role": "user", "text": "你还行不行"}, {"role": "assistant", "text": "我还扛得住<sep><cmd>REPORT_STATUS 血40<eos>"}]}
+{"id": "SEED-INTEL-000212", "turns": [{"role": "user", "text": "你血条还剩啥"}, {"role": "assistant", "text": "我血条见底了<sep><cmd>REPORT_STATUS 血6<eos>"}]}
+{"id": "SEED-INTEL-000213", "turns": [{"role": "user", "text": "你子弹还有多少"}, {"role": "assistant", "text": "我子弹还剩半匣<sep><cmd>REPORT_STATUS 弹15<eos>"}]}
+{"id": "SEED-INTEL-000214", "turns": [{"role": "user", "text": "你在门口吗"}, {"role": "assistant", "text": "我在门口蹲着<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000215", "turns": [{"role": "user", "text": "你跑哪去了"}, {"role": "assistant", "text": "我刚躲进隧道<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000216", "turns": [{"role": "user", "text": "你血快没了吧"}, {"role": "assistant", "text": "我血快干了<sep><cmd>REPORT_STATUS 血7<eos>"}]}
+{"id": "SEED-INTEL-000217", "turns": [{"role": "user", "text": "你还能打吗"}, {"role": "assistant", "text": "我还好能打<sep><cmd>REPORT_STATUS 血60<eos>"}]}
+{"id": "SEED-INTEL-000218", "turns": [{"role": "user", "text": "你弹匣满没满"}, {"role": "assistant", "text": "我弹匣满着<sep><cmd>REPORT_STATUS 弹30<eos>"}]}
+{"id": "SEED-INTEL-000219", "turns": [{"role": "user", "text": "你在楼梯那边吗"}, {"role": "assistant", "text": "我在楼梯这儿<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000220", "turns": [{"role": "user", "text": "你掉血了没"}, {"role": "assistant", "text": "我掉了一点血<sep><cmd>REPORT_STATUS 血85<eos>"}]}
+{"id": "SEED-INTEL-000221", "turns": [{"role": "user", "text": "你还撑得住吗"}, {"role": "assistant", "text": "我快撑不住了<sep><cmd>REPORT_STATUS 血9<eos>"}]}
+{"id": "SEED-INTEL-000222", "turns": [{"role": "user", "text": "你还有几匣子弹"}, {"role": "assistant", "text": "我还剩一匣子弹<sep><cmd>REPORT_STATUS 弹12<eos>"}]}
+{"id": "SEED-INTEL-000223", "turns": [{"role": "user", "text": "你在桥上吗"}, {"role": "assistant", "text": "我在桥上待着<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000224", "turns": [{"role": "user", "text": "你还有子弹吗"}, {"role": "assistant", "text": "我没子弹了<sep><cmd>REPORT_STATUS 弹0<eos>"}]}
+{"id": "SEED-INTEL-000225", "turns": [{"role": "user", "text": "你血还剩大半吧"}, {"role": "assistant", "text": "我血还有大半<sep><cmd>REPORT_STATUS 血75<eos>"}]}
+{"id": "SEED-INTEL-000226", "turns": [{"role": "user", "text": "你在房顶吗"}, {"role": "assistant", "text": "我在房顶趴着<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000227", "turns": [{"role": "user", "text": "你在箱子旁边吗"}, {"role": "assistant", "text": "我就在箱子旁<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000228", "turns": [{"role": "user", "text": "你还能跑动吗"}, {"role": "assistant", "text": "我还行还能跑<sep><cmd>REPORT_STATUS 血65<eos>"}]}
+{"id": "SEED-INTEL-000229", "turns": [{"role": "user", "text": "你子弹剩几发"}, {"role": "assistant", "text": "我剩三发子弹<sep><cmd>REPORT_STATUS 弹3<eos>"}]}
+{"id": "SEED-INTEL-000230", "turns": [{"role": "user", "text": "你在洞口吗"}, {"role": "assistant", "text": "我在洞口这儿<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000231", "turns": [{"role": "user", "text": "你血掉得快吗"}, {"role": "assistant", "text": "我血掉得挺快<sep><cmd>REPORT_STATUS 血30<eos>"}]}
+{"id": "SEED-INTEL-000232", "turns": [{"role": "user", "text": "你跟上来了吗"}, {"role": "assistant", "text": "我跟着你走呢<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000233", "turns": [{"role": "user", "text": "你藏在什么地方"}, {"role": "assistant", "text": "我在墙后躲着<sep><cmd>REPORT_STATUS 目标我<eos>"}]}
+{"id": "SEED-INTEL-000234", "turns": [{"role": "user", "text": "[血45 弹8]你弹药还有几匣"}, {"role": "assistant", "text": "我还有好几匣<sep><cmd>REPORT_STATUS 血45 弹8<eos>"}]}
+{"id": "SEED-INTEL-000235", "turns": [{"role": "user", "text": "[血20 弹3]你血是不是快没了"}, {"role": "assistant", "text": "我血快空了<sep><cmd>REPORT_STATUS 血20 弹3<eos>"}]}
+{"id": "SEED-INTEL-000236", "turns": [{"role": "user", "text": "[血60 弹5]你人在哪儿呢"}, {"role": "assistant", "text": "我在路口等你<sep><cmd>REPORT_STATUS 血60 弹5<eos>"}]}
+{"id": "SEED-INTEL-000237", "turns": [{"role": "user", "text": "[血80 弹20]你子弹够不够"}, {"role": "assistant", "text": "我子弹够用<sep><cmd>REPORT_STATUS 血80 弹20<eos>"}]}
+{"id": "SEED-INTEL-000238", "turns": [{"role": "user", "text": "[血15 弹0]你是不是挨打了"}, {"role": "assistant", "text": "我挨了一枪<sep><cmd>REPORT_STATUS 血15 弹0<eos>"}]}
+{"id": "SEED-INTEL-000239", "turns": [{"role": "user", "text": "[血55 弹18]你躲哪块了"}, {"role": "assistant", "text": "我在广场这边<sep><cmd>REPORT_STATUS 血55 弹18<eos>"}]}
+{"id": "SEED-INTEL-000240", "turns": [{"role": "user", "text": "[血70 弹25]你还能接着打吗"}, {"role": "assistant", "text": "我还能再打会<sep><cmd>REPORT_STATUS 血70 弹25<eos>"}]}
+{"id": "SEED-INTEL-000241", "turns": [{"role": "user", "text": "[血90 弹30]你还剩几匣弹"}, {"role": "assistant", "text": "我就剩一个匣<sep><cmd>REPORT_STATUS 血90 弹30<eos>"}]}
+{"id": "SEED-INTEL-000242", "turns": [{"role": "user", "text": "[血25 弹2]你在哪个拐角"}, {"role": "assistant", "text": "我在拐角蹲着<sep><cmd>REPORT_STATUS 血25 弹2<eos>"}]}
+{"id": "SEED-INTEL-000243", "turns": [{"role": "user", "text": "[血50 弹10]你血还剩多少"}, {"role": "assistant", "text": "我血还剩一点<sep><cmd>REPORT_STATUS 血50 弹10<eos>"}]}
+{"id": "SEED-INTEL-000244", "turns": [{"role": "user", "text": "[血40 弹14]你跟在我后头吗"}, {"role": "assistant", "text": "我跟着你后面<sep><cmd>REPORT_STATUS 血40 弹14<eos>"}]}
+{"id": "SEED-INTEL-000245", "turns": [{"role": "user", "text": "[血10 弹1]你钻哪条道了"}, {"role": "assistant", "text": "我在通道里面<sep><cmd>REPORT_STATUS 血10 弹1<eos>"}]}
+{"id": "SEED-INTEL-000246", "turns": [{"role": "user", "text": "[血65 弹16]你弹匣还满吗"}, {"role": "assistant", "text": "我弹匣快空了<sep><cmd>REPORT_STATUS 血65 弹16<eos>"}]}
+{"id": "SEED-INTEL-000247", "turns": [{"role": "user", "text": "[血35 弹6]你那边危险不"}, {"role": "assistant", "text": "我这边挺安全<sep><cmd>REPORT_STATUS 血35 弹6<eos>"}]}
+{"id": "SEED-INTEL-000248", "turns": [{"role": "user", "text": "[血28 弹11]你在低地吗"}, {"role": "assistant", "text": "我在低地这边<sep><cmd>REPORT_STATUS 血28 弹11<eos>"}]}
+{"id": "SEED-INTEL-000249", "turns": [{"role": "user", "text": "叫个人过来帮忙"}, {"role": "assistant", "text": "我叫人了<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000250", "turns": [{"role": "user", "text": "你帮我喊一下"}, {"role": "assistant", "text": "我去喊一下<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000251", "turns": [{"role": "user", "text": "你跟他们说一声"}, {"role": "assistant", "text": "我这就说<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-INTEL-000252", "turns": [{"role": "user", "text": "你喊过了没有"}, {"role": "assistant", "text": "已经喊了<sep><cmd>REQUEST_SUPPORT 地点低地<eos>"}]}
+{"id": "SEED-INTEL-000253", "turns": [{"role": "user", "text": "人还得等多久"}, {"role": "assistant", "text": "人一会儿就到<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000254", "turns": [{"role": "user", "text": "能拉个人过来吗"}, {"role": "assistant", "text": "我拉一个过来<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000255", "turns": [{"role": "user", "text": "你叫了几个"}, {"role": "assistant", "text": "我叫了两个<sep><cmd>REQUEST_SUPPORT 地点广场<eos>"}]}
+{"id": "SEED-INTEL-000256", "turns": [{"role": "user", "text": "你叫得动人吗"}, {"role": "assistant", "text": "我叫不动人<sep><cmd>REQUEST_SUPPORT 地点墙后<eos>"}]}
+{"id": "SEED-INTEL-000257", "turns": [{"role": "user", "text": "有人理你吗"}, {"role": "assistant", "text": "没人应我<sep><cmd>REQUEST_SUPPORT 地点洞口<eos>"}]}
+{"id": "SEED-INTEL-000258", "turns": [{"role": "user", "text": "再喊一遍试试"}, {"role": "assistant", "text": "我再说一遍<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-000259", "turns": [{"role": "user", "text": "去叫人过来啊"}, {"role": "assistant", "text": "我去叫人过来<sep><cmd>REQUEST_SUPPORT 地点隧道<eos>"}]}
+{"id": "SEED-INTEL-000260", "turns": [{"role": "user", "text": "你喊了几个人"}, {"role": "assistant", "text": "我喊了俩人<sep><cmd>REQUEST_SUPPORT 地点桥<eos>"}]}
+{"id": "SEED-INTEL-000261", "turns": [{"role": "user", "text": "人什么时候来"}, {"role": "assistant", "text": "人马上就来<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-INTEL-000262", "turns": [{"role": "user", "text": "帮我叫人了吗"}, {"role": "assistant", "text": "我帮你叫了<sep><cmd>REQUEST_SUPPORT 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-000263", "turns": [{"role": "user", "text": "你这就去喊吗"}, {"role": "assistant", "text": "我这就去喊<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-INTEL-000264", "turns": [{"role": "user", "text": "你喊了多久了"}, {"role": "assistant", "text": "我喊了半天<sep><cmd>REQUEST_SUPPORT 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-000265", "turns": [{"role": "user", "text": "有人过来了吗"}, {"role": "assistant", "text": "有个兄弟过来<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-INTEL-000266", "turns": [{"role": "user", "text": "再喊喊看呗"}, {"role": "assistant", "text": "我再喊喊看<sep><cmd>REQUEST_SUPPORT 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000267", "turns": [{"role": "user", "text": "你刚才喊了吗"}, {"role": "assistant", "text": "我刚喊了一声<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000268", "turns": [{"role": "user", "text": "人走到哪了"}, {"role": "assistant", "text": "人已经在路上<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000269", "turns": [{"role": "user", "text": "你去拉人吧"}, {"role": "assistant", "text": "我去拉人去<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-INTEL-000270", "turns": [{"role": "user", "text": "你叫得到人吗"}, {"role": "assistant", "text": "我叫不到人啊<sep><cmd>REQUEST_SUPPORT 地点低地<eos>"}]}
+{"id": "SEED-INTEL-000271", "turns": [{"role": "user", "text": "喊完你就回来"}, {"role": "assistant", "text": "我喊完就回<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000272", "turns": [{"role": "user", "text": "让人过来帮我"}, {"role": "assistant", "text": "我让人过去了<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000273", "turns": [{"role": "user", "text": "再试试喊人"}, {"role": "assistant", "text": "我再试试喊<sep><cmd>REQUEST_SUPPORT 地点广场<eos>"}]}
+{"id": "SEED-INTEL-000274", "turns": [{"role": "user", "text": "你打算怎么说"}, {"role": "assistant", "text": "我这就开口<sep><cmd>REQUEST_SUPPORT 地点墙后<eos>"}]}
+{"id": "SEED-INTEL-000275", "turns": [{"role": "user", "text": "有人答应吗"}, {"role": "assistant", "text": "有两个人答应<sep><cmd>REQUEST_SUPPORT 地点洞口<eos>"}]}
+{"id": "SEED-INTEL-000276", "turns": [{"role": "user", "text": "你喊了几遍了"}, {"role": "assistant", "text": "我喊了好几遍<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-000277", "turns": [{"role": "user", "text": "你马上叫人吗"}, {"role": "assistant", "text": "我马上叫<sep><cmd>REQUEST_SUPPORT 地点隧道<eos>"}]}
+{"id": "SEED-INTEL-000278", "turns": [{"role": "user", "text": "去招呼人过来"}, {"role": "assistant", "text": "我去招呼一下<sep><cmd>REQUEST_SUPPORT 地点桥<eos>"}]}
+{"id": "SEED-INTEL-000279", "turns": [{"role": "user", "text": "你拉了几个人"}, {"role": "assistant", "text": "我拉了两个来<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-INTEL-000280", "turns": [{"role": "user", "text": "人快到了吧"}, {"role": "assistant", "text": "人很快就到<sep><cmd>REQUEST_SUPPORT 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-000281", "turns": [{"role": "user", "text": "他们没理你吗"}, {"role": "assistant", "text": "我喊了没人理<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-INTEL-000282", "turns": [{"role": "user", "text": "你传个话过去"}, {"role": "assistant", "text": "我这就传话<sep><cmd>REQUEST_SUPPORT 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-000283", "turns": [{"role": "user", "text": "你帮我喊人了吗"}, {"role": "assistant", "text": "我帮你喊了<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-INTEL-000284", "turns": [{"role": "user", "text": "[血40 弹9]再去叫一趟"}, {"role": "assistant", "text": "我再去叫一趟<sep><cmd>REQUEST_SUPPORT 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000285", "turns": [{"role": "user", "text": "[血22 弹4]你喊了三个人吗"}, {"role": "assistant", "text": "我喊了三个人<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000286", "turns": [{"role": "user", "text": "[血68 弹15]人都叫齐了吗"}, {"role": "assistant", "text": "人都叫齐了<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000287", "turns": [{"role": "user", "text": "[血33 弹7]你这就去叫吗"}, {"role": "assistant", "text": "我这就去叫<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-INTEL-000288", "turns": [{"role": "user", "text": "[血77 弹22]喊了没人过来吗"}, {"role": "assistant", "text": "我喊了没人来<sep><cmd>REQUEST_SUPPORT 地点低地<eos>"}]}
+{"id": "SEED-INTEL-000289", "turns": [{"role": "user", "text": "[血18 弹2]你找人去了吗"}, {"role": "assistant", "text": "我找人去了<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000290", "turns": [{"role": "user", "text": "[血52 弹11]你马上拉人吗"}, {"role": "assistant", "text": "我马上拉人<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000291", "turns": [{"role": "user", "text": "[血29 弹6]你刚才喊了什么"}, {"role": "assistant", "text": "我喊了一声<sep><cmd>REQUEST_SUPPORT 地点广场<eos>"}]}
+{"id": "SEED-INTEL-000292", "turns": [{"role": "user", "text": "[血61 弹18]再去喊喊呗"}, {"role": "assistant", "text": "我再去喊喊<sep><cmd>REQUEST_SUPPORT 地点墙后<eos>"}]}
+{"id": "SEED-INTEL-000293", "turns": [{"role": "user", "text": "[血44 弹13]人到了没有"}, {"role": "assistant", "text": "人都到了<sep><cmd>REQUEST_SUPPORT 地点洞口<eos>"}]}
+{"id": "SEED-INTEL-000294", "turns": [{"role": "user", "text": "[血12 弹1]你叫了几个人"}, {"role": "assistant", "text": "我叫了一个<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-000295", "turns": [{"role": "user", "text": "[血86 弹27]你去找他们了吗"}, {"role": "assistant", "text": "我去找他们<sep><cmd>REQUEST_SUPPORT 地点隧道<eos>"}]}
+{"id": "SEED-INTEL-000296", "turns": [{"role": "user", "text": "[血37 弹8]喊了人马上到吗"}, {"role": "assistant", "text": "我喊了马上到<sep><cmd>REQUEST_SUPPORT 地点桥<eos>"}]}
+{"id": "SEED-INTEL-000297", "turns": [{"role": "user", "text": "[血55 弹19]你这就叫人吗"}, {"role": "assistant", "text": "我这就叫人<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-INTEL-000298", "turns": [{"role": "user", "text": "[血26 弹5]你传话了没有"}, {"role": "assistant", "text": "我传话过去了<sep><cmd>REQUEST_SUPPORT 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-000299", "turns": [{"role": "user", "text": "[血35 弹9] 高台有动静没"}, {"role": "assistant", "text": "南面一个，挺近<sep><cmd>REPORT_ENEMY 方位南 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000300", "turns": [{"role": "user", "text": "[血41 弹12] 高台什么情况"}, {"role": "assistant", "text": "一个在西，不远<sep><cmd>REPORT_ENEMY 方位西 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000301", "turns": [{"role": "user", "text": "高台那边几个"}, {"role": "assistant", "text": "北边那边一个，近<sep><cmd>REPORT_ENEMY 方位北 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000302", "turns": [{"role": "user", "text": "高台有情况吗"}, {"role": "assistant", "text": "一个，东北角，挺近<sep><cmd>REPORT_ENEMY 方位东北 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000303", "turns": [{"role": "user", "text": "看看高台"}, {"role": "assistant", "text": "东南一个，不远<sep><cmd>REPORT_ENEMY 方位东南 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000304", "turns": [{"role": "user", "text": "高台咋样"}, {"role": "assistant", "text": "一个在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000305", "turns": [{"role": "user", "text": "高台有人没"}, {"role": "assistant", "text": "西南角那边一个，挺近<sep><cmd>REPORT_ENEMY 方位西南 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000306", "turns": [{"role": "user", "text": "高台那边怎样"}, {"role": "assistant", "text": "一个，前，不远<sep><cmd>REPORT_ENEMY 方位前 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000307", "turns": [{"role": "user", "text": "高台有几个"}, {"role": "assistant", "text": "后头一个，近<sep><cmd>REPORT_ENEMY 方位后 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000308", "turns": [{"role": "user", "text": "[血33 弹8] 高台有敌人没"}, {"role": "assistant", "text": "一个在左面，挺近<sep><cmd>REPORT_ENEMY 方位左 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000309", "turns": [{"role": "user", "text": "[血55 弹14] 高台啥情况"}, {"role": "assistant", "text": "右那边一个，不远<sep><cmd>REPORT_ENEMY 方位右 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000310", "turns": [{"role": "user", "text": "[血9 弹2] 高台有人不"}, {"role": "assistant", "text": "两个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000311", "turns": [{"role": "user", "text": "问下高台"}, {"role": "assistant", "text": "南面两个，挺近<sep><cmd>REPORT_ENEMY 方位南 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000312", "turns": [{"role": "user", "text": "高台那边有人吗"}, {"role": "assistant", "text": "两个在西，不远<sep><cmd>REPORT_ENEMY 方位西 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000313", "turns": [{"role": "user", "text": "高台还有人吗"}, {"role": "assistant", "text": "北边那边两个，近<sep><cmd>REPORT_ENEMY 方位北 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000314", "turns": [{"role": "user", "text": "低地有人吗"}, {"role": "assistant", "text": "两个，东北角，挺近<sep><cmd>REPORT_ENEMY 方位东北 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000315", "turns": [{"role": "user", "text": "低地有动静没"}, {"role": "assistant", "text": "东南两个，不远<sep><cmd>REPORT_ENEMY 方位东南 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000316", "turns": [{"role": "user", "text": "低地什么情况"}, {"role": "assistant", "text": "两个在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000317", "turns": [{"role": "user", "text": "低地那边几个"}, {"role": "assistant", "text": "西南角那边两个，挺近<sep><cmd>REPORT_ENEMY 方位西南 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000318", "turns": [{"role": "user", "text": "[血50 弹15] 低地有情况吗"}, {"role": "assistant", "text": "两个，前，不远<sep><cmd>REPORT_ENEMY 方位前 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000319", "turns": [{"role": "user", "text": "[血60 弹20] 看看低地"}, {"role": "assistant", "text": "后头两个，近<sep><cmd>REPORT_ENEMY 方位后 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000320", "turns": [{"role": "user", "text": "[血12 弹4] 低地咋样"}, {"role": "assistant", "text": "两个在左面，挺近<sep><cmd>REPORT_ENEMY 方位左 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000321", "turns": [{"role": "user", "text": "低地有人没"}, {"role": "assistant", "text": "右那边两个，不远<sep><cmd>REPORT_ENEMY 方位右 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000322", "turns": [{"role": "user", "text": "低地那边怎样"}, {"role": "assistant", "text": "三个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000323", "turns": [{"role": "user", "text": "低地有几个"}, {"role": "assistant", "text": "南面三个，挺近<sep><cmd>REPORT_ENEMY 方位南 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000324", "turns": [{"role": "user", "text": "低地有敌人没"}, {"role": "assistant", "text": "三个在西，不远<sep><cmd>REPORT_ENEMY 方位西 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000325", "turns": [{"role": "user", "text": "低地啥情况"}, {"role": "assistant", "text": "北边那边三个，近<sep><cmd>REPORT_ENEMY 方位北 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000326", "turns": [{"role": "user", "text": "低地有人不"}, {"role": "assistant", "text": "三个，东北角，挺近<sep><cmd>REPORT_ENEMY 方位东北 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000327", "turns": [{"role": "user", "text": "问下低地"}, {"role": "assistant", "text": "东南三个，不远<sep><cmd>REPORT_ENEMY 方位东南 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000328", "turns": [{"role": "user", "text": "[血90 弹25] 低地那边有人吗"}, {"role": "assistant", "text": "三个在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000329", "turns": [{"role": "user", "text": "[血5 弹0] 低地还有人吗"}, {"role": "assistant", "text": "西南角那边三个，挺近<sep><cmd>REPORT_ENEMY 方位西南 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000330", "turns": [{"role": "user", "text": "[血22 弹3] 楼梯有人吗"}, {"role": "assistant", "text": "三个，前，不远<sep><cmd>REPORT_ENEMY 方位前 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000331", "turns": [{"role": "user", "text": "楼梯有动静没"}, {"role": "assistant", "text": "后头三个，近<sep><cmd>REPORT_ENEMY 方位后 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000332", "turns": [{"role": "user", "text": "楼梯什么情况"}, {"role": "assistant", "text": "三个在左面，挺近<sep><cmd>REPORT_ENEMY 方位左 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000333", "turns": [{"role": "user", "text": "楼梯那边几个"}, {"role": "assistant", "text": "右那边三个，不远<sep><cmd>REPORT_ENEMY 方位右 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000334", "turns": [{"role": "user", "text": "楼梯有情况吗"}, {"role": "assistant", "text": "好几个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000335", "turns": [{"role": "user", "text": "看看楼梯"}, {"role": "assistant", "text": "南面一群，挺近<sep><cmd>REPORT_ENEMY 方位南 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000336", "turns": [{"role": "user", "text": "楼梯咋样"}, {"role": "assistant", "text": "一堆在西，不远<sep><cmd>REPORT_ENEMY 方位西 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000337", "turns": [{"role": "user", "text": "楼梯有人没"}, {"role": "assistant", "text": "北边那边不少，近<sep><cmd>REPORT_ENEMY 方位北 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000338", "turns": [{"role": "user", "text": "[血70 弹22] 楼梯那边怎样"}, {"role": "assistant", "text": "好几个，东北角，挺近<sep><cmd>REPORT_ENEMY 方位东北 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000339", "turns": [{"role": "user", "text": "[血26 弹6] 楼梯有几个"}, {"role": "assistant", "text": "东南一群，不远<sep><cmd>REPORT_ENEMY 方位东南 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000340", "turns": [{"role": "user", "text": "[血33 弹8] 血多少"}, {"role": "assistant", "text": "血5，弹0，先换弹<sep><cmd>REPORT_STATUS 血5 弹0<eos>"}]}
+{"id": "SEED-INTEL-000341", "turns": [{"role": "user", "text": "还剩多少血"}, {"role": "assistant", "text": "血22，弹7<sep><cmd>REPORT_STATUS 血22 弹7<eos>"}]}
+{"id": "SEED-INTEL-000342", "turns": [{"role": "user", "text": "血厚不厚"}, {"role": "assistant", "text": "血39，弹14<sep><cmd>REPORT_STATUS 血39 弹14<eos>"}]}
+{"id": "SEED-INTEL-000343", "turns": [{"role": "user", "text": "血够不够撑"}, {"role": "assistant", "text": "血56，弹21，够<sep><cmd>REPORT_STATUS 血56 弹21<eos>"}]}
+{"id": "SEED-INTEL-000344", "turns": [{"role": "user", "text": "血线怎样"}, {"role": "assistant", "text": "血73，弹28，稳<sep><cmd>REPORT_STATUS 血73 弹28<eos>"}]}
+{"id": "SEED-INTEL-000345", "turns": [{"role": "user", "text": "弹还有几发"}, {"role": "assistant", "text": "血90，弹4，稳<sep><cmd>REPORT_STATUS 血90 弹4<eos>"}]}
+{"id": "SEED-INTEL-000346", "turns": [{"role": "user", "text": "子弹还剩多少"}, {"role": "assistant", "text": "血7，弹11，得撤<sep><cmd>REPORT_STATUS 血7 弹11<eos>"}]}
+{"id": "SEED-INTEL-000347", "turns": [{"role": "user", "text": "弹够不够打"}, {"role": "assistant", "text": "血24，弹18<sep><cmd>REPORT_STATUS 血24 弹18<eos>"}]}
+{"id": "SEED-INTEL-000348", "turns": [{"role": "user", "text": "[血41 弹12] 还有弹没"}, {"role": "assistant", "text": "血41，弹25，够<sep><cmd>REPORT_STATUS 血41 弹25<eos>"}]}
+{"id": "SEED-INTEL-000349", "turns": [{"role": "user", "text": "[血8 弹0] 弹药剩多少"}, {"role": "assistant", "text": "血58，弹1，省着点<sep><cmd>REPORT_STATUS 血58 弹1<eos>"}]}
+{"id": "SEED-INTEL-000350", "turns": [{"role": "user", "text": "[血50 弹15] 血弹报一下"}, {"role": "assistant", "text": "血75，弹8，稳<sep><cmd>REPORT_STATUS 血75 弹8<eos>"}]}
+{"id": "SEED-INTEL-000351", "turns": [{"role": "user", "text": "报下状态"}, {"role": "assistant", "text": "血92，弹15，稳<sep><cmd>REPORT_STATUS 血92 弹15<eos>"}]}
+{"id": "SEED-INTEL-000352", "turns": [{"role": "user", "text": "状态怎么样"}, {"role": "assistant", "text": "血9，弹22，得撤<sep><cmd>REPORT_STATUS 血9 弹22<eos>"}]}
+{"id": "SEED-INTEL-000353", "turns": [{"role": "user", "text": "血多少弹多少"}, {"role": "assistant", "text": "血26，弹29，够<sep><cmd>REPORT_STATUS 血26 弹29<eos>"}]}
+{"id": "SEED-INTEL-000354", "turns": [{"role": "user", "text": "还剩几发"}, {"role": "assistant", "text": "血43，弹5<sep><cmd>REPORT_STATUS 血43 弹5<eos>"}]}
+{"id": "SEED-INTEL-000355", "turns": [{"role": "user", "text": "血条还剩多少"}, {"role": "assistant", "text": "血60，弹12<sep><cmd>REPORT_STATUS 血60 弹12<eos>"}]}
+{"id": "SEED-INTEL-000356", "turns": [{"role": "user", "text": "弹夹满没"}, {"role": "assistant", "text": "血77，弹19，稳<sep><cmd>REPORT_STATUS 血77 弹19<eos>"}]}
+{"id": "SEED-INTEL-000357", "turns": [{"role": "user", "text": "还能扛几下"}, {"role": "assistant", "text": "血94，弹26，稳<sep><cmd>REPORT_STATUS 血94 弹26<eos>"}]}
+{"id": "SEED-INTEL-000358", "turns": [{"role": "user", "text": "[血9 弹2] 弹药够吗"}, {"role": "assistant", "text": "血11，弹2，省着点<sep><cmd>REPORT_STATUS 血11 弹2<eos>"}]}
+{"id": "SEED-INTEL-000359", "turns": [{"role": "user", "text": "[血17 弹5] 血剩多少了"}, {"role": "assistant", "text": "血28，弹9<sep><cmd>REPORT_STATUS 血28 弹9<eos>"}]}
+{"id": "SEED-INTEL-000360", "turns": [{"role": "user", "text": "[血90 弹25] 还能撑几枪"}, {"role": "assistant", "text": "血45，弹16<sep><cmd>REPORT_STATUS 血45 弹16<eos>"}]}
+{"id": "SEED-INTEL-000361", "turns": [{"role": "user", "text": "状态还行吗"}, {"role": "assistant", "text": "血62，弹23，够<sep><cmd>REPORT_STATUS 血62 弹23<eos>"}]}
+{"id": "SEED-INTEL-000362", "turns": [{"role": "user", "text": "要支援吗"}, {"role": "assistant", "text": "来人，高台这边，快点<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000363", "turns": [{"role": "user", "text": "需要帮忙不"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-000364", "turns": [{"role": "user", "text": "顶得住吗"}, {"role": "assistant", "text": "来人，楼梯这边，快点<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000365", "turns": [{"role": "user", "text": "喊人吗"}, {"role": "assistant", "text": "来人，房顶这边，快点<sep><cmd>REQUEST_SUPPORT 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000366", "turns": [{"role": "user", "text": "要不要人来"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-000367", "turns": [{"role": "user", "text": "[血44 弹10] 需要人过去吗"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-000368", "turns": [{"role": "user", "text": "[血70 弹22] 还能扛吗"}, {"role": "assistant", "text": "来人，路口这边，快点<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000369", "turns": [{"role": "user", "text": "要我过去吗"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-000370", "turns": [{"role": "user", "text": "情况紧不紧"}, {"role": "assistant", "text": "来人，箱子这边，快点<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000371", "turns": [{"role": "user", "text": "要不要喊人"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-000372", "turns": [{"role": "user", "text": "缺人不"}, {"role": "assistant", "text": "来人，拐角这边，快点<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-000373", "turns": [{"role": "user", "text": "要帮手吗"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-000374", "turns": [{"role": "user", "text": "能吃住吗"}, {"role": "assistant", "text": "来人，开阔地这边，快点<sep><cmd>REQUEST_SUPPORT 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-000375", "turns": [{"role": "user", "text": "危险吗"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-000376", "turns": [{"role": "user", "text": "[血22 弹3] 要我顶上去吗"}, {"role": "assistant", "text": "来人，撤离点这边，快点<sep><cmd>REQUEST_SUPPORT 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-000377", "turns": [{"role": "user", "text": "[血35 弹9] 得叫人了吧"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-000378", "turns": [{"role": "user", "text": "[血41 弹12] 对面还剩几个"}, {"role": "assistant", "text": "全局我不清楚<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000379", "turns": [{"role": "user", "text": "总共还有多少人"}, {"role": "assistant", "text": "我不知道<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000380", "turns": [{"role": "user", "text": "全场剩几个"}, {"role": "assistant", "text": "全局看不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000381", "turns": [{"role": "user", "text": "一共还有多少人"}, {"role": "assistant", "text": "没数过全局<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000382", "turns": [{"role": "user", "text": "敌人总共多少"}, {"role": "assistant", "text": "这我算不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000383", "turns": [{"role": "user", "text": "还有多少活人"}, {"role": "assistant", "text": "看不了全场<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000384", "turns": [{"role": "user", "text": "全局多少人"}, {"role": "assistant", "text": "没全局视野<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000385", "turns": [{"role": "user", "text": "剩多少人没打"}, {"role": "assistant", "text": "全局没数<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000386", "turns": [{"role": "user", "text": "[血33 弹8] 对面总共剩几个"}, {"role": "assistant", "text": "全局我不清楚<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000387", "turns": [{"role": "user", "text": "[血55 弹14] 全图还有几个"}, {"role": "assistant", "text": "我不知道<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000388", "turns": [{"role": "user", "text": "[血9 弹2] 场上一共多少"}, {"role": "assistant", "text": "全局看不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000389", "turns": [{"role": "user", "text": "E点有人吗"}, {"role": "assistant", "text": "E点？没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000390", "turns": [{"role": "user", "text": "E点什么情况"}, {"role": "assistant", "text": "E点在哪<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000391", "turns": [{"role": "user", "text": "E点有动静没"}, {"role": "assistant", "text": "没这地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000392", "turns": [{"role": "user", "text": "E点那边几个"}, {"role": "assistant", "text": "啥地方，没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000393", "turns": [{"role": "user", "text": "E点咋样"}, {"role": "assistant", "text": "不认识那地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000394", "turns": [{"role": "user", "text": "E点看看"}, {"role": "assistant", "text": "说清楚哪边<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000395", "turns": [{"role": "user", "text": "F点有人吗"}, {"role": "assistant", "text": "F点？没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000396", "turns": [{"role": "user", "text": "[血50 弹15] 楼梯有敌人没"}, {"role": "assistant", "text": "一堆在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000397", "turns": [{"role": "user", "text": "[血60 弹20] 楼梯啥情况"}, {"role": "assistant", "text": "西南角那边不少，挺近<sep><cmd>REPORT_ENEMY 方位西南 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000398", "turns": [{"role": "user", "text": "[血12 弹4] 楼梯有人不"}, {"role": "assistant", "text": "好几个，前，不远<sep><cmd>REPORT_ENEMY 方位前 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000399", "turns": [{"role": "user", "text": "问下楼梯"}, {"role": "assistant", "text": "后头一群，近<sep><cmd>REPORT_ENEMY 方位后 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000400", "turns": [{"role": "user", "text": "楼梯那边有人吗"}, {"role": "assistant", "text": "一堆在左面，挺近<sep><cmd>REPORT_ENEMY 方位左 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000401", "turns": [{"role": "user", "text": "楼梯还有人吗"}, {"role": "assistant", "text": "右那边不少，不远<sep><cmd>REPORT_ENEMY 方位右 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000402", "turns": [{"role": "user", "text": "门口有动静没"}, {"role": "assistant", "text": "南面一个，中<sep><cmd>REPORT_ENEMY 方位南 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000403", "turns": [{"role": "user", "text": "门口什么情况"}, {"role": "assistant", "text": "一个在西，一般<sep><cmd>REPORT_ENEMY 方位西 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000404", "turns": [{"role": "user", "text": "门口那边几个"}, {"role": "assistant", "text": "北边那边一个，不远不近<sep><cmd>REPORT_ENEMY 方位北 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000405", "turns": [{"role": "user", "text": "[血90 弹25] 门口有情况吗"}, {"role": "assistant", "text": "一个，东北角，中<sep><cmd>REPORT_ENEMY 方位东北 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000406", "turns": [{"role": "user", "text": "[血5 弹0] 看看门口"}, {"role": "assistant", "text": "东南一个，一般<sep><cmd>REPORT_ENEMY 方位东南 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000407", "turns": [{"role": "user", "text": "[血22 弹3] 门口咋样"}, {"role": "assistant", "text": "一个在西北边，不远不近<sep><cmd>REPORT_ENEMY 方位西北 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000408", "turns": [{"role": "user", "text": "门口有人没"}, {"role": "assistant", "text": "西南角那边一个，中<sep><cmd>REPORT_ENEMY 方位西南 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000409", "turns": [{"role": "user", "text": "门口那边怎样"}, {"role": "assistant", "text": "一个，前，一般<sep><cmd>REPORT_ENEMY 方位前 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000410", "turns": [{"role": "user", "text": "门口有几个"}, {"role": "assistant", "text": "后头一个，不远不近<sep><cmd>REPORT_ENEMY 方位后 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000411", "turns": [{"role": "user", "text": "门口有敌人没"}, {"role": "assistant", "text": "一个在左面，中<sep><cmd>REPORT_ENEMY 方位左 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000412", "turns": [{"role": "user", "text": "门口啥情况"}, {"role": "assistant", "text": "右那边一个，一般<sep><cmd>REPORT_ENEMY 方位右 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000413", "turns": [{"role": "user", "text": "门口有人不"}, {"role": "assistant", "text": "两个，东边，不远不近<sep><cmd>REPORT_ENEMY 方位东 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000414", "turns": [{"role": "user", "text": "问下门口"}, {"role": "assistant", "text": "南面两个，中<sep><cmd>REPORT_ENEMY 方位南 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000415", "turns": [{"role": "user", "text": "[血70 弹22] 门口那边有人吗"}, {"role": "assistant", "text": "两个在西，一般<sep><cmd>REPORT_ENEMY 方位西 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000416", "turns": [{"role": "user", "text": "[血26 弹6] 门口还有人吗"}, {"role": "assistant", "text": "北边那边两个，不远不近<sep><cmd>REPORT_ENEMY 方位北 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000417", "turns": [{"role": "user", "text": "[血33 弹8] 房顶有人吗"}, {"role": "assistant", "text": "两个，东北角，中<sep><cmd>REPORT_ENEMY 方位东北 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000418", "turns": [{"role": "user", "text": "房顶有动静没"}, {"role": "assistant", "text": "东南两个，一般<sep><cmd>REPORT_ENEMY 方位东南 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000419", "turns": [{"role": "user", "text": "房顶什么情况"}, {"role": "assistant", "text": "两个在西北边，不远不近<sep><cmd>REPORT_ENEMY 方位西北 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000420", "turns": [{"role": "user", "text": "房顶那边几个"}, {"role": "assistant", "text": "西南角那边两个，中<sep><cmd>REPORT_ENEMY 方位西南 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000421", "turns": [{"role": "user", "text": "房顶有情况吗"}, {"role": "assistant", "text": "两个，前，一般<sep><cmd>REPORT_ENEMY 方位前 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000422", "turns": [{"role": "user", "text": "看看房顶"}, {"role": "assistant", "text": "后头两个，不远不近<sep><cmd>REPORT_ENEMY 方位后 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000423", "turns": [{"role": "user", "text": "房顶咋样"}, {"role": "assistant", "text": "两个在左面，中<sep><cmd>REPORT_ENEMY 方位左 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000424", "turns": [{"role": "user", "text": "房顶有人没"}, {"role": "assistant", "text": "右那边两个，一般<sep><cmd>REPORT_ENEMY 方位右 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000425", "turns": [{"role": "user", "text": "[血41 弹12] 房顶那边怎样"}, {"role": "assistant", "text": "三个，东边，不远不近<sep><cmd>REPORT_ENEMY 方位东 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000426", "turns": [{"role": "user", "text": "[血8 弹0] 房顶有几个"}, {"role": "assistant", "text": "南面三个，中<sep><cmd>REPORT_ENEMY 方位南 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000427", "turns": [{"role": "user", "text": "[血50 弹15] 房顶有敌人没"}, {"role": "assistant", "text": "三个在西，一般<sep><cmd>REPORT_ENEMY 方位西 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000428", "turns": [{"role": "user", "text": "房顶啥情况"}, {"role": "assistant", "text": "北边那边三个，不远不近<sep><cmd>REPORT_ENEMY 方位北 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000429", "turns": [{"role": "user", "text": "房顶有人不"}, {"role": "assistant", "text": "三个，东北角，中<sep><cmd>REPORT_ENEMY 方位东北 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000430", "turns": [{"role": "user", "text": "问下房顶"}, {"role": "assistant", "text": "东南三个，一般<sep><cmd>REPORT_ENEMY 方位东南 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000431", "turns": [{"role": "user", "text": "房顶那边有人吗"}, {"role": "assistant", "text": "三个在西北边，不远不近<sep><cmd>REPORT_ENEMY 方位西北 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000432", "turns": [{"role": "user", "text": "房顶还有人吗"}, {"role": "assistant", "text": "西南角那边三个，中<sep><cmd>REPORT_ENEMY 方位西南 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000433", "turns": [{"role": "user", "text": "洞口有人吗"}, {"role": "assistant", "text": "三个，前，一般<sep><cmd>REPORT_ENEMY 方位前 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000434", "turns": [{"role": "user", "text": "洞口有动静没"}, {"role": "assistant", "text": "后头三个，不远不近<sep><cmd>REPORT_ENEMY 方位后 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000435", "turns": [{"role": "user", "text": "[血9 弹2] 洞口什么情况"}, {"role": "assistant", "text": "三个在左面，中<sep><cmd>REPORT_ENEMY 方位左 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000436", "turns": [{"role": "user", "text": "[血17 弹5] 洞口那边几个"}, {"role": "assistant", "text": "右那边三个，一般<sep><cmd>REPORT_ENEMY 方位右 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000437", "turns": [{"role": "user", "text": "[血90 弹25] 弹还剩几颗"}, {"role": "assistant", "text": "血79，弹30，稳<sep><cmd>REPORT_STATUS 血79 弹30<eos>"}]}
+{"id": "SEED-INTEL-000438", "turns": [{"role": "user", "text": "血条呢"}, {"role": "assistant", "text": "血96，弹6，稳<sep><cmd>REPORT_STATUS 血96 弹6<eos>"}]}
+{"id": "SEED-INTEL-000439", "turns": [{"role": "user", "text": "撑得住不"}, {"role": "assistant", "text": "血13，弹13<sep><cmd>REPORT_STATUS 血13 弹13<eos>"}]}
+{"id": "SEED-INTEL-000440", "turns": [{"role": "user", "text": "你血多少"}, {"role": "assistant", "text": "血30，弹20，够<sep><cmd>REPORT_STATUS 血30 弹20<eos>"}]}
+{"id": "SEED-INTEL-000441", "turns": [{"role": "user", "text": "你血厚不厚"}, {"role": "assistant", "text": "血64，弹3，省着点<sep><cmd>REPORT_STATUS 血64 弹3<eos>"}]}
+{"id": "SEED-INTEL-000442", "turns": [{"role": "user", "text": "你血够不够撑"}, {"role": "assistant", "text": "血81，弹10，稳<sep><cmd>REPORT_STATUS 血81 弹10<eos>"}]}
+{"id": "SEED-INTEL-000443", "turns": [{"role": "user", "text": "你血线怎样"}, {"role": "assistant", "text": "血98，弹17，稳<sep><cmd>REPORT_STATUS 血98 弹17<eos>"}]}
+{"id": "SEED-INTEL-000444", "turns": [{"role": "user", "text": "[血12 弹4] 你弹还有几发"}, {"role": "assistant", "text": "血15，弹24，够<sep><cmd>REPORT_STATUS 血15 弹24<eos>"}]}
+{"id": "SEED-INTEL-000445", "turns": [{"role": "user", "text": "[血70 弹22] 你弹够不够打"}, {"role": "assistant", "text": "血49，弹7<sep><cmd>REPORT_STATUS 血49 弹7<eos>"}]}
+{"id": "SEED-INTEL-000446", "turns": [{"role": "user", "text": "你还有弹没"}, {"role": "assistant", "text": "血66，弹14<sep><cmd>REPORT_STATUS 血66 弹14<eos>"}]}
+{"id": "SEED-INTEL-000447", "turns": [{"role": "user", "text": "你弹药剩多少"}, {"role": "assistant", "text": "血83，弹21，稳<sep><cmd>REPORT_STATUS 血83 弹21<eos>"}]}
+{"id": "SEED-INTEL-000448", "turns": [{"role": "user", "text": "你血弹报一下"}, {"role": "assistant", "text": "血0，弹28，得撤<sep><cmd>REPORT_STATUS 血0 弹28<eos>"}]}
+{"id": "SEED-INTEL-000449", "turns": [{"role": "user", "text": "你报下状态"}, {"role": "assistant", "text": "血17，弹4<sep><cmd>REPORT_STATUS 血17 弹4<eos>"}]}
+{"id": "SEED-INTEL-000450", "turns": [{"role": "user", "text": "你状态怎么样"}, {"role": "assistant", "text": "血34，弹11<sep><cmd>REPORT_STATUS 血34 弹11<eos>"}]}
+{"id": "SEED-INTEL-000451", "turns": [{"role": "user", "text": "你血多少弹多少"}, {"role": "assistant", "text": "血51，弹18<sep><cmd>REPORT_STATUS 血51 弹18<eos>"}]}
+{"id": "SEED-INTEL-000452", "turns": [{"role": "user", "text": "你还剩几发"}, {"role": "assistant", "text": "血68，弹25，够<sep><cmd>REPORT_STATUS 血68 弹25<eos>"}]}
+{"id": "SEED-INTEL-000453", "turns": [{"role": "user", "text": "[血22 弹3] 你血条还剩多少"}, {"role": "assistant", "text": "血85，弹1，省着点<sep><cmd>REPORT_STATUS 血85 弹1<eos>"}]}
+{"id": "SEED-INTEL-000454", "turns": [{"role": "user", "text": "[血35 弹9] 你弹夹满没"}, {"role": "assistant", "text": "血2，弹8，得撤<sep><cmd>REPORT_STATUS 血2 弹8<eos>"}]}
+{"id": "SEED-INTEL-000455", "turns": [{"role": "user", "text": "[血41 弹12] 你还能扛几下"}, {"role": "assistant", "text": "血19，弹15<sep><cmd>REPORT_STATUS 血19 弹15<eos>"}]}
+{"id": "SEED-INTEL-000456", "turns": [{"role": "user", "text": "你弹药够吗"}, {"role": "assistant", "text": "血36，弹22，够<sep><cmd>REPORT_STATUS 血36 弹22<eos>"}]}
+{"id": "SEED-INTEL-000457", "turns": [{"role": "user", "text": "要帮忙吗"}, {"role": "assistant", "text": "来人，高台这边，快点<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000458", "turns": [{"role": "user", "text": "扛得住不"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-000459", "turns": [{"role": "user", "text": "需要支援不"}, {"role": "assistant", "text": "来人，楼梯这边，快点<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000460", "turns": [{"role": "user", "text": "人手够吗"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-000461", "turns": [{"role": "user", "text": "撑不撑得住"}, {"role": "assistant", "text": "来人，房顶这边，快点<sep><cmd>REQUEST_SUPPORT 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000462", "turns": [{"role": "user", "text": "要人过去不"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-000463", "turns": [{"role": "user", "text": "[血33 弹8] 需要搭把手吗"}, {"role": "assistant", "text": "来人，隧道这边，快点<sep><cmd>REQUEST_SUPPORT 地点隧道<eos>"}]}
+{"id": "SEED-INTEL-000464", "turns": [{"role": "user", "text": "[血55 弹14] 能顶住吗"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-000465", "turns": [{"role": "user", "text": "[血9 弹2] 要不要支援"}, {"role": "assistant", "text": "来人，路口这边，快点<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000466", "turns": [{"role": "user", "text": "要人来不"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-000467", "turns": [{"role": "user", "text": "还撑得住吗"}, {"role": "assistant", "text": "来人，箱子这边，快点<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000468", "turns": [{"role": "user", "text": "需要帮手不"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-000469", "turns": [{"role": "user", "text": "要人帮忙吗"}, {"role": "assistant", "text": "来人，拐角这边，快点<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-000470", "turns": [{"role": "user", "text": "顶不顶得住"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-000471", "turns": [{"role": "user", "text": "能扛住吗"}, {"role": "assistant", "text": "来人，开阔地这边，快点<sep><cmd>REQUEST_SUPPORT 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-000472", "turns": [{"role": "user", "text": "需要人来吗"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-000473", "turns": [{"role": "user", "text": "[血50 弹15] 撑不顶得住"}, {"role": "assistant", "text": "来人，撤离点这边，快点<sep><cmd>REQUEST_SUPPORT 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-000474", "turns": [{"role": "user", "text": "[血60 弹20] 要支援不"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-000475", "turns": [{"role": "user", "text": "[血12 弹4] 还剩多少人"}, {"role": "assistant", "text": "没数过全局<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000476", "turns": [{"role": "user", "text": "总共多少敌人"}, {"role": "assistant", "text": "这我算不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000477", "turns": [{"role": "user", "text": "全场还有多少人"}, {"role": "assistant", "text": "看不了全场<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000478", "turns": [{"role": "user", "text": "对面还有多少活人"}, {"role": "assistant", "text": "没全局视野<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000479", "turns": [{"role": "user", "text": "他坐标多少"}, {"role": "assistant", "text": "说不了具体位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000480", "turns": [{"role": "user", "text": "敌人坐标多少"}, {"role": "assistant", "text": "给不了坐标<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000481", "turns": [{"role": "user", "text": "报下坐标"}, {"role": "assistant", "text": "说不准位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000482", "turns": [{"role": "user", "text": "给我坐标"}, {"role": "assistant", "text": "报不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000483", "turns": [{"role": "user", "text": "[血90 弹25] 具体位置多少"}, {"role": "assistant", "text": "我只能说方位<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000484", "turns": [{"role": "user", "text": "[血5 弹0] 坐标报一下"}, {"role": "assistant", "text": "没法报坐标<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000485", "turns": [{"role": "user", "text": "[血22 弹3] 他具体在哪"}, {"role": "assistant", "text": "说不了具体位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000486", "turns": [{"role": "user", "text": "F点什么情况"}, {"role": "assistant", "text": "F点在哪<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000487", "turns": [{"role": "user", "text": "F点有动静没"}, {"role": "assistant", "text": "没这地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000488", "turns": [{"role": "user", "text": "F点那边几个"}, {"role": "assistant", "text": "啥地方，没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000489", "turns": [{"role": "user", "text": "F点咋样"}, {"role": "assistant", "text": "不认识那地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000490", "turns": [{"role": "user", "text": "F点看看"}, {"role": "assistant", "text": "说清楚哪边<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000491", "turns": [{"role": "user", "text": "G点有人吗"}, {"role": "assistant", "text": "G点？没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000492", "turns": [{"role": "user", "text": "G点什么情况"}, {"role": "assistant", "text": "G点在哪<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000493", "turns": [{"role": "user", "text": "[血70 弹22] 洞口有情况吗"}, {"role": "assistant", "text": "好几个，东边，不远不近<sep><cmd>REPORT_ENEMY 方位东 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000494", "turns": [{"role": "user", "text": "[血26 弹6] 看看洞口"}, {"role": "assistant", "text": "南面一群，中<sep><cmd>REPORT_ENEMY 方位南 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000495", "turns": [{"role": "user", "text": "[血33 弹8] 洞口咋样"}, {"role": "assistant", "text": "一堆在西，一般<sep><cmd>REPORT_ENEMY 方位西 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000496", "turns": [{"role": "user", "text": "洞口有人没"}, {"role": "assistant", "text": "北边那边不少，不远不近<sep><cmd>REPORT_ENEMY 方位北 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000497", "turns": [{"role": "user", "text": "洞口那边怎样"}, {"role": "assistant", "text": "好几个，东北角，中<sep><cmd>REPORT_ENEMY 方位东北 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000498", "turns": [{"role": "user", "text": "洞口有几个"}, {"role": "assistant", "text": "东南一群，一般<sep><cmd>REPORT_ENEMY 方位东南 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000499", "turns": [{"role": "user", "text": "洞口有敌人没"}, {"role": "assistant", "text": "一堆在西北边，不远不近<sep><cmd>REPORT_ENEMY 方位西北 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000500", "turns": [{"role": "user", "text": "洞口啥情况"}, {"role": "assistant", "text": "西南角那边不少，中<sep><cmd>REPORT_ENEMY 方位西南 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000501", "turns": [{"role": "user", "text": "洞口有人不"}, {"role": "assistant", "text": "好几个，前，一般<sep><cmd>REPORT_ENEMY 方位前 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000502", "turns": [{"role": "user", "text": "问下洞口"}, {"role": "assistant", "text": "后头一群，不远不近<sep><cmd>REPORT_ENEMY 方位后 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000503", "turns": [{"role": "user", "text": "[血41 弹12] 洞口那边有人吗"}, {"role": "assistant", "text": "一堆在左面，中<sep><cmd>REPORT_ENEMY 方位左 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000504", "turns": [{"role": "user", "text": "[血8 弹0] 洞口还有人吗"}, {"role": "assistant", "text": "右那边不少，一般<sep><cmd>REPORT_ENEMY 方位右 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000505", "turns": [{"role": "user", "text": "[血50 弹15] 隧道有人吗"}, {"role": "assistant", "text": "一个，东边，远<sep><cmd>REPORT_ENEMY 方位东 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000506", "turns": [{"role": "user", "text": "隧道有动静没"}, {"role": "assistant", "text": "南面一个，挺远<sep><cmd>REPORT_ENEMY 方位南 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000507", "turns": [{"role": "user", "text": "隧道什么情况"}, {"role": "assistant", "text": "一个在西，老远<sep><cmd>REPORT_ENEMY 方位西 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000508", "turns": [{"role": "user", "text": "隧道有情况吗"}, {"role": "assistant", "text": "一个，东北角，挺远<sep><cmd>REPORT_ENEMY 方位东北 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000509", "turns": [{"role": "user", "text": "看看隧道"}, {"role": "assistant", "text": "东南一个，老远<sep><cmd>REPORT_ENEMY 方位东南 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000510", "turns": [{"role": "user", "text": "隧道咋样"}, {"role": "assistant", "text": "一个在西北边，远<sep><cmd>REPORT_ENEMY 方位西北 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000511", "turns": [{"role": "user", "text": "隧道有人没"}, {"role": "assistant", "text": "西南角那边一个，挺远<sep><cmd>REPORT_ENEMY 方位西南 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000512", "turns": [{"role": "user", "text": "[血9 弹2] 隧道那边怎样"}, {"role": "assistant", "text": "一个，前，老远<sep><cmd>REPORT_ENEMY 方位前 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000513", "turns": [{"role": "user", "text": "[血17 弹5] 隧道有几个"}, {"role": "assistant", "text": "后头一个，远<sep><cmd>REPORT_ENEMY 方位后 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000514", "turns": [{"role": "user", "text": "[血90 弹25] 隧道有敌人没"}, {"role": "assistant", "text": "一个在左面，挺远<sep><cmd>REPORT_ENEMY 方位左 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000515", "turns": [{"role": "user", "text": "隧道啥情况"}, {"role": "assistant", "text": "右那边一个，老远<sep><cmd>REPORT_ENEMY 方位右 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000516", "turns": [{"role": "user", "text": "隧道有人不"}, {"role": "assistant", "text": "两个，东边，远<sep><cmd>REPORT_ENEMY 方位东 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000517", "turns": [{"role": "user", "text": "问下隧道"}, {"role": "assistant", "text": "南面两个，挺远<sep><cmd>REPORT_ENEMY 方位南 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000518", "turns": [{"role": "user", "text": "隧道那边有人吗"}, {"role": "assistant", "text": "两个在西，老远<sep><cmd>REPORT_ENEMY 方位西 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000519", "turns": [{"role": "user", "text": "隧道还有人吗"}, {"role": "assistant", "text": "北边那边两个，远<sep><cmd>REPORT_ENEMY 方位北 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000520", "turns": [{"role": "user", "text": "桥有人吗"}, {"role": "assistant", "text": "两个，东北角，挺远<sep><cmd>REPORT_ENEMY 方位东北 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000521", "turns": [{"role": "user", "text": "桥有动静没"}, {"role": "assistant", "text": "东南两个，老远<sep><cmd>REPORT_ENEMY 方位东南 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000522", "turns": [{"role": "user", "text": "[血12 弹4] 桥什么情况"}, {"role": "assistant", "text": "两个在西北边，远<sep><cmd>REPORT_ENEMY 方位西北 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000523", "turns": [{"role": "user", "text": "[血44 弹10] 桥那边几个"}, {"role": "assistant", "text": "西南角那边两个，挺远<sep><cmd>REPORT_ENEMY 方位西南 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000524", "turns": [{"role": "user", "text": "[血70 弹22] 桥有情况吗"}, {"role": "assistant", "text": "两个，前，老远<sep><cmd>REPORT_ENEMY 方位前 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000525", "turns": [{"role": "user", "text": "看看桥"}, {"role": "assistant", "text": "后头两个，远<sep><cmd>REPORT_ENEMY 方位后 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000526", "turns": [{"role": "user", "text": "桥咋样"}, {"role": "assistant", "text": "两个在左面，挺远<sep><cmd>REPORT_ENEMY 方位左 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000527", "turns": [{"role": "user", "text": "桥有人没"}, {"role": "assistant", "text": "右那边两个，老远<sep><cmd>REPORT_ENEMY 方位右 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000528", "turns": [{"role": "user", "text": "桥那边怎样"}, {"role": "assistant", "text": "三个，东边，远<sep><cmd>REPORT_ENEMY 方位东 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000529", "turns": [{"role": "user", "text": "桥有几个"}, {"role": "assistant", "text": "南面三个，挺远<sep><cmd>REPORT_ENEMY 方位南 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000530", "turns": [{"role": "user", "text": "桥有敌人没"}, {"role": "assistant", "text": "三个在西，老远<sep><cmd>REPORT_ENEMY 方位西 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000531", "turns": [{"role": "user", "text": "桥啥情况"}, {"role": "assistant", "text": "北边那边三个，远<sep><cmd>REPORT_ENEMY 方位北 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000532", "turns": [{"role": "user", "text": "[血22 弹3] 桥有人不"}, {"role": "assistant", "text": "三个，东北角，挺远<sep><cmd>REPORT_ENEMY 方位东北 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000533", "turns": [{"role": "user", "text": "[血35 弹9] 问下桥"}, {"role": "assistant", "text": "东南三个，老远<sep><cmd>REPORT_ENEMY 方位东南 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000534", "turns": [{"role": "user", "text": "[血41 弹12] 你血剩多少了"}, {"role": "assistant", "text": "血53，弹29，够<sep><cmd>REPORT_STATUS 血53 弹29<eos>"}]}
+{"id": "SEED-INTEL-000535", "turns": [{"role": "user", "text": "你还能撑几枪"}, {"role": "assistant", "text": "血70，弹5，稳<sep><cmd>REPORT_STATUS 血70 弹5<eos>"}]}
+{"id": "SEED-INTEL-000536", "turns": [{"role": "user", "text": "你状态还行吗"}, {"role": "assistant", "text": "血87，弹12，稳<sep><cmd>REPORT_STATUS 血87 弹12<eos>"}]}
+{"id": "SEED-INTEL-000537", "turns": [{"role": "user", "text": "你弹还剩几颗"}, {"role": "assistant", "text": "血4，弹19，得撤<sep><cmd>REPORT_STATUS 血4 弹19<eos>"}]}
+{"id": "SEED-INTEL-000538", "turns": [{"role": "user", "text": "你血条呢"}, {"role": "assistant", "text": "血21，弹26，够<sep><cmd>REPORT_STATUS 血21 弹26<eos>"}]}
+{"id": "SEED-INTEL-000539", "turns": [{"role": "user", "text": "你撑得住不"}, {"role": "assistant", "text": "血38，弹2，省着点<sep><cmd>REPORT_STATUS 血38 弹2<eos>"}]}
+{"id": "SEED-INTEL-000540", "turns": [{"role": "user", "text": "兄弟血多少"}, {"role": "assistant", "text": "血55，弹9<sep><cmd>REPORT_STATUS 血55 弹9<eos>"}]}
+{"id": "SEED-INTEL-000541", "turns": [{"role": "user", "text": "兄弟还剩多少血"}, {"role": "assistant", "text": "血72，弹16，稳<sep><cmd>REPORT_STATUS 血72 弹16<eos>"}]}
+{"id": "SEED-INTEL-000542", "turns": [{"role": "user", "text": "[血33 弹8] 兄弟血厚不厚"}, {"role": "assistant", "text": "血89，弹23，稳<sep><cmd>REPORT_STATUS 血89 弹23<eos>"}]}
+{"id": "SEED-INTEL-000543", "turns": [{"role": "user", "text": "[血55 弹14] 兄弟血够不够撑"}, {"role": "assistant", "text": "血6，弹30，得撤<sep><cmd>REPORT_STATUS 血6 弹30<eos>"}]}
+{"id": "SEED-INTEL-000544", "turns": [{"role": "user", "text": "[血9 弹2] 兄弟血线怎样"}, {"role": "assistant", "text": "血23，弹6<sep><cmd>REPORT_STATUS 血23 弹6<eos>"}]}
+{"id": "SEED-INTEL-000545", "turns": [{"role": "user", "text": "兄弟弹还有几发"}, {"role": "assistant", "text": "血40，弹13<sep><cmd>REPORT_STATUS 血40 弹13<eos>"}]}
+{"id": "SEED-INTEL-000546", "turns": [{"role": "user", "text": "兄弟子弹还剩多少"}, {"role": "assistant", "text": "血57，弹20，够<sep><cmd>REPORT_STATUS 血57 弹20<eos>"}]}
+{"id": "SEED-INTEL-000547", "turns": [{"role": "user", "text": "兄弟弹够不够打"}, {"role": "assistant", "text": "血74，弹27，稳<sep><cmd>REPORT_STATUS 血74 弹27<eos>"}]}
+{"id": "SEED-INTEL-000548", "turns": [{"role": "user", "text": "兄弟还有弹没"}, {"role": "assistant", "text": "血91，弹3，省着点<sep><cmd>REPORT_STATUS 血91 弹3<eos>"}]}
+{"id": "SEED-INTEL-000549", "turns": [{"role": "user", "text": "兄弟弹药剩多少"}, {"role": "assistant", "text": "血8，弹10，得撤<sep><cmd>REPORT_STATUS 血8 弹10<eos>"}]}
+{"id": "SEED-INTEL-000550", "turns": [{"role": "user", "text": "兄弟血弹报一下"}, {"role": "assistant", "text": "血25，弹17<sep><cmd>REPORT_STATUS 血25 弹17<eos>"}]}
+{"id": "SEED-INTEL-000551", "turns": [{"role": "user", "text": "兄弟报下状态"}, {"role": "assistant", "text": "血42，弹24，够<sep><cmd>REPORT_STATUS 血42 弹24<eos>"}]}
+{"id": "SEED-INTEL-000552", "turns": [{"role": "user", "text": "[血50 弹15] 兄弟状态怎么样"}, {"role": "assistant", "text": "血59，弹0，先换弹<sep><cmd>REPORT_STATUS 血59 弹0<eos>"}]}
+{"id": "SEED-INTEL-000553", "turns": [{"role": "user", "text": "[血60 弹20] 兄弟血多少弹多少"}, {"role": "assistant", "text": "血76，弹7，稳<sep><cmd>REPORT_STATUS 血76 弹7<eos>"}]}
+{"id": "SEED-INTEL-000554", "turns": [{"role": "user", "text": "[血12 弹4] 兄弟还剩几发"}, {"role": "assistant", "text": "血93，弹14，稳<sep><cmd>REPORT_STATUS 血93 弹14<eos>"}]}
+{"id": "SEED-INTEL-000555", "turns": [{"role": "user", "text": "兄弟血条还剩多少"}, {"role": "assistant", "text": "血10，弹21，得撤<sep><cmd>REPORT_STATUS 血10 弹21<eos>"}]}
+{"id": "SEED-INTEL-000556", "turns": [{"role": "user", "text": "喊个人来"}, {"role": "assistant", "text": "来人，高台这边，快点<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000557", "turns": [{"role": "user", "text": "来个人行吗"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-000558", "turns": [{"role": "user", "text": "需要人帮忙不"}, {"role": "assistant", "text": "来人，楼梯这边，快点<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000559", "turns": [{"role": "user", "text": "扛不扛得住"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-000560", "turns": [{"role": "user", "text": "这边要支援吗"}, {"role": "assistant", "text": "来人，房顶这边，快点<sep><cmd>REQUEST_SUPPORT 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000561", "turns": [{"role": "user", "text": "这边需要帮忙不"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-000562", "turns": [{"role": "user", "text": "[血90 弹25] 这边顶得住吗"}, {"role": "assistant", "text": "来人，隧道这边，快点<sep><cmd>REQUEST_SUPPORT 地点隧道<eos>"}]}
+{"id": "SEED-INTEL-000563", "turns": [{"role": "user", "text": "[血5 弹0] 这边还行吗"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-000564", "turns": [{"role": "user", "text": "[血22 弹3] 这边喊人吗"}, {"role": "assistant", "text": "来人，路口这边，快点<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000565", "turns": [{"role": "user", "text": "这边要不要人来"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-000566", "turns": [{"role": "user", "text": "这边撑得住吗"}, {"role": "assistant", "text": "来人，箱子这边，快点<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000567", "turns": [{"role": "user", "text": "这边需要人过去吗"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-000568", "turns": [{"role": "user", "text": "这边还能扛吗"}, {"role": "assistant", "text": "来人，拐角这边，快点<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-000569", "turns": [{"role": "user", "text": "这边要我过去吗"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-000570", "turns": [{"role": "user", "text": "这边情况紧不紧"}, {"role": "assistant", "text": "来人，开阔地这边，快点<sep><cmd>REQUEST_SUPPORT 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-000571", "turns": [{"role": "user", "text": "这边要不要喊人"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-000572", "turns": [{"role": "user", "text": "[血70 弹22] 这边缺人不"}, {"role": "assistant", "text": "来人，撤离点这边，快点<sep><cmd>REQUEST_SUPPORT 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-000573", "turns": [{"role": "user", "text": "[血26 弹6] 这边要帮手吗"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-000574", "turns": [{"role": "user", "text": "[血33 弹8] 报个坐标"}, {"role": "assistant", "text": "给不了坐标<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000575", "turns": [{"role": "user", "text": "精确位置呢"}, {"role": "assistant", "text": "说不准位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000576", "turns": [{"role": "user", "text": "坐标多少"}, {"role": "assistant", "text": "报不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000577", "turns": [{"role": "user", "text": "你说对面还剩几个"}, {"role": "assistant", "text": "我不知道<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000578", "turns": [{"role": "user", "text": "你说总共还有多少人"}, {"role": "assistant", "text": "全局看不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000579", "turns": [{"role": "user", "text": "你说全场剩几个"}, {"role": "assistant", "text": "没数过全局<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000580", "turns": [{"role": "user", "text": "你说一共还有多少人"}, {"role": "assistant", "text": "这我算不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000581", "turns": [{"role": "user", "text": "你说敌人总共多少"}, {"role": "assistant", "text": "看不了全场<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000582", "turns": [{"role": "user", "text": "[血41 弹12] 你说还有多少活人"}, {"role": "assistant", "text": "没全局视野<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000583", "turns": [{"role": "user", "text": "[血8 弹0] 你说全局多少人"}, {"role": "assistant", "text": "全局没数<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000584", "turns": [{"role": "user", "text": "[血50 弹15] 你说剩多少人没打"}, {"role": "assistant", "text": "全局我不清楚<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000585", "turns": [{"role": "user", "text": "G点有动静没"}, {"role": "assistant", "text": "没这地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000586", "turns": [{"role": "user", "text": "G点那边几个"}, {"role": "assistant", "text": "啥地方，没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000587", "turns": [{"role": "user", "text": "G点咋样"}, {"role": "assistant", "text": "不认识那地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000588", "turns": [{"role": "user", "text": "G点看看"}, {"role": "assistant", "text": "说清楚哪边<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000589", "turns": [{"role": "user", "text": "H点有人吗"}, {"role": "assistant", "text": "H点？没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000590", "turns": [{"role": "user", "text": "H点什么情况"}, {"role": "assistant", "text": "H点在哪<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000591", "turns": [{"role": "user", "text": "H点有动静没"}, {"role": "assistant", "text": "没这地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000592", "turns": [{"role": "user", "text": "[血9 弹2] 桥那边有人吗"}, {"role": "assistant", "text": "三个在西北边，远<sep><cmd>REPORT_ENEMY 方位西北 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000593", "turns": [{"role": "user", "text": "[血17 弹5] 桥还有人吗"}, {"role": "assistant", "text": "西南角那边三个，挺远<sep><cmd>REPORT_ENEMY 方位西南 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000594", "turns": [{"role": "user", "text": "路口有动静没"}, {"role": "assistant", "text": "后头三个，远<sep><cmd>REPORT_ENEMY 方位后 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000595", "turns": [{"role": "user", "text": "路口什么情况"}, {"role": "assistant", "text": "三个在左面，挺远<sep><cmd>REPORT_ENEMY 方位左 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000596", "turns": [{"role": "user", "text": "路口那边几个"}, {"role": "assistant", "text": "右那边三个，老远<sep><cmd>REPORT_ENEMY 方位右 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000597", "turns": [{"role": "user", "text": "路口有情况吗"}, {"role": "assistant", "text": "好几个，东边，远<sep><cmd>REPORT_ENEMY 方位东 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000598", "turns": [{"role": "user", "text": "看看路口"}, {"role": "assistant", "text": "南面一群，挺远<sep><cmd>REPORT_ENEMY 方位南 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000599", "turns": [{"role": "user", "text": "路口咋样"}, {"role": "assistant", "text": "一堆在西，老远<sep><cmd>REPORT_ENEMY 方位西 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000600", "turns": [{"role": "user", "text": "路口有人没"}, {"role": "assistant", "text": "北边那边不少，远<sep><cmd>REPORT_ENEMY 方位北 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000601", "turns": [{"role": "user", "text": "[血12 弹4] 路口那边怎样"}, {"role": "assistant", "text": "好几个，东北角，挺远<sep><cmd>REPORT_ENEMY 方位东北 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000602", "turns": [{"role": "user", "text": "[血44 弹10] 路口有几个"}, {"role": "assistant", "text": "东南一群，老远<sep><cmd>REPORT_ENEMY 方位东南 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000603", "turns": [{"role": "user", "text": "[血70 弹22] 路口有敌人没"}, {"role": "assistant", "text": "一堆在西北边，远<sep><cmd>REPORT_ENEMY 方位西北 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000604", "turns": [{"role": "user", "text": "路口啥情况"}, {"role": "assistant", "text": "西南角那边不少，挺远<sep><cmd>REPORT_ENEMY 方位西南 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000605", "turns": [{"role": "user", "text": "路口有人不"}, {"role": "assistant", "text": "好几个，前，老远<sep><cmd>REPORT_ENEMY 方位前 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000606", "turns": [{"role": "user", "text": "问下路口"}, {"role": "assistant", "text": "后头一群，远<sep><cmd>REPORT_ENEMY 方位后 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000607", "turns": [{"role": "user", "text": "路口那边有人吗"}, {"role": "assistant", "text": "一堆在左面，挺远<sep><cmd>REPORT_ENEMY 方位左 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000608", "turns": [{"role": "user", "text": "路口还有人吗"}, {"role": "assistant", "text": "右那边不少，老远<sep><cmd>REPORT_ENEMY 方位右 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000609", "turns": [{"role": "user", "text": "广场有人吗"}, {"role": "assistant", "text": "一个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000610", "turns": [{"role": "user", "text": "广场有动静没"}, {"role": "assistant", "text": "南面一个，挺近<sep><cmd>REPORT_ENEMY 方位南 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000611", "turns": [{"role": "user", "text": "[血22 弹3] 广场什么情况"}, {"role": "assistant", "text": "一个在西，不远<sep><cmd>REPORT_ENEMY 方位西 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000612", "turns": [{"role": "user", "text": "[血35 弹9] 广场那边几个"}, {"role": "assistant", "text": "北边那边一个，近<sep><cmd>REPORT_ENEMY 方位北 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000613", "turns": [{"role": "user", "text": "[血41 弹12] 广场有情况吗"}, {"role": "assistant", "text": "一个，东北角，挺近<sep><cmd>REPORT_ENEMY 方位东北 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000614", "turns": [{"role": "user", "text": "看看广场"}, {"role": "assistant", "text": "东南一个，不远<sep><cmd>REPORT_ENEMY 方位东南 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000615", "turns": [{"role": "user", "text": "广场咋样"}, {"role": "assistant", "text": "一个在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000616", "turns": [{"role": "user", "text": "广场有人没"}, {"role": "assistant", "text": "西南角那边一个，挺近<sep><cmd>REPORT_ENEMY 方位西南 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000617", "turns": [{"role": "user", "text": "广场那边怎样"}, {"role": "assistant", "text": "一个，前，不远<sep><cmd>REPORT_ENEMY 方位前 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000618", "turns": [{"role": "user", "text": "广场有几个"}, {"role": "assistant", "text": "后头一个，近<sep><cmd>REPORT_ENEMY 方位后 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000619", "turns": [{"role": "user", "text": "广场有敌人没"}, {"role": "assistant", "text": "一个在左面，挺近<sep><cmd>REPORT_ENEMY 方位左 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000620", "turns": [{"role": "user", "text": "广场啥情况"}, {"role": "assistant", "text": "右那边一个，不远<sep><cmd>REPORT_ENEMY 方位右 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000621", "turns": [{"role": "user", "text": "[血33 弹8] 广场有人不"}, {"role": "assistant", "text": "两个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000622", "turns": [{"role": "user", "text": "[血55 弹14] 问下广场"}, {"role": "assistant", "text": "南面两个，挺近<sep><cmd>REPORT_ENEMY 方位南 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000623", "turns": [{"role": "user", "text": "[血9 弹2] 广场那边有人吗"}, {"role": "assistant", "text": "两个在西，不远<sep><cmd>REPORT_ENEMY 方位西 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000624", "turns": [{"role": "user", "text": "广场还有人吗"}, {"role": "assistant", "text": "北边那边两个，近<sep><cmd>REPORT_ENEMY 方位北 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000625", "turns": [{"role": "user", "text": "箱子有人吗"}, {"role": "assistant", "text": "两个，东北角，挺近<sep><cmd>REPORT_ENEMY 方位东北 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000626", "turns": [{"role": "user", "text": "箱子有动静没"}, {"role": "assistant", "text": "东南两个，不远<sep><cmd>REPORT_ENEMY 方位东南 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000627", "turns": [{"role": "user", "text": "箱子什么情况"}, {"role": "assistant", "text": "两个在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000628", "turns": [{"role": "user", "text": "箱子那边几个"}, {"role": "assistant", "text": "西南角那边两个，挺近<sep><cmd>REPORT_ENEMY 方位西南 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000629", "turns": [{"role": "user", "text": "箱子有情况吗"}, {"role": "assistant", "text": "两个，前，不远<sep><cmd>REPORT_ENEMY 方位前 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000630", "turns": [{"role": "user", "text": "看看箱子"}, {"role": "assistant", "text": "后头两个，近<sep><cmd>REPORT_ENEMY 方位后 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000631", "turns": [{"role": "user", "text": "[血50 弹15] 箱子咋样"}, {"role": "assistant", "text": "两个在左面，挺近<sep><cmd>REPORT_ENEMY 方位左 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000632", "turns": [{"role": "user", "text": "[血60 弹20] 箱子有人没"}, {"role": "assistant", "text": "右那边两个，不远<sep><cmd>REPORT_ENEMY 方位右 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000633", "turns": [{"role": "user", "text": "[血12 弹4] 兄弟弹夹满没"}, {"role": "assistant", "text": "血27，弹28，够<sep><cmd>REPORT_STATUS 血27 弹28<eos>"}]}
+{"id": "SEED-INTEL-000634", "turns": [{"role": "user", "text": "兄弟还能扛几下"}, {"role": "assistant", "text": "血44，弹4<sep><cmd>REPORT_STATUS 血44 弹4<eos>"}]}
+{"id": "SEED-INTEL-000635", "turns": [{"role": "user", "text": "兄弟弹药够吗"}, {"role": "assistant", "text": "血61，弹11<sep><cmd>REPORT_STATUS 血61 弹11<eos>"}]}
+{"id": "SEED-INTEL-000636", "turns": [{"role": "user", "text": "兄弟血剩多少了"}, {"role": "assistant", "text": "血78，弹18，稳<sep><cmd>REPORT_STATUS 血78 弹18<eos>"}]}
+{"id": "SEED-INTEL-000637", "turns": [{"role": "user", "text": "兄弟还能撑几枪"}, {"role": "assistant", "text": "血95，弹25，稳<sep><cmd>REPORT_STATUS 血95 弹25<eos>"}]}
+{"id": "SEED-INTEL-000638", "turns": [{"role": "user", "text": "兄弟状态还行吗"}, {"role": "assistant", "text": "血12，弹1，省着点<sep><cmd>REPORT_STATUS 血12 弹1<eos>"}]}
+{"id": "SEED-INTEL-000639", "turns": [{"role": "user", "text": "兄弟弹还剩几颗"}, {"role": "assistant", "text": "血29，弹8<sep><cmd>REPORT_STATUS 血29 弹8<eos>"}]}
+{"id": "SEED-INTEL-000640", "turns": [{"role": "user", "text": "兄弟血条呢"}, {"role": "assistant", "text": "血46，弹15<sep><cmd>REPORT_STATUS 血46 弹15<eos>"}]}
+{"id": "SEED-INTEL-000641", "turns": [{"role": "user", "text": "[血90 弹25] 兄弟撑得住不"}, {"role": "assistant", "text": "血63，弹22，够<sep><cmd>REPORT_STATUS 血63 弹22<eos>"}]}
+{"id": "SEED-INTEL-000642", "turns": [{"role": "user", "text": "[血5 弹0] 我问下血多少"}, {"role": "assistant", "text": "血80，弹29，稳<sep><cmd>REPORT_STATUS 血80 弹29<eos>"}]}
+{"id": "SEED-INTEL-000643", "turns": [{"role": "user", "text": "[血22 弹3] 我问下还剩多少血"}, {"role": "assistant", "text": "血97，弹5，稳<sep><cmd>REPORT_STATUS 血97 弹5<eos>"}]}
+{"id": "SEED-INTEL-000644", "turns": [{"role": "user", "text": "我问下血厚不厚"}, {"role": "assistant", "text": "血14，弹12<sep><cmd>REPORT_STATUS 血14 弹12<eos>"}]}
+{"id": "SEED-INTEL-000645", "turns": [{"role": "user", "text": "我问下血够不够撑"}, {"role": "assistant", "text": "血31，弹19<sep><cmd>REPORT_STATUS 血31 弹19<eos>"}]}
+{"id": "SEED-INTEL-000646", "turns": [{"role": "user", "text": "我问下血线怎样"}, {"role": "assistant", "text": "血48，弹26，够<sep><cmd>REPORT_STATUS 血48 弹26<eos>"}]}
+{"id": "SEED-INTEL-000647", "turns": [{"role": "user", "text": "我问下弹还有几发"}, {"role": "assistant", "text": "血65，弹2，省着点<sep><cmd>REPORT_STATUS 血65 弹2<eos>"}]}
+{"id": "SEED-INTEL-000648", "turns": [{"role": "user", "text": "我问下子弹还剩多少"}, {"role": "assistant", "text": "血82，弹9，稳<sep><cmd>REPORT_STATUS 血82 弹9<eos>"}]}
+{"id": "SEED-INTEL-000649", "turns": [{"role": "user", "text": "我问下弹够不够打"}, {"role": "assistant", "text": "血99，弹16，稳<sep><cmd>REPORT_STATUS 血99 弹16<eos>"}]}
+{"id": "SEED-INTEL-000650", "turns": [{"role": "user", "text": "我问下还有弹没"}, {"role": "assistant", "text": "血16，弹23，够<sep><cmd>REPORT_STATUS 血16 弹23<eos>"}]}
+{"id": "SEED-INTEL-000651", "turns": [{"role": "user", "text": "[血70 弹22] 我问下弹药剩多少"}, {"role": "assistant", "text": "血33，弹30，够<sep><cmd>REPORT_STATUS 血33 弹30<eos>"}]}
+{"id": "SEED-INTEL-000652", "turns": [{"role": "user", "text": "[血26 弹6] 我问下血弹报一下"}, {"role": "assistant", "text": "血50，弹6<sep><cmd>REPORT_STATUS 血50 弹6<eos>"}]}
+{"id": "SEED-INTEL-000653", "turns": [{"role": "user", "text": "[血33 弹8] 我问下报下状态"}, {"role": "assistant", "text": "血67，弹13<sep><cmd>REPORT_STATUS 血67 弹13<eos>"}]}
+{"id": "SEED-INTEL-000654", "turns": [{"role": "user", "text": "我问下状态怎么样"}, {"role": "assistant", "text": "血84，弹20，稳<sep><cmd>REPORT_STATUS 血84 弹20<eos>"}]}
+{"id": "SEED-INTEL-000655", "turns": [{"role": "user", "text": "这边能吃住吗"}, {"role": "assistant", "text": "来人，高台这边，快点<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000656", "turns": [{"role": "user", "text": "这边危险吗"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-000657", "turns": [{"role": "user", "text": "这边要我顶上去吗"}, {"role": "assistant", "text": "来人，楼梯这边，快点<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000658", "turns": [{"role": "user", "text": "这边得叫人了吧"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-000659", "turns": [{"role": "user", "text": "这边要帮忙吗"}, {"role": "assistant", "text": "来人，房顶这边，快点<sep><cmd>REQUEST_SUPPORT 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000660", "turns": [{"role": "user", "text": "这边扛得住不"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-000661", "turns": [{"role": "user", "text": "[血41 弹12] 这边需要支援不"}, {"role": "assistant", "text": "来人，隧道这边，快点<sep><cmd>REQUEST_SUPPORT 地点隧道<eos>"}]}
+{"id": "SEED-INTEL-000662", "turns": [{"role": "user", "text": "[血8 弹0] 这边人手够吗"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-000663", "turns": [{"role": "user", "text": "[血50 弹15] 这边撑不撑得住"}, {"role": "assistant", "text": "来人，路口这边，快点<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000664", "turns": [{"role": "user", "text": "这边要人过去不"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-000665", "turns": [{"role": "user", "text": "这边需要搭把手吗"}, {"role": "assistant", "text": "来人，箱子这边，快点<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000666", "turns": [{"role": "user", "text": "这边能顶住吗"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-000667", "turns": [{"role": "user", "text": "这边要不要支援"}, {"role": "assistant", "text": "来人，拐角这边，快点<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-000668", "turns": [{"role": "user", "text": "这边要人来不"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-000669", "turns": [{"role": "user", "text": "这边还撑得住吗"}, {"role": "assistant", "text": "来人，开阔地这边，快点<sep><cmd>REQUEST_SUPPORT 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-000670", "turns": [{"role": "user", "text": "这边需要帮手不"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-000671", "turns": [{"role": "user", "text": "[血9 弹2] 这边要人帮忙吗"}, {"role": "assistant", "text": "来人，撤离点这边，快点<sep><cmd>REQUEST_SUPPORT 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-000672", "turns": [{"role": "user", "text": "[血17 弹5] 这边顶不顶得住"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-000673", "turns": [{"role": "user", "text": "[血90 弹25] 你说对面总共剩几个"}, {"role": "assistant", "text": "我不知道<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000674", "turns": [{"role": "user", "text": "你说全图还有几个"}, {"role": "assistant", "text": "全局看不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000675", "turns": [{"role": "user", "text": "你说场上一共多少"}, {"role": "assistant", "text": "没数过全局<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000676", "turns": [{"role": "user", "text": "你说还剩多少人"}, {"role": "assistant", "text": "这我算不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000677", "turns": [{"role": "user", "text": "你说总共多少敌人"}, {"role": "assistant", "text": "看不了全场<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000678", "turns": [{"role": "user", "text": "你说全场还有多少人"}, {"role": "assistant", "text": "没全局视野<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000679", "turns": [{"role": "user", "text": "你说对面还有多少活人"}, {"role": "assistant", "text": "全局没数<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000680", "turns": [{"role": "user", "text": "你说他坐标多少"}, {"role": "assistant", "text": "给不了坐标<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000681", "turns": [{"role": "user", "text": "[血12 弹4] 你说敌人坐标多少"}, {"role": "assistant", "text": "说不准位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000682", "turns": [{"role": "user", "text": "[血44 弹10] 你说报下坐标"}, {"role": "assistant", "text": "报不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000683", "turns": [{"role": "user", "text": "[血70 弹22] 你说给我坐标"}, {"role": "assistant", "text": "我只能说方位<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000684", "turns": [{"role": "user", "text": "H点那边几个"}, {"role": "assistant", "text": "啥地方，没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000685", "turns": [{"role": "user", "text": "H点咋样"}, {"role": "assistant", "text": "不认识那地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000686", "turns": [{"role": "user", "text": "H点看看"}, {"role": "assistant", "text": "说清楚哪边<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000687", "turns": [{"role": "user", "text": "J点有人吗"}, {"role": "assistant", "text": "J点？没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000688", "turns": [{"role": "user", "text": "J点什么情况"}, {"role": "assistant", "text": "J点在哪<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000689", "turns": [{"role": "user", "text": "J点有动静没"}, {"role": "assistant", "text": "没这地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000690", "turns": [{"role": "user", "text": "J点那边几个"}, {"role": "assistant", "text": "啥地方，没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000691", "turns": [{"role": "user", "text": "[血22 弹3] 箱子那边怎样"}, {"role": "assistant", "text": "三个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000692", "turns": [{"role": "user", "text": "[血35 弹9] 箱子有几个"}, {"role": "assistant", "text": "南面三个，挺近<sep><cmd>REPORT_ENEMY 方位南 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000693", "turns": [{"role": "user", "text": "[血41 弹12] 箱子有敌人没"}, {"role": "assistant", "text": "三个在西，不远<sep><cmd>REPORT_ENEMY 方位西 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000694", "turns": [{"role": "user", "text": "箱子啥情况"}, {"role": "assistant", "text": "北边那边三个，近<sep><cmd>REPORT_ENEMY 方位北 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000695", "turns": [{"role": "user", "text": "箱子有人不"}, {"role": "assistant", "text": "三个，东北角，挺近<sep><cmd>REPORT_ENEMY 方位东北 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000696", "turns": [{"role": "user", "text": "问下箱子"}, {"role": "assistant", "text": "东南三个，不远<sep><cmd>REPORT_ENEMY 方位东南 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000697", "turns": [{"role": "user", "text": "箱子那边有人吗"}, {"role": "assistant", "text": "三个在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000698", "turns": [{"role": "user", "text": "箱子还有人吗"}, {"role": "assistant", "text": "西南角那边三个，挺近<sep><cmd>REPORT_ENEMY 方位西南 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000699", "turns": [{"role": "user", "text": "墙后有人吗"}, {"role": "assistant", "text": "三个，前，不远<sep><cmd>REPORT_ENEMY 方位前 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000700", "turns": [{"role": "user", "text": "墙后有动静没"}, {"role": "assistant", "text": "后头三个，近<sep><cmd>REPORT_ENEMY 方位后 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000701", "turns": [{"role": "user", "text": "[血33 弹8] 墙后什么情况"}, {"role": "assistant", "text": "三个在左面，挺近<sep><cmd>REPORT_ENEMY 方位左 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000702", "turns": [{"role": "user", "text": "[血55 弹14] 墙后那边几个"}, {"role": "assistant", "text": "右那边三个，不远<sep><cmd>REPORT_ENEMY 方位右 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-000703", "turns": [{"role": "user", "text": "[血9 弹2] 墙后有情况吗"}, {"role": "assistant", "text": "好几个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000704", "turns": [{"role": "user", "text": "看看墙后"}, {"role": "assistant", "text": "南面一群，挺近<sep><cmd>REPORT_ENEMY 方位南 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000705", "turns": [{"role": "user", "text": "墙后咋样"}, {"role": "assistant", "text": "一堆在西，不远<sep><cmd>REPORT_ENEMY 方位西 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000706", "turns": [{"role": "user", "text": "墙后有人没"}, {"role": "assistant", "text": "北边那边不少，近<sep><cmd>REPORT_ENEMY 方位北 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000707", "turns": [{"role": "user", "text": "墙后那边怎样"}, {"role": "assistant", "text": "好几个，东北角，挺近<sep><cmd>REPORT_ENEMY 方位东北 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000708", "turns": [{"role": "user", "text": "墙后有几个"}, {"role": "assistant", "text": "东南一群，不远<sep><cmd>REPORT_ENEMY 方位东南 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000709", "turns": [{"role": "user", "text": "墙后有敌人没"}, {"role": "assistant", "text": "一堆在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000710", "turns": [{"role": "user", "text": "墙后啥情况"}, {"role": "assistant", "text": "西南角那边不少，挺近<sep><cmd>REPORT_ENEMY 方位西南 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000711", "turns": [{"role": "user", "text": "[血50 弹15] 墙后有人不"}, {"role": "assistant", "text": "好几个，前，不远<sep><cmd>REPORT_ENEMY 方位前 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000712", "turns": [{"role": "user", "text": "[血60 弹20] 问下墙后"}, {"role": "assistant", "text": "后头一群，近<sep><cmd>REPORT_ENEMY 方位后 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000713", "turns": [{"role": "user", "text": "[血12 弹4] 墙后那边有人吗"}, {"role": "assistant", "text": "一堆在左面，挺近<sep><cmd>REPORT_ENEMY 方位左 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000714", "turns": [{"role": "user", "text": "墙后还有人吗"}, {"role": "assistant", "text": "右那边不少，不远<sep><cmd>REPORT_ENEMY 方位右 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-000715", "turns": [{"role": "user", "text": "拐角有动静没"}, {"role": "assistant", "text": "南面一个，中<sep><cmd>REPORT_ENEMY 方位南 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000716", "turns": [{"role": "user", "text": "拐角什么情况"}, {"role": "assistant", "text": "一个在西，一般<sep><cmd>REPORT_ENEMY 方位西 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000717", "turns": [{"role": "user", "text": "拐角那边几个"}, {"role": "assistant", "text": "北边那边一个，不远不近<sep><cmd>REPORT_ENEMY 方位北 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000718", "turns": [{"role": "user", "text": "拐角有情况吗"}, {"role": "assistant", "text": "一个，东北角，中<sep><cmd>REPORT_ENEMY 方位东北 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000719", "turns": [{"role": "user", "text": "看看拐角"}, {"role": "assistant", "text": "东南一个，一般<sep><cmd>REPORT_ENEMY 方位东南 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000720", "turns": [{"role": "user", "text": "[血90 弹25] 拐角咋样"}, {"role": "assistant", "text": "一个在西北边，不远不近<sep><cmd>REPORT_ENEMY 方位西北 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000721", "turns": [{"role": "user", "text": "[血5 弹0] 拐角有人没"}, {"role": "assistant", "text": "西南角那边一个，中<sep><cmd>REPORT_ENEMY 方位西南 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000722", "turns": [{"role": "user", "text": "[血22 弹3] 拐角那边怎样"}, {"role": "assistant", "text": "一个，前，一般<sep><cmd>REPORT_ENEMY 方位前 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000723", "turns": [{"role": "user", "text": "拐角有几个"}, {"role": "assistant", "text": "后头一个，不远不近<sep><cmd>REPORT_ENEMY 方位后 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000724", "turns": [{"role": "user", "text": "拐角有敌人没"}, {"role": "assistant", "text": "一个在左面，中<sep><cmd>REPORT_ENEMY 方位左 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000725", "turns": [{"role": "user", "text": "拐角啥情况"}, {"role": "assistant", "text": "右那边一个，一般<sep><cmd>REPORT_ENEMY 方位右 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-000726", "turns": [{"role": "user", "text": "拐角有人不"}, {"role": "assistant", "text": "两个，东边，不远不近<sep><cmd>REPORT_ENEMY 方位东 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000727", "turns": [{"role": "user", "text": "问下拐角"}, {"role": "assistant", "text": "南面两个，中<sep><cmd>REPORT_ENEMY 方位南 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000728", "turns": [{"role": "user", "text": "拐角那边有人吗"}, {"role": "assistant", "text": "两个在西，一般<sep><cmd>REPORT_ENEMY 方位西 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000729", "turns": [{"role": "user", "text": "拐角还有人吗"}, {"role": "assistant", "text": "北边那边两个，不远不近<sep><cmd>REPORT_ENEMY 方位北 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000730", "turns": [{"role": "user", "text": "[血70 弹22] 通道有人吗"}, {"role": "assistant", "text": "两个，东北角，中<sep><cmd>REPORT_ENEMY 方位东北 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000731", "turns": [{"role": "user", "text": "[血26 弹6] 通道有动静没"}, {"role": "assistant", "text": "东南两个，一般<sep><cmd>REPORT_ENEMY 方位东南 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000732", "turns": [{"role": "user", "text": "[血33 弹8] 我问下血多少弹多少"}, {"role": "assistant", "text": "血1，弹27，得撤<sep><cmd>REPORT_STATUS 血1 弹27<eos>"}]}
+{"id": "SEED-INTEL-000733", "turns": [{"role": "user", "text": "我问下还剩几发"}, {"role": "assistant", "text": "血18，弹3，省着点<sep><cmd>REPORT_STATUS 血18 弹3<eos>"}]}
+{"id": "SEED-INTEL-000734", "turns": [{"role": "user", "text": "我问下血条还剩多少"}, {"role": "assistant", "text": "血35，弹10<sep><cmd>REPORT_STATUS 血35 弹10<eos>"}]}
+{"id": "SEED-INTEL-000735", "turns": [{"role": "user", "text": "我问下弹夹满没"}, {"role": "assistant", "text": "血52，弹17<sep><cmd>REPORT_STATUS 血52 弹17<eos>"}]}
+{"id": "SEED-INTEL-000736", "turns": [{"role": "user", "text": "我问下还能扛几下"}, {"role": "assistant", "text": "血69，弹24，够<sep><cmd>REPORT_STATUS 血69 弹24<eos>"}]}
+{"id": "SEED-INTEL-000737", "turns": [{"role": "user", "text": "我问下弹药够吗"}, {"role": "assistant", "text": "血86，弹0，先换弹<sep><cmd>REPORT_STATUS 血86 弹0<eos>"}]}
+{"id": "SEED-INTEL-000738", "turns": [{"role": "user", "text": "我问下血剩多少了"}, {"role": "assistant", "text": "血3，弹7，得撤<sep><cmd>REPORT_STATUS 血3 弹7<eos>"}]}
+{"id": "SEED-INTEL-000739", "turns": [{"role": "user", "text": "我问下还能撑几枪"}, {"role": "assistant", "text": "血20，弹14<sep><cmd>REPORT_STATUS 血20 弹14<eos>"}]}
+{"id": "SEED-INTEL-000740", "turns": [{"role": "user", "text": "[血41 弹12] 我问下状态还行吗"}, {"role": "assistant", "text": "血37，弹21，够<sep><cmd>REPORT_STATUS 血37 弹21<eos>"}]}
+{"id": "SEED-INTEL-000741", "turns": [{"role": "user", "text": "[血8 弹0] 我问下弹还剩几颗"}, {"role": "assistant", "text": "血54，弹28，够<sep><cmd>REPORT_STATUS 血54 弹28<eos>"}]}
+{"id": "SEED-INTEL-000742", "turns": [{"role": "user", "text": "[血50 弹15] 我问下血条呢"}, {"role": "assistant", "text": "血71，弹4，稳<sep><cmd>REPORT_STATUS 血71 弹4<eos>"}]}
+{"id": "SEED-INTEL-000743", "turns": [{"role": "user", "text": "我问下撑得住不"}, {"role": "assistant", "text": "血88，弹11，稳<sep><cmd>REPORT_STATUS 血88 弹11<eos>"}]}
+{"id": "SEED-INTEL-000744", "turns": [{"role": "user", "text": "快说血多少"}, {"role": "assistant", "text": "血5，弹18，得撤<sep><cmd>REPORT_STATUS 血5 弹18<eos>"}]}
+{"id": "SEED-INTEL-000745", "turns": [{"role": "user", "text": "快说还剩多少血"}, {"role": "assistant", "text": "血22，弹25，够<sep><cmd>REPORT_STATUS 血22 弹25<eos>"}]}
+{"id": "SEED-INTEL-000746", "turns": [{"role": "user", "text": "快说血厚不厚"}, {"role": "assistant", "text": "血39，弹1，省着点<sep><cmd>REPORT_STATUS 血39 弹1<eos>"}]}
+{"id": "SEED-INTEL-000747", "turns": [{"role": "user", "text": "快说血够不够撑"}, {"role": "assistant", "text": "血56，弹8<sep><cmd>REPORT_STATUS 血56 弹8<eos>"}]}
+{"id": "SEED-INTEL-000748", "turns": [{"role": "user", "text": "快说血线怎样"}, {"role": "assistant", "text": "血73，弹15，稳<sep><cmd>REPORT_STATUS 血73 弹15<eos>"}]}
+{"id": "SEED-INTEL-000749", "turns": [{"role": "user", "text": "快说弹还有几发"}, {"role": "assistant", "text": "血90，弹22，稳<sep><cmd>REPORT_STATUS 血90 弹22<eos>"}]}
+{"id": "SEED-INTEL-000750", "turns": [{"role": "user", "text": "[血9 弹2] 快说子弹还剩多少"}, {"role": "assistant", "text": "血7，弹29，得撤<sep><cmd>REPORT_STATUS 血7 弹29<eos>"}]}
+{"id": "SEED-INTEL-000751", "turns": [{"role": "user", "text": "[血17 弹5] 快说弹够不够打"}, {"role": "assistant", "text": "血24，弹5<sep><cmd>REPORT_STATUS 血24 弹5<eos>"}]}
+{"id": "SEED-INTEL-000752", "turns": [{"role": "user", "text": "[血90 弹25] 快说还有弹没"}, {"role": "assistant", "text": "血41，弹12<sep><cmd>REPORT_STATUS 血41 弹12<eos>"}]}
+{"id": "SEED-INTEL-000753", "turns": [{"role": "user", "text": "快说弹药剩多少"}, {"role": "assistant", "text": "血58，弹19<sep><cmd>REPORT_STATUS 血58 弹19<eos>"}]}
+{"id": "SEED-INTEL-000754", "turns": [{"role": "user", "text": "这边能扛住吗"}, {"role": "assistant", "text": "来人，高台这边，快点<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000755", "turns": [{"role": "user", "text": "这边需要人来吗"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-000756", "turns": [{"role": "user", "text": "这边撑不顶得住"}, {"role": "assistant", "text": "来人，楼梯这边，快点<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000757", "turns": [{"role": "user", "text": "这边要支援不"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-000758", "turns": [{"role": "user", "text": "这边喊个人来"}, {"role": "assistant", "text": "来人，房顶这边，快点<sep><cmd>REQUEST_SUPPORT 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000759", "turns": [{"role": "user", "text": "这边来个人行吗"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-000760", "turns": [{"role": "user", "text": "[血12 弹4] 这边需要人帮忙不"}, {"role": "assistant", "text": "来人，隧道这边，快点<sep><cmd>REQUEST_SUPPORT 地点隧道<eos>"}]}
+{"id": "SEED-INTEL-000761", "turns": [{"role": "user", "text": "[血44 弹10] 这边扛不扛得住"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-000762", "turns": [{"role": "user", "text": "[血70 弹22] 那边要支援吗"}, {"role": "assistant", "text": "来人，路口这边，快点<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000763", "turns": [{"role": "user", "text": "那边需要帮忙不"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-000764", "turns": [{"role": "user", "text": "那边顶得住吗"}, {"role": "assistant", "text": "来人，箱子这边，快点<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000765", "turns": [{"role": "user", "text": "那边还行吗"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-000766", "turns": [{"role": "user", "text": "那边喊人吗"}, {"role": "assistant", "text": "来人，拐角这边，快点<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-000767", "turns": [{"role": "user", "text": "那边要不要人来"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-000768", "turns": [{"role": "user", "text": "那边撑得住吗"}, {"role": "assistant", "text": "来人，开阔地这边，快点<sep><cmd>REQUEST_SUPPORT 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-000769", "turns": [{"role": "user", "text": "那边需要人过去吗"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-000770", "turns": [{"role": "user", "text": "[血22 弹3] 那边还能扛吗"}, {"role": "assistant", "text": "来人，撤离点这边，快点<sep><cmd>REQUEST_SUPPORT 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-000771", "turns": [{"role": "user", "text": "[血35 弹9] 那边要我过去吗"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-000772", "turns": [{"role": "user", "text": "[血41 弹12] 你说具体位置多少"}, {"role": "assistant", "text": "没法报坐标<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000773", "turns": [{"role": "user", "text": "你说坐标报一下"}, {"role": "assistant", "text": "说不了具体位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000774", "turns": [{"role": "user", "text": "你说他具体在哪"}, {"role": "assistant", "text": "给不了坐标<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000775", "turns": [{"role": "user", "text": "你说报个坐标"}, {"role": "assistant", "text": "说不准位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000776", "turns": [{"role": "user", "text": "你说精确位置呢"}, {"role": "assistant", "text": "报不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000777", "turns": [{"role": "user", "text": "你说坐标多少"}, {"role": "assistant", "text": "我只能说方位<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000778", "turns": [{"role": "user", "text": "跟我说对面还剩几个"}, {"role": "assistant", "text": "全局看不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000779", "turns": [{"role": "user", "text": "跟我说总共还有多少人"}, {"role": "assistant", "text": "没数过全局<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000780", "turns": [{"role": "user", "text": "[血33 弹8] 跟我说全场剩几个"}, {"role": "assistant", "text": "这我算不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000781", "turns": [{"role": "user", "text": "[血55 弹14] 跟我说一共还有多少人"}, {"role": "assistant", "text": "看不了全场<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000782", "turns": [{"role": "user", "text": "[血9 弹2] 跟我说敌人总共多少"}, {"role": "assistant", "text": "没全局视野<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000783", "turns": [{"role": "user", "text": "J点咋样"}, {"role": "assistant", "text": "不认识那地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000784", "turns": [{"role": "user", "text": "J点看看"}, {"role": "assistant", "text": "说清楚哪边<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000785", "turns": [{"role": "user", "text": "K点有人吗"}, {"role": "assistant", "text": "K点？没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000786", "turns": [{"role": "user", "text": "K点什么情况"}, {"role": "assistant", "text": "K点在哪<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000787", "turns": [{"role": "user", "text": "K点有动静没"}, {"role": "assistant", "text": "没这地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000788", "turns": [{"role": "user", "text": "K点那边几个"}, {"role": "assistant", "text": "啥地方，没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000789", "turns": [{"role": "user", "text": "K点咋样"}, {"role": "assistant", "text": "不认识那地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000790", "turns": [{"role": "user", "text": "[血50 弹15] 通道什么情况"}, {"role": "assistant", "text": "两个在西北边，不远不近<sep><cmd>REPORT_ENEMY 方位西北 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000791", "turns": [{"role": "user", "text": "[血60 弹20] 通道那边几个"}, {"role": "assistant", "text": "西南角那边两个，中<sep><cmd>REPORT_ENEMY 方位西南 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000792", "turns": [{"role": "user", "text": "[血12 弹4] 通道有情况吗"}, {"role": "assistant", "text": "两个，前，一般<sep><cmd>REPORT_ENEMY 方位前 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000793", "turns": [{"role": "user", "text": "看看通道"}, {"role": "assistant", "text": "后头两个，不远不近<sep><cmd>REPORT_ENEMY 方位后 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000794", "turns": [{"role": "user", "text": "通道咋样"}, {"role": "assistant", "text": "两个在左面，中<sep><cmd>REPORT_ENEMY 方位左 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000795", "turns": [{"role": "user", "text": "通道有人没"}, {"role": "assistant", "text": "右那边两个，一般<sep><cmd>REPORT_ENEMY 方位右 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-000796", "turns": [{"role": "user", "text": "通道那边怎样"}, {"role": "assistant", "text": "三个，东边，不远不近<sep><cmd>REPORT_ENEMY 方位东 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000797", "turns": [{"role": "user", "text": "通道有几个"}, {"role": "assistant", "text": "南面三个，中<sep><cmd>REPORT_ENEMY 方位南 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000798", "turns": [{"role": "user", "text": "通道有敌人没"}, {"role": "assistant", "text": "三个在西，一般<sep><cmd>REPORT_ENEMY 方位西 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000799", "turns": [{"role": "user", "text": "通道啥情况"}, {"role": "assistant", "text": "北边那边三个，不远不近<sep><cmd>REPORT_ENEMY 方位北 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000800", "turns": [{"role": "user", "text": "[血90 弹25] 通道有人不"}, {"role": "assistant", "text": "三个，东北角，中<sep><cmd>REPORT_ENEMY 方位东北 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000801", "turns": [{"role": "user", "text": "[血5 弹0] 问下通道"}, {"role": "assistant", "text": "东南三个，一般<sep><cmd>REPORT_ENEMY 方位东南 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000802", "turns": [{"role": "user", "text": "[血22 弹3] 通道那边有人吗"}, {"role": "assistant", "text": "三个在西北边，不远不近<sep><cmd>REPORT_ENEMY 方位西北 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000803", "turns": [{"role": "user", "text": "通道还有人吗"}, {"role": "assistant", "text": "西南角那边三个，中<sep><cmd>REPORT_ENEMY 方位西南 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000804", "turns": [{"role": "user", "text": "开阔地有人吗"}, {"role": "assistant", "text": "三个，前，一般<sep><cmd>REPORT_ENEMY 方位前 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000805", "turns": [{"role": "user", "text": "开阔地有动静没"}, {"role": "assistant", "text": "后头三个，不远不近<sep><cmd>REPORT_ENEMY 方位后 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000806", "turns": [{"role": "user", "text": "开阔地什么情况"}, {"role": "assistant", "text": "三个在左面，中<sep><cmd>REPORT_ENEMY 方位左 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000807", "turns": [{"role": "user", "text": "开阔地那边几个"}, {"role": "assistant", "text": "右那边三个，一般<sep><cmd>REPORT_ENEMY 方位右 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-000808", "turns": [{"role": "user", "text": "开阔地有情况吗"}, {"role": "assistant", "text": "好几个，东边，不远不近<sep><cmd>REPORT_ENEMY 方位东 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000809", "turns": [{"role": "user", "text": "看看开阔地"}, {"role": "assistant", "text": "南面一群，中<sep><cmd>REPORT_ENEMY 方位南 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000810", "turns": [{"role": "user", "text": "[血70 弹22] 开阔地咋样"}, {"role": "assistant", "text": "一堆在西，一般<sep><cmd>REPORT_ENEMY 方位西 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000811", "turns": [{"role": "user", "text": "[血26 弹6] 开阔地有人没"}, {"role": "assistant", "text": "北边那边不少，不远不近<sep><cmd>REPORT_ENEMY 方位北 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000812", "turns": [{"role": "user", "text": "[血33 弹8] 开阔地那边怎样"}, {"role": "assistant", "text": "好几个，东北角，中<sep><cmd>REPORT_ENEMY 方位东北 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000813", "turns": [{"role": "user", "text": "开阔地有几个"}, {"role": "assistant", "text": "东南一群，一般<sep><cmd>REPORT_ENEMY 方位东南 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000814", "turns": [{"role": "user", "text": "开阔地有敌人没"}, {"role": "assistant", "text": "一堆在西北边，不远不近<sep><cmd>REPORT_ENEMY 方位西北 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000815", "turns": [{"role": "user", "text": "开阔地啥情况"}, {"role": "assistant", "text": "西南角那边不少，中<sep><cmd>REPORT_ENEMY 方位西南 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000816", "turns": [{"role": "user", "text": "开阔地有人不"}, {"role": "assistant", "text": "好几个，前，一般<sep><cmd>REPORT_ENEMY 方位前 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000817", "turns": [{"role": "user", "text": "问下开阔地"}, {"role": "assistant", "text": "后头一群，不远不近<sep><cmd>REPORT_ENEMY 方位后 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000818", "turns": [{"role": "user", "text": "开阔地那边有人吗"}, {"role": "assistant", "text": "一堆在左面，中<sep><cmd>REPORT_ENEMY 方位左 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000819", "turns": [{"role": "user", "text": "开阔地还有人吗"}, {"role": "assistant", "text": "右那边不少，一般<sep><cmd>REPORT_ENEMY 方位右 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-000820", "turns": [{"role": "user", "text": "[血8 弹0] 出生点有动静没"}, {"role": "assistant", "text": "南面一个，挺远<sep><cmd>REPORT_ENEMY 方位南 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000821", "turns": [{"role": "user", "text": "[血50 弹15] 出生点什么情况"}, {"role": "assistant", "text": "一个在西，老远<sep><cmd>REPORT_ENEMY 方位西 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000822", "turns": [{"role": "user", "text": "出生点那边几个"}, {"role": "assistant", "text": "北边那边一个，远<sep><cmd>REPORT_ENEMY 方位北 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000823", "turns": [{"role": "user", "text": "出生点有情况吗"}, {"role": "assistant", "text": "一个，东北角，挺远<sep><cmd>REPORT_ENEMY 方位东北 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000824", "turns": [{"role": "user", "text": "看看出生点"}, {"role": "assistant", "text": "东南一个，老远<sep><cmd>REPORT_ENEMY 方位东南 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000825", "turns": [{"role": "user", "text": "出生点咋样"}, {"role": "assistant", "text": "一个在西北边，远<sep><cmd>REPORT_ENEMY 方位西北 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000826", "turns": [{"role": "user", "text": "出生点有人没"}, {"role": "assistant", "text": "西南角那边一个，挺远<sep><cmd>REPORT_ENEMY 方位西南 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000827", "turns": [{"role": "user", "text": "出生点那边怎样"}, {"role": "assistant", "text": "一个，前，老远<sep><cmd>REPORT_ENEMY 方位前 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000828", "turns": [{"role": "user", "text": "出生点有几个"}, {"role": "assistant", "text": "后头一个，远<sep><cmd>REPORT_ENEMY 方位后 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000829", "turns": [{"role": "user", "text": "[血9 弹2] 出生点有敌人没"}, {"role": "assistant", "text": "一个在左面，挺远<sep><cmd>REPORT_ENEMY 方位左 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000830", "turns": [{"role": "user", "text": "[血17 弹5] 出生点啥情况"}, {"role": "assistant", "text": "右那边一个，老远<sep><cmd>REPORT_ENEMY 方位右 数量一 距离远<eos>"}]}
+{"id": "SEED-INTEL-000831", "turns": [{"role": "user", "text": "[血90 弹25] 快说血弹报一下"}, {"role": "assistant", "text": "血75，弹26，稳<sep><cmd>REPORT_STATUS 血75 弹26<eos>"}]}
+{"id": "SEED-INTEL-000832", "turns": [{"role": "user", "text": "快说报下状态"}, {"role": "assistant", "text": "血92，弹2，省着点<sep><cmd>REPORT_STATUS 血92 弹2<eos>"}]}
+{"id": "SEED-INTEL-000833", "turns": [{"role": "user", "text": "快说状态怎么样"}, {"role": "assistant", "text": "血9，弹9，得撤<sep><cmd>REPORT_STATUS 血9 弹9<eos>"}]}
+{"id": "SEED-INTEL-000834", "turns": [{"role": "user", "text": "快说血多少弹多少"}, {"role": "assistant", "text": "血26，弹16<sep><cmd>REPORT_STATUS 血26 弹16<eos>"}]}
+{"id": "SEED-INTEL-000835", "turns": [{"role": "user", "text": "快说还剩几发"}, {"role": "assistant", "text": "血43，弹23，够<sep><cmd>REPORT_STATUS 血43 弹23<eos>"}]}
+{"id": "SEED-INTEL-000836", "turns": [{"role": "user", "text": "快说血条还剩多少"}, {"role": "assistant", "text": "血60，弹30，够<sep><cmd>REPORT_STATUS 血60 弹30<eos>"}]}
+{"id": "SEED-INTEL-000837", "turns": [{"role": "user", "text": "快说弹夹满没"}, {"role": "assistant", "text": "血77，弹6，稳<sep><cmd>REPORT_STATUS 血77 弹6<eos>"}]}
+{"id": "SEED-INTEL-000838", "turns": [{"role": "user", "text": "快说还能扛几下"}, {"role": "assistant", "text": "血94，弹13，稳<sep><cmd>REPORT_STATUS 血94 弹13<eos>"}]}
+{"id": "SEED-INTEL-000839", "turns": [{"role": "user", "text": "[血12 弹4] 快说弹药够吗"}, {"role": "assistant", "text": "血11，弹20，够<sep><cmd>REPORT_STATUS 血11 弹20<eos>"}]}
+{"id": "SEED-INTEL-000840", "turns": [{"role": "user", "text": "[血44 弹10] 快说血剩多少了"}, {"role": "assistant", "text": "血28，弹27，够<sep><cmd>REPORT_STATUS 血28 弹27<eos>"}]}
+{"id": "SEED-INTEL-000841", "turns": [{"role": "user", "text": "[血70 弹22] 快说还能撑几枪"}, {"role": "assistant", "text": "血45，弹3，省着点<sep><cmd>REPORT_STATUS 血45 弹3<eos>"}]}
+{"id": "SEED-INTEL-000842", "turns": [{"role": "user", "text": "快说状态还行吗"}, {"role": "assistant", "text": "血62，弹10<sep><cmd>REPORT_STATUS 血62 弹10<eos>"}]}
+{"id": "SEED-INTEL-000843", "turns": [{"role": "user", "text": "快说弹还剩几颗"}, {"role": "assistant", "text": "血79，弹17，稳<sep><cmd>REPORT_STATUS 血79 弹17<eos>"}]}
+{"id": "SEED-INTEL-000844", "turns": [{"role": "user", "text": "快说血条呢"}, {"role": "assistant", "text": "血96，弹24，稳<sep><cmd>REPORT_STATUS 血96 弹24<eos>"}]}
+{"id": "SEED-INTEL-000845", "turns": [{"role": "user", "text": "快说撑得住不"}, {"role": "assistant", "text": "血13，弹0，先换弹<sep><cmd>REPORT_STATUS 血13 弹0<eos>"}]}
+{"id": "SEED-INTEL-000846", "turns": [{"role": "user", "text": "先说血多少"}, {"role": "assistant", "text": "血30，弹7<sep><cmd>REPORT_STATUS 血30 弹7<eos>"}]}
+{"id": "SEED-INTEL-000847", "turns": [{"role": "user", "text": "先说还剩多少血"}, {"role": "assistant", "text": "血47，弹14<sep><cmd>REPORT_STATUS 血47 弹14<eos>"}]}
+{"id": "SEED-INTEL-000848", "turns": [{"role": "user", "text": "先说血厚不厚"}, {"role": "assistant", "text": "血64，弹21，够<sep><cmd>REPORT_STATUS 血64 弹21<eos>"}]}
+{"id": "SEED-INTEL-000849", "turns": [{"role": "user", "text": "[血22 弹3] 先说血够不够撑"}, {"role": "assistant", "text": "血81，弹28，稳<sep><cmd>REPORT_STATUS 血81 弹28<eos>"}]}
+{"id": "SEED-INTEL-000850", "turns": [{"role": "user", "text": "[血35 弹9] 先说血线怎样"}, {"role": "assistant", "text": "血98，弹4，稳<sep><cmd>REPORT_STATUS 血98 弹4<eos>"}]}
+{"id": "SEED-INTEL-000851", "turns": [{"role": "user", "text": "[血41 弹12] 先说弹还有几发"}, {"role": "assistant", "text": "血15，弹11<sep><cmd>REPORT_STATUS 血15 弹11<eos>"}]}
+{"id": "SEED-INTEL-000852", "turns": [{"role": "user", "text": "先说子弹还剩多少"}, {"role": "assistant", "text": "血32，弹18<sep><cmd>REPORT_STATUS 血32 弹18<eos>"}]}
+{"id": "SEED-INTEL-000853", "turns": [{"role": "user", "text": "那边情况紧不紧"}, {"role": "assistant", "text": "来人，高台这边，快点<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000854", "turns": [{"role": "user", "text": "那边要不要喊人"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-000855", "turns": [{"role": "user", "text": "那边缺人不"}, {"role": "assistant", "text": "来人，楼梯这边，快点<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000856", "turns": [{"role": "user", "text": "那边要帮手吗"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-000857", "turns": [{"role": "user", "text": "那边能吃住吗"}, {"role": "assistant", "text": "来人，房顶这边，快点<sep><cmd>REQUEST_SUPPORT 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000858", "turns": [{"role": "user", "text": "那边危险吗"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-000859", "turns": [{"role": "user", "text": "[血33 弹8] 那边要我顶上去吗"}, {"role": "assistant", "text": "来人，隧道这边，快点<sep><cmd>REQUEST_SUPPORT 地点隧道<eos>"}]}
+{"id": "SEED-INTEL-000860", "turns": [{"role": "user", "text": "[血55 弹14] 那边得叫人了吧"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-000861", "turns": [{"role": "user", "text": "[血9 弹2] 那边要帮忙吗"}, {"role": "assistant", "text": "来人，路口这边，快点<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000862", "turns": [{"role": "user", "text": "那边扛得住不"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-000863", "turns": [{"role": "user", "text": "那边需要支援不"}, {"role": "assistant", "text": "来人，箱子这边，快点<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000864", "turns": [{"role": "user", "text": "那边人手够吗"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-000865", "turns": [{"role": "user", "text": "那边撑不撑得住"}, {"role": "assistant", "text": "来人，拐角这边，快点<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-000866", "turns": [{"role": "user", "text": "那边要人过去不"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-000867", "turns": [{"role": "user", "text": "那边需要搭把手吗"}, {"role": "assistant", "text": "来人，开阔地这边，快点<sep><cmd>REQUEST_SUPPORT 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-000868", "turns": [{"role": "user", "text": "那边能顶住吗"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-000869", "turns": [{"role": "user", "text": "[血50 弹15] 那边要不要支援"}, {"role": "assistant", "text": "来人，撤离点这边，快点<sep><cmd>REQUEST_SUPPORT 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-000870", "turns": [{"role": "user", "text": "[血60 弹20] 那边要人来不"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-000871", "turns": [{"role": "user", "text": "[血12 弹4] 跟我说还有多少活人"}, {"role": "assistant", "text": "全局没数<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000872", "turns": [{"role": "user", "text": "跟我说全局多少人"}, {"role": "assistant", "text": "全局我不清楚<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000873", "turns": [{"role": "user", "text": "跟我说剩多少人没打"}, {"role": "assistant", "text": "我不知道<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000874", "turns": [{"role": "user", "text": "跟我说对面总共剩几个"}, {"role": "assistant", "text": "全局看不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000875", "turns": [{"role": "user", "text": "跟我说全图还有几个"}, {"role": "assistant", "text": "没数过全局<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000876", "turns": [{"role": "user", "text": "跟我说场上一共多少"}, {"role": "assistant", "text": "这我算不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000877", "turns": [{"role": "user", "text": "跟我说还剩多少人"}, {"role": "assistant", "text": "看不了全场<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000878", "turns": [{"role": "user", "text": "跟我说总共多少敌人"}, {"role": "assistant", "text": "没全局视野<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000879", "turns": [{"role": "user", "text": "[血90 弹25] 跟我说全场还有多少人"}, {"role": "assistant", "text": "全局没数<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000880", "turns": [{"role": "user", "text": "[血5 弹0] 跟我说对面还有多少活人"}, {"role": "assistant", "text": "全局我不清楚<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000881", "turns": [{"role": "user", "text": "[血22 弹3] 跟我说他坐标多少"}, {"role": "assistant", "text": "说不准位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000882", "turns": [{"role": "user", "text": "K点看看"}, {"role": "assistant", "text": "说清楚哪边<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000883", "turns": [{"role": "user", "text": "L点有人吗"}, {"role": "assistant", "text": "L点？没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000884", "turns": [{"role": "user", "text": "L点什么情况"}, {"role": "assistant", "text": "L点在哪<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000885", "turns": [{"role": "user", "text": "L点有动静没"}, {"role": "assistant", "text": "没这地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000886", "turns": [{"role": "user", "text": "L点那边几个"}, {"role": "assistant", "text": "啥地方，没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000887", "turns": [{"role": "user", "text": "L点咋样"}, {"role": "assistant", "text": "不认识那地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000888", "turns": [{"role": "user", "text": "L点看看"}, {"role": "assistant", "text": "说清楚哪边<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000889", "turns": [{"role": "user", "text": "[血70 弹22] 出生点有人不"}, {"role": "assistant", "text": "两个，东边，远<sep><cmd>REPORT_ENEMY 方位东 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000890", "turns": [{"role": "user", "text": "[血26 弹6] 问下出生点"}, {"role": "assistant", "text": "南面两个，挺远<sep><cmd>REPORT_ENEMY 方位南 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000891", "turns": [{"role": "user", "text": "[血33 弹8] 出生点那边有人吗"}, {"role": "assistant", "text": "两个在西，老远<sep><cmd>REPORT_ENEMY 方位西 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000892", "turns": [{"role": "user", "text": "出生点还有人吗"}, {"role": "assistant", "text": "北边那边两个，远<sep><cmd>REPORT_ENEMY 方位北 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000893", "turns": [{"role": "user", "text": "撤离点有动静没"}, {"role": "assistant", "text": "东南两个，老远<sep><cmd>REPORT_ENEMY 方位东南 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000894", "turns": [{"role": "user", "text": "撤离点什么情况"}, {"role": "assistant", "text": "两个在西北边，远<sep><cmd>REPORT_ENEMY 方位西北 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000895", "turns": [{"role": "user", "text": "撤离点那边几个"}, {"role": "assistant", "text": "西南角那边两个，挺远<sep><cmd>REPORT_ENEMY 方位西南 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000896", "turns": [{"role": "user", "text": "撤离点有情况吗"}, {"role": "assistant", "text": "两个，前，老远<sep><cmd>REPORT_ENEMY 方位前 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000897", "turns": [{"role": "user", "text": "看看撤离点"}, {"role": "assistant", "text": "后头两个，远<sep><cmd>REPORT_ENEMY 方位后 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000898", "turns": [{"role": "user", "text": "[血41 弹12] 撤离点咋样"}, {"role": "assistant", "text": "两个在左面，挺远<sep><cmd>REPORT_ENEMY 方位左 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000899", "turns": [{"role": "user", "text": "[血8 弹0] 撤离点有人没"}, {"role": "assistant", "text": "右那边两个，老远<sep><cmd>REPORT_ENEMY 方位右 数量两 距离远<eos>"}]}
+{"id": "SEED-INTEL-000900", "turns": [{"role": "user", "text": "[血50 弹15] 撤离点那边怎样"}, {"role": "assistant", "text": "三个，东边，远<sep><cmd>REPORT_ENEMY 方位东 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000901", "turns": [{"role": "user", "text": "撤离点有几个"}, {"role": "assistant", "text": "南面三个，挺远<sep><cmd>REPORT_ENEMY 方位南 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000902", "turns": [{"role": "user", "text": "撤离点有敌人没"}, {"role": "assistant", "text": "三个在西，老远<sep><cmd>REPORT_ENEMY 方位西 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000903", "turns": [{"role": "user", "text": "撤离点啥情况"}, {"role": "assistant", "text": "北边那边三个，远<sep><cmd>REPORT_ENEMY 方位北 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000904", "turns": [{"role": "user", "text": "撤离点有人不"}, {"role": "assistant", "text": "三个，东北角，挺远<sep><cmd>REPORT_ENEMY 方位东北 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000905", "turns": [{"role": "user", "text": "问下撤离点"}, {"role": "assistant", "text": "东南三个，老远<sep><cmd>REPORT_ENEMY 方位东南 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000906", "turns": [{"role": "user", "text": "撤离点那边有人吗"}, {"role": "assistant", "text": "三个在西北边，远<sep><cmd>REPORT_ENEMY 方位西北 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000907", "turns": [{"role": "user", "text": "撤离点还有人吗"}, {"role": "assistant", "text": "西南角那边三个，挺远<sep><cmd>REPORT_ENEMY 方位西南 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000908", "turns": [{"role": "user", "text": "[血17 弹5] 补给点有动静没"}, {"role": "assistant", "text": "后头三个，远<sep><cmd>REPORT_ENEMY 方位后 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000909", "turns": [{"role": "user", "text": "[血90 弹25] 补给点什么情况"}, {"role": "assistant", "text": "三个在左面，挺远<sep><cmd>REPORT_ENEMY 方位左 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000910", "turns": [{"role": "user", "text": "补给点那边几个"}, {"role": "assistant", "text": "右那边三个，老远<sep><cmd>REPORT_ENEMY 方位右 数量三 距离远<eos>"}]}
+{"id": "SEED-INTEL-000911", "turns": [{"role": "user", "text": "补给点有情况吗"}, {"role": "assistant", "text": "好几个，东边，远<sep><cmd>REPORT_ENEMY 方位东 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000912", "turns": [{"role": "user", "text": "看看补给点"}, {"role": "assistant", "text": "南面一群，挺远<sep><cmd>REPORT_ENEMY 方位南 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000913", "turns": [{"role": "user", "text": "补给点咋样"}, {"role": "assistant", "text": "一堆在西，老远<sep><cmd>REPORT_ENEMY 方位西 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000914", "turns": [{"role": "user", "text": "补给点有人没"}, {"role": "assistant", "text": "北边那边不少，远<sep><cmd>REPORT_ENEMY 方位北 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000915", "turns": [{"role": "user", "text": "补给点那边怎样"}, {"role": "assistant", "text": "好几个，东北角，挺远<sep><cmd>REPORT_ENEMY 方位东北 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000916", "turns": [{"role": "user", "text": "补给点有几个"}, {"role": "assistant", "text": "东南一群，老远<sep><cmd>REPORT_ENEMY 方位东南 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000917", "turns": [{"role": "user", "text": "[血12 弹4] 补给点有敌人没"}, {"role": "assistant", "text": "一堆在西北边，远<sep><cmd>REPORT_ENEMY 方位西北 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000918", "turns": [{"role": "user", "text": "[血70 弹22] 补给点有人不"}, {"role": "assistant", "text": "好几个，前，老远<sep><cmd>REPORT_ENEMY 方位前 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000919", "turns": [{"role": "user", "text": "问下补给点"}, {"role": "assistant", "text": "后头一群，远<sep><cmd>REPORT_ENEMY 方位后 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000920", "turns": [{"role": "user", "text": "补给点那边有人吗"}, {"role": "assistant", "text": "一堆在左面，挺远<sep><cmd>REPORT_ENEMY 方位左 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000921", "turns": [{"role": "user", "text": "补给点还有人吗"}, {"role": "assistant", "text": "右那边不少，老远<sep><cmd>REPORT_ENEMY 方位右 数量多 距离远<eos>"}]}
+{"id": "SEED-INTEL-000922", "turns": [{"role": "user", "text": "上面有人吗"}, {"role": "assistant", "text": "一个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000923", "turns": [{"role": "user", "text": "上面有动静没"}, {"role": "assistant", "text": "南面一个，挺近<sep><cmd>REPORT_ENEMY 方位南 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000924", "turns": [{"role": "user", "text": "上面什么情况"}, {"role": "assistant", "text": "一个在西，不远<sep><cmd>REPORT_ENEMY 方位西 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000925", "turns": [{"role": "user", "text": "上面那边几个"}, {"role": "assistant", "text": "北边那边一个，近<sep><cmd>REPORT_ENEMY 方位北 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000926", "turns": [{"role": "user", "text": "[血22 弹3] 上面有情况吗"}, {"role": "assistant", "text": "一个，东北角，挺近<sep><cmd>REPORT_ENEMY 方位东北 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000927", "turns": [{"role": "user", "text": "[血35 弹9] 看看上面"}, {"role": "assistant", "text": "东南一个，不远<sep><cmd>REPORT_ENEMY 方位东南 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000928", "turns": [{"role": "user", "text": "[血41 弹12] 上面咋样"}, {"role": "assistant", "text": "一个在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000929", "turns": [{"role": "user", "text": "先说弹够不够打"}, {"role": "assistant", "text": "血49，弹25，够<sep><cmd>REPORT_STATUS 血49 弹25<eos>"}]}
+{"id": "SEED-INTEL-000930", "turns": [{"role": "user", "text": "先说还有弹没"}, {"role": "assistant", "text": "血66，弹1，省着点<sep><cmd>REPORT_STATUS 血66 弹1<eos>"}]}
+{"id": "SEED-INTEL-000931", "turns": [{"role": "user", "text": "先说弹药剩多少"}, {"role": "assistant", "text": "血83，弹8，稳<sep><cmd>REPORT_STATUS 血83 弹8<eos>"}]}
+{"id": "SEED-INTEL-000932", "turns": [{"role": "user", "text": "先说血弹报一下"}, {"role": "assistant", "text": "血0，弹15，得撤<sep><cmd>REPORT_STATUS 血0 弹15<eos>"}]}
+{"id": "SEED-INTEL-000933", "turns": [{"role": "user", "text": "先说报下状态"}, {"role": "assistant", "text": "血17，弹22，够<sep><cmd>REPORT_STATUS 血17 弹22<eos>"}]}
+{"id": "SEED-INTEL-000934", "turns": [{"role": "user", "text": "先说状态怎么样"}, {"role": "assistant", "text": "血34，弹29，够<sep><cmd>REPORT_STATUS 血34 弹29<eos>"}]}
+{"id": "SEED-INTEL-000935", "turns": [{"role": "user", "text": "先说血多少弹多少"}, {"role": "assistant", "text": "血51，弹5<sep><cmd>REPORT_STATUS 血51 弹5<eos>"}]}
+{"id": "SEED-INTEL-000936", "turns": [{"role": "user", "text": "[血33 弹8] 先说还剩几发"}, {"role": "assistant", "text": "血68，弹12<sep><cmd>REPORT_STATUS 血68 弹12<eos>"}]}
+{"id": "SEED-INTEL-000937", "turns": [{"role": "user", "text": "[血55 弹14] 先说血条还剩多少"}, {"role": "assistant", "text": "血85，弹19，稳<sep><cmd>REPORT_STATUS 血85 弹19<eos>"}]}
+{"id": "SEED-INTEL-000938", "turns": [{"role": "user", "text": "[血9 弹2] 先说弹夹满没"}, {"role": "assistant", "text": "血2，弹26，得撤<sep><cmd>REPORT_STATUS 血2 弹26<eos>"}]}
+{"id": "SEED-INTEL-000939", "turns": [{"role": "user", "text": "先说还能扛几下"}, {"role": "assistant", "text": "血19，弹2，省着点<sep><cmd>REPORT_STATUS 血19 弹2<eos>"}]}
+{"id": "SEED-INTEL-000940", "turns": [{"role": "user", "text": "先说弹药够吗"}, {"role": "assistant", "text": "血36，弹9<sep><cmd>REPORT_STATUS 血36 弹9<eos>"}]}
+{"id": "SEED-INTEL-000941", "turns": [{"role": "user", "text": "先说血剩多少了"}, {"role": "assistant", "text": "血53，弹16<sep><cmd>REPORT_STATUS 血53 弹16<eos>"}]}
+{"id": "SEED-INTEL-000942", "turns": [{"role": "user", "text": "先说还能撑几枪"}, {"role": "assistant", "text": "血70，弹23，稳<sep><cmd>REPORT_STATUS 血70 弹23<eos>"}]}
+{"id": "SEED-INTEL-000943", "turns": [{"role": "user", "text": "先说状态还行吗"}, {"role": "assistant", "text": "血87，弹30，稳<sep><cmd>REPORT_STATUS 血87 弹30<eos>"}]}
+{"id": "SEED-INTEL-000944", "turns": [{"role": "user", "text": "先说弹还剩几颗"}, {"role": "assistant", "text": "血4，弹6，得撤<sep><cmd>REPORT_STATUS 血4 弹6<eos>"}]}
+{"id": "SEED-INTEL-000945", "turns": [{"role": "user", "text": "先说血条呢"}, {"role": "assistant", "text": "血21，弹13<sep><cmd>REPORT_STATUS 血21 弹13<eos>"}]}
+{"id": "SEED-INTEL-000946", "turns": [{"role": "user", "text": "[血50 弹15] 先说撑得住不"}, {"role": "assistant", "text": "血38，弹20，够<sep><cmd>REPORT_STATUS 血38 弹20<eos>"}]}
+{"id": "SEED-INTEL-000947", "turns": [{"role": "user", "text": "[血60 弹20] 那个血多少"}, {"role": "assistant", "text": "血55，弹27，够<sep><cmd>REPORT_STATUS 血55 弹27<eos>"}]}
+{"id": "SEED-INTEL-000948", "turns": [{"role": "user", "text": "[血12 弹4] 那个还剩多少血"}, {"role": "assistant", "text": "血72，弹3，省着点<sep><cmd>REPORT_STATUS 血72 弹3<eos>"}]}
+{"id": "SEED-INTEL-000949", "turns": [{"role": "user", "text": "那个血厚不厚"}, {"role": "assistant", "text": "血89，弹10，稳<sep><cmd>REPORT_STATUS 血89 弹10<eos>"}]}
+{"id": "SEED-INTEL-000950", "turns": [{"role": "user", "text": "那个血够不够撑"}, {"role": "assistant", "text": "血6，弹17，得撤<sep><cmd>REPORT_STATUS 血6 弹17<eos>"}]}
+{"id": "SEED-INTEL-000951", "turns": [{"role": "user", "text": "那边还撑得住吗"}, {"role": "assistant", "text": "来人，高台这边，快点<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-000952", "turns": [{"role": "user", "text": "那边需要帮手不"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-000953", "turns": [{"role": "user", "text": "那边要人帮忙吗"}, {"role": "assistant", "text": "来人，楼梯这边，快点<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-000954", "turns": [{"role": "user", "text": "那边顶不顶得住"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-000955", "turns": [{"role": "user", "text": "那边能扛住吗"}, {"role": "assistant", "text": "来人，房顶这边，快点<sep><cmd>REQUEST_SUPPORT 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-000956", "turns": [{"role": "user", "text": "[血90 弹25] 那边需要人来吗"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-000957", "turns": [{"role": "user", "text": "[血5 弹0] 那边撑不顶得住"}, {"role": "assistant", "text": "来人，隧道这边，快点<sep><cmd>REQUEST_SUPPORT 地点隧道<eos>"}]}
+{"id": "SEED-INTEL-000958", "turns": [{"role": "user", "text": "[血22 弹3] 那边要支援不"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-000959", "turns": [{"role": "user", "text": "那边喊个人来"}, {"role": "assistant", "text": "来人，路口这边，快点<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-000960", "turns": [{"role": "user", "text": "那边来个人行吗"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-000961", "turns": [{"role": "user", "text": "那边需要人帮忙不"}, {"role": "assistant", "text": "来人，箱子这边，快点<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-000962", "turns": [{"role": "user", "text": "那边扛不扛得住"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-000963", "turns": [{"role": "user", "text": "现在要支援吗"}, {"role": "assistant", "text": "来人，拐角这边，快点<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-000964", "turns": [{"role": "user", "text": "现在需要帮忙不"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-000965", "turns": [{"role": "user", "text": "现在顶得住吗"}, {"role": "assistant", "text": "来人，开阔地这边，快点<sep><cmd>REQUEST_SUPPORT 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-000966", "turns": [{"role": "user", "text": "[血70 弹22] 现在还行吗"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-000967", "turns": [{"role": "user", "text": "[血26 弹6] 现在喊人吗"}, {"role": "assistant", "text": "来人，撤离点这边，快点<sep><cmd>REQUEST_SUPPORT 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-000968", "turns": [{"role": "user", "text": "[血33 弹8] 跟我说敌人坐标多少"}, {"role": "assistant", "text": "报不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000969", "turns": [{"role": "user", "text": "跟我说报下坐标"}, {"role": "assistant", "text": "我只能说方位<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000970", "turns": [{"role": "user", "text": "跟我说给我坐标"}, {"role": "assistant", "text": "没法报坐标<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000971", "turns": [{"role": "user", "text": "跟我说具体位置多少"}, {"role": "assistant", "text": "说不了具体位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000972", "turns": [{"role": "user", "text": "跟我说坐标报一下"}, {"role": "assistant", "text": "给不了坐标<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000973", "turns": [{"role": "user", "text": "跟我说他具体在哪"}, {"role": "assistant", "text": "说不准位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000974", "turns": [{"role": "user", "text": "跟我说报个坐标"}, {"role": "assistant", "text": "报不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000975", "turns": [{"role": "user", "text": "跟我说精确位置呢"}, {"role": "assistant", "text": "我只能说方位<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000976", "turns": [{"role": "user", "text": "[血41 弹12] 跟我说坐标多少"}, {"role": "assistant", "text": "没法报坐标<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000977", "turns": [{"role": "user", "text": "[血8 弹0] 告诉我对面还剩几个"}, {"role": "assistant", "text": "没数过全局<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000978", "turns": [{"role": "user", "text": "[血50 弹15] 告诉我总共还有多少人"}, {"role": "assistant", "text": "这我算不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-000979", "turns": [{"role": "user", "text": "M点有人吗"}, {"role": "assistant", "text": "M点？没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000980", "turns": [{"role": "user", "text": "M点什么情况"}, {"role": "assistant", "text": "M点在哪<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000981", "turns": [{"role": "user", "text": "M点有动静没"}, {"role": "assistant", "text": "没这地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000982", "turns": [{"role": "user", "text": "M点那边几个"}, {"role": "assistant", "text": "啥地方，没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000983", "turns": [{"role": "user", "text": "M点咋样"}, {"role": "assistant", "text": "不认识那地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000984", "turns": [{"role": "user", "text": "M点看看"}, {"role": "assistant", "text": "说清楚哪边<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000985", "turns": [{"role": "user", "text": "N点有人吗"}, {"role": "assistant", "text": "N点？没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-000986", "turns": [{"role": "user", "text": "[血9 弹2] 上面有人没"}, {"role": "assistant", "text": "西南角那边一个，挺近<sep><cmd>REPORT_ENEMY 方位西南 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000987", "turns": [{"role": "user", "text": "[血17 弹5] 上面那边怎样"}, {"role": "assistant", "text": "一个，前，不远<sep><cmd>REPORT_ENEMY 方位前 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000988", "turns": [{"role": "user", "text": "[血90 弹25] 上面有几个"}, {"role": "assistant", "text": "后头一个，近<sep><cmd>REPORT_ENEMY 方位后 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000989", "turns": [{"role": "user", "text": "上面有敌人没"}, {"role": "assistant", "text": "一个在左面，挺近<sep><cmd>REPORT_ENEMY 方位左 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000990", "turns": [{"role": "user", "text": "上面啥情况"}, {"role": "assistant", "text": "右那边一个，不远<sep><cmd>REPORT_ENEMY 方位右 数量一 距离近<eos>"}]}
+{"id": "SEED-INTEL-000991", "turns": [{"role": "user", "text": "上面有人不"}, {"role": "assistant", "text": "两个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000992", "turns": [{"role": "user", "text": "问下上面"}, {"role": "assistant", "text": "南面两个，挺近<sep><cmd>REPORT_ENEMY 方位南 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000993", "turns": [{"role": "user", "text": "上面那边有人吗"}, {"role": "assistant", "text": "两个在西，不远<sep><cmd>REPORT_ENEMY 方位西 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000994", "turns": [{"role": "user", "text": "上面还有人吗"}, {"role": "assistant", "text": "北边那边两个，近<sep><cmd>REPORT_ENEMY 方位北 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000995", "turns": [{"role": "user", "text": "坡上有人吗"}, {"role": "assistant", "text": "两个，东北角，挺近<sep><cmd>REPORT_ENEMY 方位东北 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000996", "turns": [{"role": "user", "text": "[血12 弹4] 坡上有动静没"}, {"role": "assistant", "text": "东南两个，不远<sep><cmd>REPORT_ENEMY 方位东南 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000997", "turns": [{"role": "user", "text": "[血44 弹10] 坡上什么情况"}, {"role": "assistant", "text": "两个在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000998", "turns": [{"role": "user", "text": "[血70 弹22] 坡上那边几个"}, {"role": "assistant", "text": "西南角那边两个，挺近<sep><cmd>REPORT_ENEMY 方位西南 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-000999", "turns": [{"role": "user", "text": "坡上有情况吗"}, {"role": "assistant", "text": "两个，前，不远<sep><cmd>REPORT_ENEMY 方位前 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-001000", "turns": [{"role": "user", "text": "看看坡上"}, {"role": "assistant", "text": "后头两个，近<sep><cmd>REPORT_ENEMY 方位后 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-001001", "turns": [{"role": "user", "text": "坡上咋样"}, {"role": "assistant", "text": "两个在左面，挺近<sep><cmd>REPORT_ENEMY 方位左 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-001002", "turns": [{"role": "user", "text": "坡上有人没"}, {"role": "assistant", "text": "右那边两个，不远<sep><cmd>REPORT_ENEMY 方位右 数量两 距离近<eos>"}]}
+{"id": "SEED-INTEL-001003", "turns": [{"role": "user", "text": "坡上那边怎样"}, {"role": "assistant", "text": "三个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-001004", "turns": [{"role": "user", "text": "坡上有几个"}, {"role": "assistant", "text": "南面三个，挺近<sep><cmd>REPORT_ENEMY 方位南 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-001005", "turns": [{"role": "user", "text": "坡上有敌人没"}, {"role": "assistant", "text": "三个在西，不远<sep><cmd>REPORT_ENEMY 方位西 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-001006", "turns": [{"role": "user", "text": "[血22 弹3] 坡上啥情况"}, {"role": "assistant", "text": "北边那边三个，近<sep><cmd>REPORT_ENEMY 方位北 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-001007", "turns": [{"role": "user", "text": "[血35 弹9] 坡上有人不"}, {"role": "assistant", "text": "三个，东北角，挺近<sep><cmd>REPORT_ENEMY 方位东北 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-001008", "turns": [{"role": "user", "text": "[血41 弹12] 问下坡上"}, {"role": "assistant", "text": "东南三个，不远<sep><cmd>REPORT_ENEMY 方位东南 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-001009", "turns": [{"role": "user", "text": "坡上那边有人吗"}, {"role": "assistant", "text": "三个在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-001010", "turns": [{"role": "user", "text": "坡上还有人吗"}, {"role": "assistant", "text": "西南角那边三个，挺近<sep><cmd>REPORT_ENEMY 方位西南 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-001011", "turns": [{"role": "user", "text": "屋里有人吗"}, {"role": "assistant", "text": "三个，前，不远<sep><cmd>REPORT_ENEMY 方位前 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-001012", "turns": [{"role": "user", "text": "屋里有动静没"}, {"role": "assistant", "text": "后头三个，近<sep><cmd>REPORT_ENEMY 方位后 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-001013", "turns": [{"role": "user", "text": "屋里什么情况"}, {"role": "assistant", "text": "三个在左面，挺近<sep><cmd>REPORT_ENEMY 方位左 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-001014", "turns": [{"role": "user", "text": "屋里那边几个"}, {"role": "assistant", "text": "右那边三个，不远<sep><cmd>REPORT_ENEMY 方位右 数量三 距离近<eos>"}]}
+{"id": "SEED-INTEL-001015", "turns": [{"role": "user", "text": "屋里有情况吗"}, {"role": "assistant", "text": "好几个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-001016", "turns": [{"role": "user", "text": "[血33 弹8] 看看屋里"}, {"role": "assistant", "text": "南面一群，挺近<sep><cmd>REPORT_ENEMY 方位南 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-001017", "turns": [{"role": "user", "text": "[血55 弹14] 屋里咋样"}, {"role": "assistant", "text": "一堆在西，不远<sep><cmd>REPORT_ENEMY 方位西 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-001018", "turns": [{"role": "user", "text": "[血9 弹2] 屋里有人没"}, {"role": "assistant", "text": "北边那边不少，近<sep><cmd>REPORT_ENEMY 方位北 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-001019", "turns": [{"role": "user", "text": "屋里那边怎样"}, {"role": "assistant", "text": "好几个，东北角，挺近<sep><cmd>REPORT_ENEMY 方位东北 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-001020", "turns": [{"role": "user", "text": "屋里有几个"}, {"role": "assistant", "text": "东南一群，不远<sep><cmd>REPORT_ENEMY 方位东南 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-001021", "turns": [{"role": "user", "text": "屋里有敌人没"}, {"role": "assistant", "text": "一堆在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-001022", "turns": [{"role": "user", "text": "屋里啥情况"}, {"role": "assistant", "text": "西南角那边不少，挺近<sep><cmd>REPORT_ENEMY 方位西南 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-001023", "turns": [{"role": "user", "text": "屋里有人不"}, {"role": "assistant", "text": "好几个，前，不远<sep><cmd>REPORT_ENEMY 方位前 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-001024", "turns": [{"role": "user", "text": "问下屋里"}, {"role": "assistant", "text": "后头一群，近<sep><cmd>REPORT_ENEMY 方位后 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-001025", "turns": [{"role": "user", "text": "屋里那边有人吗"}, {"role": "assistant", "text": "一堆在左面，挺近<sep><cmd>REPORT_ENEMY 方位左 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-001026", "turns": [{"role": "user", "text": "[血50 弹15] 屋里还有人吗"}, {"role": "assistant", "text": "右那边不少，不远<sep><cmd>REPORT_ENEMY 方位右 数量多 距离近<eos>"}]}
+{"id": "SEED-INTEL-001027", "turns": [{"role": "user", "text": "[血60 弹20] 后门有人吗"}, {"role": "assistant", "text": "一个，东边，不远不近<sep><cmd>REPORT_ENEMY 方位东 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-001028", "turns": [{"role": "user", "text": "[血12 弹4] 后门有动静没"}, {"role": "assistant", "text": "南面一个，中<sep><cmd>REPORT_ENEMY 方位南 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-001029", "turns": [{"role": "user", "text": "那个血线怎样"}, {"role": "assistant", "text": "血23，弹24，够<sep><cmd>REPORT_STATUS 血23 弹24<eos>"}]}
+{"id": "SEED-INTEL-001030", "turns": [{"role": "user", "text": "那个弹还有几发"}, {"role": "assistant", "text": "血40，弹0，先换弹<sep><cmd>REPORT_STATUS 血40 弹0<eos>"}]}
+{"id": "SEED-INTEL-001031", "turns": [{"role": "user", "text": "那个子弹还剩多少"}, {"role": "assistant", "text": "血57，弹7<sep><cmd>REPORT_STATUS 血57 弹7<eos>"}]}
+{"id": "SEED-INTEL-001032", "turns": [{"role": "user", "text": "那个弹够不够打"}, {"role": "assistant", "text": "血74，弹14，稳<sep><cmd>REPORT_STATUS 血74 弹14<eos>"}]}
+{"id": "SEED-INTEL-001033", "turns": [{"role": "user", "text": "那个还有弹没"}, {"role": "assistant", "text": "血91，弹21，稳<sep><cmd>REPORT_STATUS 血91 弹21<eos>"}]}
+{"id": "SEED-INTEL-001034", "turns": [{"role": "user", "text": "那个弹药剩多少"}, {"role": "assistant", "text": "血8，弹28，得撤<sep><cmd>REPORT_STATUS 血8 弹28<eos>"}]}
+{"id": "SEED-INTEL-001035", "turns": [{"role": "user", "text": "那个血弹报一下"}, {"role": "assistant", "text": "血25，弹4<sep><cmd>REPORT_STATUS 血25 弹4<eos>"}]}
+{"id": "SEED-INTEL-001036", "turns": [{"role": "user", "text": "[血90 弹25] 那个报下状态"}, {"role": "assistant", "text": "血42，弹11<sep><cmd>REPORT_STATUS 血42 弹11<eos>"}]}
+{"id": "SEED-INTEL-001037", "turns": [{"role": "user", "text": "[血5 弹0] 那个状态怎么样"}, {"role": "assistant", "text": "血59，弹18<sep><cmd>REPORT_STATUS 血59 弹18<eos>"}]}
+{"id": "SEED-INTEL-001038", "turns": [{"role": "user", "text": "[血22 弹3] 那个血多少弹多少"}, {"role": "assistant", "text": "血76，弹25，稳<sep><cmd>REPORT_STATUS 血76 弹25<eos>"}]}
+{"id": "SEED-INTEL-001039", "turns": [{"role": "user", "text": "那个还剩几发"}, {"role": "assistant", "text": "血93，弹1，省着点<sep><cmd>REPORT_STATUS 血93 弹1<eos>"}]}
+{"id": "SEED-INTEL-001040", "turns": [{"role": "user", "text": "那个血条还剩多少"}, {"role": "assistant", "text": "血10，弹8，得撤<sep><cmd>REPORT_STATUS 血10 弹8<eos>"}]}
+{"id": "SEED-INTEL-001041", "turns": [{"role": "user", "text": "那个弹夹满没"}, {"role": "assistant", "text": "血27，弹15<sep><cmd>REPORT_STATUS 血27 弹15<eos>"}]}
+{"id": "SEED-INTEL-001042", "turns": [{"role": "user", "text": "那个还能扛几下"}, {"role": "assistant", "text": "血44，弹22，够<sep><cmd>REPORT_STATUS 血44 弹22<eos>"}]}
+{"id": "SEED-INTEL-001043", "turns": [{"role": "user", "text": "那个弹药够吗"}, {"role": "assistant", "text": "血61，弹29，够<sep><cmd>REPORT_STATUS 血61 弹29<eos>"}]}
+{"id": "SEED-INTEL-001044", "turns": [{"role": "user", "text": "那个血剩多少了"}, {"role": "assistant", "text": "血78，弹5，稳<sep><cmd>REPORT_STATUS 血78 弹5<eos>"}]}
+{"id": "SEED-INTEL-001045", "turns": [{"role": "user", "text": "那个还能撑几枪"}, {"role": "assistant", "text": "血95，弹12，稳<sep><cmd>REPORT_STATUS 血95 弹12<eos>"}]}
+{"id": "SEED-INTEL-001046", "turns": [{"role": "user", "text": "[血70 弹22] 那个状态还行吗"}, {"role": "assistant", "text": "血12，弹19<sep><cmd>REPORT_STATUS 血12 弹19<eos>"}]}
+{"id": "SEED-INTEL-001047", "turns": [{"role": "user", "text": "[血26 弹6] 那个弹还剩几颗"}, {"role": "assistant", "text": "血29，弹26，够<sep><cmd>REPORT_STATUS 血29 弹26<eos>"}]}
+{"id": "SEED-INTEL-001048", "turns": [{"role": "user", "text": "[血33 弹8] 那个血条呢"}, {"role": "assistant", "text": "血46，弹2，省着点<sep><cmd>REPORT_STATUS 血46 弹2<eos>"}]}
+{"id": "SEED-INTEL-001049", "turns": [{"role": "user", "text": "那个撑得住不"}, {"role": "assistant", "text": "血63，弹9<sep><cmd>REPORT_STATUS 血63 弹9<eos>"}]}
+{"id": "SEED-INTEL-001050", "turns": [{"role": "user", "text": "喂血多少"}, {"role": "assistant", "text": "血80，弹16，稳<sep><cmd>REPORT_STATUS 血80 弹16<eos>"}]}
+{"id": "SEED-INTEL-001051", "turns": [{"role": "user", "text": "现在要不要人来"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-001052", "turns": [{"role": "user", "text": "现在撑得住吗"}, {"role": "assistant", "text": "来人，高台这边，快点<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-001053", "turns": [{"role": "user", "text": "现在需要人过去吗"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-001054", "turns": [{"role": "user", "text": "现在还能扛吗"}, {"role": "assistant", "text": "来人，楼梯这边，快点<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-001055", "turns": [{"role": "user", "text": "现在要我过去吗"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-001056", "turns": [{"role": "user", "text": "[血41 弹12] 现在情况紧不紧"}, {"role": "assistant", "text": "来人，房顶这边，快点<sep><cmd>REQUEST_SUPPORT 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-001057", "turns": [{"role": "user", "text": "[血8 弹0] 现在要不要喊人"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-001058", "turns": [{"role": "user", "text": "[血50 弹15] 现在缺人不"}, {"role": "assistant", "text": "来人，隧道这边，快点<sep><cmd>REQUEST_SUPPORT 地点隧道<eos>"}]}
+{"id": "SEED-INTEL-001059", "turns": [{"role": "user", "text": "现在要帮手吗"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-001060", "turns": [{"role": "user", "text": "现在能吃住吗"}, {"role": "assistant", "text": "来人，路口这边，快点<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-001061", "turns": [{"role": "user", "text": "现在危险吗"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-001062", "turns": [{"role": "user", "text": "现在要我顶上去吗"}, {"role": "assistant", "text": "来人，箱子这边，快点<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-001063", "turns": [{"role": "user", "text": "现在得叫人了吧"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-001064", "turns": [{"role": "user", "text": "现在要帮忙吗"}, {"role": "assistant", "text": "来人，拐角这边，快点<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-001065", "turns": [{"role": "user", "text": "现在扛得住不"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-001066", "turns": [{"role": "user", "text": "[血9 弹2] 现在需要支援不"}, {"role": "assistant", "text": "来人，开阔地这边，快点<sep><cmd>REQUEST_SUPPORT 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-001067", "turns": [{"role": "user", "text": "[血17 弹5] 现在人手够吗"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-001068", "turns": [{"role": "user", "text": "[血90 弹25] 告诉我全场剩几个"}, {"role": "assistant", "text": "看不了全场<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001069", "turns": [{"role": "user", "text": "告诉我一共还有多少人"}, {"role": "assistant", "text": "没全局视野<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001070", "turns": [{"role": "user", "text": "告诉我敌人总共多少"}, {"role": "assistant", "text": "全局没数<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001071", "turns": [{"role": "user", "text": "告诉我还有多少活人"}, {"role": "assistant", "text": "全局我不清楚<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001072", "turns": [{"role": "user", "text": "告诉我全局多少人"}, {"role": "assistant", "text": "我不知道<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001073", "turns": [{"role": "user", "text": "告诉我剩多少人没打"}, {"role": "assistant", "text": "全局看不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001074", "turns": [{"role": "user", "text": "告诉我对面总共剩几个"}, {"role": "assistant", "text": "没数过全局<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001075", "turns": [{"role": "user", "text": "告诉我全图还有几个"}, {"role": "assistant", "text": "这我算不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001076", "turns": [{"role": "user", "text": "[血12 弹4] 告诉我场上一共多少"}, {"role": "assistant", "text": "看不了全场<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001077", "turns": [{"role": "user", "text": "[血44 弹10] 告诉我还剩多少人"}, {"role": "assistant", "text": "没全局视野<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001078", "turns": [{"role": "user", "text": "[血70 弹22] 告诉我总共多少敌人"}, {"role": "assistant", "text": "全局没数<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001079", "turns": [{"role": "user", "text": "N点什么情况"}, {"role": "assistant", "text": "N点在哪<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-001080", "turns": [{"role": "user", "text": "N点有动静没"}, {"role": "assistant", "text": "没这地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-001081", "turns": [{"role": "user", "text": "N点那边几个"}, {"role": "assistant", "text": "啥地方，没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-001082", "turns": [{"role": "user", "text": "N点咋样"}, {"role": "assistant", "text": "不认识那地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-001083", "turns": [{"role": "user", "text": "N点看看"}, {"role": "assistant", "text": "说清楚哪边<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-001084", "turns": [{"role": "user", "text": "P点有人吗"}, {"role": "assistant", "text": "P点？没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-001085", "turns": [{"role": "user", "text": "P点什么情况"}, {"role": "assistant", "text": "P点在哪<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-001086", "turns": [{"role": "user", "text": "[血22 弹3] 后门什么情况"}, {"role": "assistant", "text": "一个在西，一般<sep><cmd>REPORT_ENEMY 方位西 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-001087", "turns": [{"role": "user", "text": "[血35 弹9] 后门那边几个"}, {"role": "assistant", "text": "北边那边一个，不远不近<sep><cmd>REPORT_ENEMY 方位北 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-001088", "turns": [{"role": "user", "text": "[血41 弹12] 后门有情况吗"}, {"role": "assistant", "text": "一个，东北角，中<sep><cmd>REPORT_ENEMY 方位东北 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-001089", "turns": [{"role": "user", "text": "看看后门"}, {"role": "assistant", "text": "东南一个，一般<sep><cmd>REPORT_ENEMY 方位东南 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-001090", "turns": [{"role": "user", "text": "后门咋样"}, {"role": "assistant", "text": "一个在西北边，不远不近<sep><cmd>REPORT_ENEMY 方位西北 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-001091", "turns": [{"role": "user", "text": "后门有人没"}, {"role": "assistant", "text": "西南角那边一个，中<sep><cmd>REPORT_ENEMY 方位西南 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-001092", "turns": [{"role": "user", "text": "后门那边怎样"}, {"role": "assistant", "text": "一个，前，一般<sep><cmd>REPORT_ENEMY 方位前 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-001093", "turns": [{"role": "user", "text": "后门有几个"}, {"role": "assistant", "text": "后头一个，不远不近<sep><cmd>REPORT_ENEMY 方位后 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-001094", "turns": [{"role": "user", "text": "后门有敌人没"}, {"role": "assistant", "text": "一个在左面，中<sep><cmd>REPORT_ENEMY 方位左 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-001095", "turns": [{"role": "user", "text": "后门啥情况"}, {"role": "assistant", "text": "右那边一个，一般<sep><cmd>REPORT_ENEMY 方位右 数量一 距离中<eos>"}]}
+{"id": "SEED-INTEL-001096", "turns": [{"role": "user", "text": "[血33 弹8] 后门有人不"}, {"role": "assistant", "text": "两个，东边，不远不近<sep><cmd>REPORT_ENEMY 方位东 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-001097", "turns": [{"role": "user", "text": "[血55 弹14] 问下后门"}, {"role": "assistant", "text": "南面两个，中<sep><cmd>REPORT_ENEMY 方位南 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-001098", "turns": [{"role": "user", "text": "[血9 弹2] 后门那边有人吗"}, {"role": "assistant", "text": "两个在西，一般<sep><cmd>REPORT_ENEMY 方位西 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-001099", "turns": [{"role": "user", "text": "后门还有人吗"}, {"role": "assistant", "text": "北边那边两个，不远不近<sep><cmd>REPORT_ENEMY 方位北 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-001100", "turns": [{"role": "user", "text": "小道有人吗"}, {"role": "assistant", "text": "两个，东北角，中<sep><cmd>REPORT_ENEMY 方位东北 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-001101", "turns": [{"role": "user", "text": "小道有动静没"}, {"role": "assistant", "text": "东南两个，一般<sep><cmd>REPORT_ENEMY 方位东南 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-001102", "turns": [{"role": "user", "text": "小道什么情况"}, {"role": "assistant", "text": "两个在西北边，不远不近<sep><cmd>REPORT_ENEMY 方位西北 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-001103", "turns": [{"role": "user", "text": "小道那边几个"}, {"role": "assistant", "text": "西南角那边两个，中<sep><cmd>REPORT_ENEMY 方位西南 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-001104", "turns": [{"role": "user", "text": "小道有情况吗"}, {"role": "assistant", "text": "两个，前，一般<sep><cmd>REPORT_ENEMY 方位前 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-001105", "turns": [{"role": "user", "text": "看看小道"}, {"role": "assistant", "text": "后头两个，不远不近<sep><cmd>REPORT_ENEMY 方位后 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-001106", "turns": [{"role": "user", "text": "[血50 弹15] 小道咋样"}, {"role": "assistant", "text": "两个在左面，中<sep><cmd>REPORT_ENEMY 方位左 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-001107", "turns": [{"role": "user", "text": "[血60 弹20] 小道有人没"}, {"role": "assistant", "text": "右那边两个，一般<sep><cmd>REPORT_ENEMY 方位右 数量两 距离中<eos>"}]}
+{"id": "SEED-INTEL-001108", "turns": [{"role": "user", "text": "[血12 弹4] 小道那边怎样"}, {"role": "assistant", "text": "三个，东边，不远不近<sep><cmd>REPORT_ENEMY 方位东 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-001109", "turns": [{"role": "user", "text": "小道有几个"}, {"role": "assistant", "text": "南面三个，中<sep><cmd>REPORT_ENEMY 方位南 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-001110", "turns": [{"role": "user", "text": "小道有敌人没"}, {"role": "assistant", "text": "三个在西，一般<sep><cmd>REPORT_ENEMY 方位西 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-001111", "turns": [{"role": "user", "text": "小道啥情况"}, {"role": "assistant", "text": "北边那边三个，不远不近<sep><cmd>REPORT_ENEMY 方位北 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-001112", "turns": [{"role": "user", "text": "小道有人不"}, {"role": "assistant", "text": "三个，东北角，中<sep><cmd>REPORT_ENEMY 方位东北 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-001113", "turns": [{"role": "user", "text": "问下小道"}, {"role": "assistant", "text": "东南三个，一般<sep><cmd>REPORT_ENEMY 方位东南 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-001114", "turns": [{"role": "user", "text": "小道那边有人吗"}, {"role": "assistant", "text": "三个在西北边，不远不近<sep><cmd>REPORT_ENEMY 方位西北 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-001115", "turns": [{"role": "user", "text": "小道还有人吗"}, {"role": "assistant", "text": "西南角那边三个，中<sep><cmd>REPORT_ENEMY 方位西南 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-001116", "turns": [{"role": "user", "text": "[血90 弹25] 树林有人吗"}, {"role": "assistant", "text": "三个，前，一般<sep><cmd>REPORT_ENEMY 方位前 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-001117", "turns": [{"role": "user", "text": "[血5 弹0] 树林有动静没"}, {"role": "assistant", "text": "后头三个，不远不近<sep><cmd>REPORT_ENEMY 方位后 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-001118", "turns": [{"role": "user", "text": "[血22 弹3] 树林什么情况"}, {"role": "assistant", "text": "三个在左面，中<sep><cmd>REPORT_ENEMY 方位左 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-001119", "turns": [{"role": "user", "text": "树林那边几个"}, {"role": "assistant", "text": "右那边三个，一般<sep><cmd>REPORT_ENEMY 方位右 数量三 距离中<eos>"}]}
+{"id": "SEED-INTEL-001120", "turns": [{"role": "user", "text": "树林有情况吗"}, {"role": "assistant", "text": "好几个，东边，不远不近<sep><cmd>REPORT_ENEMY 方位东 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-001121", "turns": [{"role": "user", "text": "看看树林"}, {"role": "assistant", "text": "南面一群，中<sep><cmd>REPORT_ENEMY 方位南 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-001122", "turns": [{"role": "user", "text": "树林咋样"}, {"role": "assistant", "text": "一堆在西，一般<sep><cmd>REPORT_ENEMY 方位西 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-001123", "turns": [{"role": "user", "text": "树林有人没"}, {"role": "assistant", "text": "北边那边不少，不远不近<sep><cmd>REPORT_ENEMY 方位北 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-001124", "turns": [{"role": "user", "text": "树林那边怎样"}, {"role": "assistant", "text": "好几个，东北角，中<sep><cmd>REPORT_ENEMY 方位东北 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-001125", "turns": [{"role": "user", "text": "树林有几个"}, {"role": "assistant", "text": "东南一群，一般<sep><cmd>REPORT_ENEMY 方位东南 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-001126", "turns": [{"role": "user", "text": "[血70 弹22] 树林有敌人没"}, {"role": "assistant", "text": "一堆在西北边，不远不近<sep><cmd>REPORT_ENEMY 方位西北 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-001127", "turns": [{"role": "user", "text": "[血26 弹6] 树林啥情况"}, {"role": "assistant", "text": "西南角那边不少，中<sep><cmd>REPORT_ENEMY 方位西南 数量多 距离中<eos>"}]}
+{"id": "SEED-INTEL-001128", "turns": [{"role": "user", "text": "[血33 弹8] 喂还剩多少血"}, {"role": "assistant", "text": "血97，弹23，稳<sep><cmd>REPORT_STATUS 血97 弹23<eos>"}]}
+{"id": "SEED-INTEL-001129", "turns": [{"role": "user", "text": "喂血厚不厚"}, {"role": "assistant", "text": "血14，弹30，够<sep><cmd>REPORT_STATUS 血14 弹30<eos>"}]}
+{"id": "SEED-INTEL-001130", "turns": [{"role": "user", "text": "喂血够不够撑"}, {"role": "assistant", "text": "血31，弹6<sep><cmd>REPORT_STATUS 血31 弹6<eos>"}]}
+{"id": "SEED-INTEL-001131", "turns": [{"role": "user", "text": "喂血线怎样"}, {"role": "assistant", "text": "血48，弹13<sep><cmd>REPORT_STATUS 血48 弹13<eos>"}]}
+{"id": "SEED-INTEL-001132", "turns": [{"role": "user", "text": "喂弹还有几发"}, {"role": "assistant", "text": "血65，弹20，够<sep><cmd>REPORT_STATUS 血65 弹20<eos>"}]}
+{"id": "SEED-INTEL-001133", "turns": [{"role": "user", "text": "喂子弹还剩多少"}, {"role": "assistant", "text": "血82，弹27，稳<sep><cmd>REPORT_STATUS 血82 弹27<eos>"}]}
+{"id": "SEED-INTEL-001134", "turns": [{"role": "user", "text": "喂弹够不够打"}, {"role": "assistant", "text": "血99，弹3，省着点<sep><cmd>REPORT_STATUS 血99 弹3<eos>"}]}
+{"id": "SEED-INTEL-001135", "turns": [{"role": "user", "text": "喂还有弹没"}, {"role": "assistant", "text": "血16，弹10<sep><cmd>REPORT_STATUS 血16 弹10<eos>"}]}
+{"id": "SEED-INTEL-001136", "turns": [{"role": "user", "text": "[血41 弹12] 喂弹药剩多少"}, {"role": "assistant", "text": "血33，弹17<sep><cmd>REPORT_STATUS 血33 弹17<eos>"}]}
+{"id": "SEED-INTEL-001137", "turns": [{"role": "user", "text": "[血8 弹0] 喂血弹报一下"}, {"role": "assistant", "text": "血50，弹24，够<sep><cmd>REPORT_STATUS 血50 弹24<eos>"}]}
+{"id": "SEED-INTEL-001138", "turns": [{"role": "user", "text": "[血50 弹15] 喂报下状态"}, {"role": "assistant", "text": "血67，弹0，先换弹<sep><cmd>REPORT_STATUS 血67 弹0<eos>"}]}
+{"id": "SEED-INTEL-001139", "turns": [{"role": "user", "text": "喂状态怎么样"}, {"role": "assistant", "text": "血84，弹7，稳<sep><cmd>REPORT_STATUS 血84 弹7<eos>"}]}
+{"id": "SEED-INTEL-001140", "turns": [{"role": "user", "text": "喂血多少弹多少"}, {"role": "assistant", "text": "血1，弹14，得撤<sep><cmd>REPORT_STATUS 血1 弹14<eos>"}]}
+{"id": "SEED-INTEL-001141", "turns": [{"role": "user", "text": "喂还剩几发"}, {"role": "assistant", "text": "血18，弹21，够<sep><cmd>REPORT_STATUS 血18 弹21<eos>"}]}
+{"id": "SEED-INTEL-001142", "turns": [{"role": "user", "text": "喂血条还剩多少"}, {"role": "assistant", "text": "血35，弹28，够<sep><cmd>REPORT_STATUS 血35 弹28<eos>"}]}
+{"id": "SEED-INTEL-001143", "turns": [{"role": "user", "text": "喂弹夹满没"}, {"role": "assistant", "text": "血52，弹4<sep><cmd>REPORT_STATUS 血52 弹4<eos>"}]}
+{"id": "SEED-INTEL-001144", "turns": [{"role": "user", "text": "喂还能扛几下"}, {"role": "assistant", "text": "血69，弹11<sep><cmd>REPORT_STATUS 血69 弹11<eos>"}]}
+{"id": "SEED-INTEL-001145", "turns": [{"role": "user", "text": "喂弹药够吗"}, {"role": "assistant", "text": "血86，弹18，稳<sep><cmd>REPORT_STATUS 血86 弹18<eos>"}]}
+{"id": "SEED-INTEL-001146", "turns": [{"role": "user", "text": "[血9 弹2] 喂血剩多少了"}, {"role": "assistant", "text": "血3，弹25，得撤<sep><cmd>REPORT_STATUS 血3 弹25<eos>"}]}
+{"id": "SEED-INTEL-001147", "turns": [{"role": "user", "text": "[血17 弹5] 喂还能撑几枪"}, {"role": "assistant", "text": "血20，弹1，省着点<sep><cmd>REPORT_STATUS 血20 弹1<eos>"}]}
+{"id": "SEED-INTEL-001148", "turns": [{"role": "user", "text": "[血90 弹25] 喂状态还行吗"}, {"role": "assistant", "text": "血37，弹8<sep><cmd>REPORT_STATUS 血37 弹8<eos>"}]}
+{"id": "SEED-INTEL-001149", "turns": [{"role": "user", "text": "喂弹还剩几颗"}, {"role": "assistant", "text": "血54，弹15<sep><cmd>REPORT_STATUS 血54 弹15<eos>"}]}
+{"id": "SEED-INTEL-001150", "turns": [{"role": "user", "text": "喂血条呢"}, {"role": "assistant", "text": "血71，弹22，稳<sep><cmd>REPORT_STATUS 血71 弹22<eos>"}]}
+{"id": "SEED-INTEL-001151", "turns": [{"role": "user", "text": "喂撑得住不"}, {"role": "assistant", "text": "血88，弹29，稳<sep><cmd>REPORT_STATUS 血88 弹29<eos>"}]}
+{"id": "SEED-INTEL-001152", "turns": [{"role": "user", "text": "现在撑不撑得住"}, {"role": "assistant", "text": "来人，撤离点这边，快点<sep><cmd>REQUEST_SUPPORT 地点撤离点<eos>"}]}
+{"id": "SEED-INTEL-001153", "turns": [{"role": "user", "text": "现在要人过去不"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-001154", "turns": [{"role": "user", "text": "现在需要搭把手吗"}, {"role": "assistant", "text": "来人，高台这边，快点<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-INTEL-001155", "turns": [{"role": "user", "text": "现在能顶住吗"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-001156", "turns": [{"role": "user", "text": "[血12 弹4] 现在要不要支援"}, {"role": "assistant", "text": "来人，楼梯这边，快点<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-INTEL-001157", "turns": [{"role": "user", "text": "[血44 弹10] 现在要人来不"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-001158", "turns": [{"role": "user", "text": "[血70 弹22] 现在还撑得住吗"}, {"role": "assistant", "text": "来人，房顶这边，快点<sep><cmd>REQUEST_SUPPORT 地点房顶<eos>"}]}
+{"id": "SEED-INTEL-001159", "turns": [{"role": "user", "text": "现在需要帮手不"}, {"role": "assistant", "text": "东南边来个人<sep><cmd>REQUEST_SUPPORT 方位东南<eos>"}]}
+{"id": "SEED-INTEL-001160", "turns": [{"role": "user", "text": "现在要人帮忙吗"}, {"role": "assistant", "text": "来人，隧道这边，快点<sep><cmd>REQUEST_SUPPORT 地点隧道<eos>"}]}
+{"id": "SEED-INTEL-001161", "turns": [{"role": "user", "text": "现在顶不顶得住"}, {"role": "assistant", "text": "西南边来个人<sep><cmd>REQUEST_SUPPORT 方位西南<eos>"}]}
+{"id": "SEED-INTEL-001162", "turns": [{"role": "user", "text": "现在能扛住吗"}, {"role": "assistant", "text": "来人，路口这边，快点<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-INTEL-001163", "turns": [{"role": "user", "text": "现在需要人来吗"}, {"role": "assistant", "text": "后边来个人<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-INTEL-001164", "turns": [{"role": "user", "text": "现在撑不顶得住"}, {"role": "assistant", "text": "来人，箱子这边，快点<sep><cmd>REQUEST_SUPPORT 地点箱子<eos>"}]}
+{"id": "SEED-INTEL-001165", "turns": [{"role": "user", "text": "现在要支援不"}, {"role": "assistant", "text": "右边来个人<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-INTEL-001166", "turns": [{"role": "user", "text": "[血22 弹3] 现在喊个人来"}, {"role": "assistant", "text": "来人，拐角这边，快点<sep><cmd>REQUEST_SUPPORT 地点拐角<eos>"}]}
+{"id": "SEED-INTEL-001167", "turns": [{"role": "user", "text": "[血35 弹9] 现在来个人行吗"}, {"role": "assistant", "text": "南边来个人<sep><cmd>REQUEST_SUPPORT 方位南<eos>"}]}
+{"id": "SEED-INTEL-001168", "turns": [{"role": "user", "text": "[血41 弹12] 现在需要人帮忙不"}, {"role": "assistant", "text": "来人，开阔地这边，快点<sep><cmd>REQUEST_SUPPORT 地点开阔地<eos>"}]}
+{"id": "SEED-INTEL-001169", "turns": [{"role": "user", "text": "现在扛不扛得住"}, {"role": "assistant", "text": "北边来个人<sep><cmd>REQUEST_SUPPORT 方位北<eos>"}]}
+{"id": "SEED-INTEL-001170", "turns": [{"role": "user", "text": "告诉我全场还有多少人"}, {"role": "assistant", "text": "全局我不清楚<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001171", "turns": [{"role": "user", "text": "告诉我对面还有多少活人"}, {"role": "assistant", "text": "我不知道<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001172", "turns": [{"role": "user", "text": "告诉我他坐标多少"}, {"role": "assistant", "text": "报不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001173", "turns": [{"role": "user", "text": "告诉我敌人坐标多少"}, {"role": "assistant", "text": "我只能说方位<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001174", "turns": [{"role": "user", "text": "告诉我报下坐标"}, {"role": "assistant", "text": "没法报坐标<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001175", "turns": [{"role": "user", "text": "告诉我给我坐标"}, {"role": "assistant", "text": "说不了具体位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001176", "turns": [{"role": "user", "text": "[血33 弹8] 告诉我具体位置多少"}, {"role": "assistant", "text": "给不了坐标<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001177", "turns": [{"role": "user", "text": "[血55 弹14] 告诉我坐标报一下"}, {"role": "assistant", "text": "说不准位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001178", "turns": [{"role": "user", "text": "[血9 弹2] 告诉我他具体在哪"}, {"role": "assistant", "text": "报不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001179", "turns": [{"role": "user", "text": "告诉我报个坐标"}, {"role": "assistant", "text": "我只能说方位<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001180", "turns": [{"role": "user", "text": "告诉我精确位置呢"}, {"role": "assistant", "text": "没法报坐标<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001181", "turns": [{"role": "user", "text": "告诉我坐标多少"}, {"role": "assistant", "text": "说不了具体位置<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-INTEL-001182", "turns": [{"role": "user", "text": "P点有动静没"}, {"role": "assistant", "text": "没这地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-001183", "turns": [{"role": "user", "text": "P点那边几个"}, {"role": "assistant", "text": "啥地方，没听过<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-001184", "turns": [{"role": "user", "text": "P点咋样"}, {"role": "assistant", "text": "不认识那地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-INTEL-001185", "turns": [{"role": "user", "text": "P点看看"}, {"role": "assistant", "text": "说清楚哪边<sep><cmd>CLARIFY 地点<eos>"}]}

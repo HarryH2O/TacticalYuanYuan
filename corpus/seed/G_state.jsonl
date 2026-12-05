@@ -1,0 +1,1303 @@
+{"id": "SEED-GSTATE-000001", "turns": [{"role": "user", "text": "[血31 弹5] 报下状态"}, {"role": "assistant", "text": "血31弹5<sep><cmd>REPORT_STATUS 血31 弹5<eos>"}]}
+{"id": "SEED-GSTATE-000002", "turns": [{"role": "user", "text": "打不打"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000003", "turns": [{"role": "user", "text": "[血74 弹9] 自己什么情况"}, {"role": "assistant", "text": "我血74弹9，还撑得住<sep><cmd>REPORT_STATUS 血74 弹9<eos>"}]}
+{"id": "SEED-GSTATE-000004", "turns": [{"role": "user", "text": "压不压"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000005", "turns": [{"role": "user", "text": "[血10 弹2] 报下状态"}, {"role": "assistant", "text": "我这边血10弹2<sep><cmd>REPORT_STATUS 血10 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000006", "turns": [{"role": "user", "text": "谁来帮我"}, {"role": "assistant", "text": "往前压一点，我过来了<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000007", "turns": [{"role": "user", "text": "我伤着了"}, {"role": "assistant", "text": "别恋战，先回血<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000008", "turns": [{"role": "user", "text": "我掉血了"}, {"role": "assistant", "text": "退到后面，我顶这波<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000009", "turns": [{"role": "user", "text": "我伤着了"}, {"role": "assistant", "text": "往回走，我接应你<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000010", "turns": [{"role": "user", "text": "[血25 弹8] 自己什么情况"}, {"role": "assistant", "text": "血25弹8，能用<sep><cmd>REPORT_STATUS 血25 弹8<eos>"}]}
+{"id": "SEED-GSTATE-000011", "turns": [{"role": "user", "text": "[血6 弹1] 自己什么情况"}, {"role": "assistant", "text": "报一下：血6弹1<sep><cmd>REPORT_STATUS 血6 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000012", "turns": [{"role": "user", "text": "[血7 弹3] 报下状态"}, {"role": "assistant", "text": "血7弹3<sep><cmd>REPORT_STATUS 血7 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000013", "turns": [{"role": "user", "text": "[血33 弹8] 报下状态"}, {"role": "assistant", "text": "血33弹8<sep><cmd>REPORT_STATUS 血33 弹8<eos>"}]}
+{"id": "SEED-GSTATE-000014", "turns": [{"role": "user", "text": "我快被围了"}, {"role": "assistant", "text": "往我这边跑，我给你挡<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000015", "turns": [{"role": "user", "text": "还上吗"}, {"role": "assistant", "text": "我等你一句<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000016", "turns": [{"role": "user", "text": "我快完蛋了"}, {"role": "assistant", "text": "先上楼，我堵门口<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000017", "turns": [{"role": "user", "text": "[血31 弹4] 报下状态"}, {"role": "assistant", "text": "血31弹4，还行<sep><cmd>REPORT_STATUS 血31 弹4<eos>"}]}
+{"id": "SEED-GSTATE-000018", "turns": [{"role": "user", "text": "[血44 弹1] 自己什么情况"}, {"role": "assistant", "text": "我血44弹1，还撑得住<sep><cmd>REPORT_STATUS 血44 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000019", "turns": [{"role": "user", "text": "动手吗"}, {"role": "assistant", "text": "我等你一句<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000020", "turns": [{"role": "user", "text": "我感觉不对"}, {"role": "assistant", "text": "哪儿不好，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000021", "turns": [{"role": "user", "text": "我快没血了"}, {"role": "assistant", "text": "往回走，我接应你<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000022", "turns": [{"role": "user", "text": "我血条见红了"}, {"role": "assistant", "text": "门口先别站，往回撤<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000023", "turns": [{"role": "user", "text": "[血2 弹1] 报下状态"}, {"role": "assistant", "text": "血2弹1，还行<sep><cmd>REPORT_STATUS 血2 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000024", "turns": [{"role": "user", "text": "我受伤了"}, {"role": "assistant", "text": "门口先别站，往回撤<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000025", "turns": [{"role": "user", "text": "[血99 弹18] 自己什么情况"}, {"role": "assistant", "text": "报一下：血99弹18<sep><cmd>REPORT_STATUS 血99 弹18<eos>"}]}
+{"id": "SEED-GSTATE-000026", "turns": [{"role": "user", "text": "我要倒了"}, {"role": "assistant", "text": "往右退，我接你<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000027", "turns": [{"role": "user", "text": "[血68 弹29] 自己什么情况"}, {"role": "assistant", "text": "血68弹29，能用<sep><cmd>REPORT_STATUS 血68 弹29<eos>"}]}
+{"id": "SEED-GSTATE-000028", "turns": [{"role": "user", "text": "你硬不硬"}, {"role": "assistant", "text": "不疼，就是零件有点响<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000029", "turns": [{"role": "user", "text": "[血67 弹13] 自己什么情况"}, {"role": "assistant", "text": "血67弹13，能用<sep><cmd>REPORT_STATUS 血67 弹13<eos>"}]}
+{"id": "SEED-GSTATE-000030", "turns": [{"role": "user", "text": "我被打了一枪"}, {"role": "assistant", "text": "墙后待着，我封他视线<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000031", "turns": [{"role": "user", "text": "接应一下"}, {"role": "assistant", "text": "门口等着，我马上到<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-000032", "turns": [{"role": "user", "text": "我血槽要空了"}, {"role": "assistant", "text": "这波不值得，先撤<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000033", "turns": [{"role": "user", "text": "[血60 弹24] 报下状态"}, {"role": "assistant", "text": "我这边血60弹24<sep><cmd>REPORT_STATUS 血60 弹24<eos>"}]}
+{"id": "SEED-GSTATE-000034", "turns": [{"role": "user", "text": "我在挨火力"}, {"role": "assistant", "text": "墙后待着，我封他视线<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000035", "turns": [{"role": "user", "text": "[血28 弹3] 报下状态"}, {"role": "assistant", "text": "血28弹3，还行<sep><cmd>REPORT_STATUS 血28 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000036", "turns": [{"role": "user", "text": "[血11 弹1] 报下状态"}, {"role": "assistant", "text": "血11弹1，还行<sep><cmd>REPORT_STATUS 血11 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000037", "turns": [{"role": "user", "text": "[血86 弹15] 报下状态"}, {"role": "assistant", "text": "血86弹15<sep><cmd>REPORT_STATUS 血86 弹15<eos>"}]}
+{"id": "SEED-GSTATE-000038", "turns": [{"role": "user", "text": "你血条长吗"}, {"role": "assistant", "text": "行，别废话，上<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000039", "turns": [{"role": "user", "text": "快点来"}, {"role": "assistant", "text": "右边，我绕过去<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-000040", "turns": [{"role": "user", "text": "赶紧来个人"}, {"role": "assistant", "text": "往后看，我到了<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000041", "turns": [{"role": "user", "text": "你经不经打"}, {"role": "assistant", "text": "不疼，我这不是肉长的<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000042", "turns": [{"role": "user", "text": "我被打了一枪"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000043", "turns": [{"role": "user", "text": "我快被围了"}, {"role": "assistant", "text": "先躲，我这就到<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000044", "turns": [{"role": "user", "text": "我打不出去了"}, {"role": "assistant", "text": "别硬上，等我压住<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000045", "turns": [{"role": "user", "text": "支援一下"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000046", "turns": [{"role": "user", "text": "我弹夹干了"}, {"role": "assistant", "text": "空了就退，我给你顶<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000047", "turns": [{"role": "user", "text": "我这儿有点乱"}, {"role": "assistant", "text": "报血和弹，我给你判断<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000048", "turns": [{"role": "user", "text": "我快被打穿了"}, {"role": "assistant", "text": "往我这边跑，我给你挡<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000049", "turns": [{"role": "user", "text": "我这边有点事"}, {"role": "assistant", "text": "哪不行，说清楚我才能帮你<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000050", "turns": [{"role": "user", "text": "我这出问题了"}, {"role": "assistant", "text": "哪不行，说清楚我才能帮你<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000051", "turns": [{"role": "user", "text": "我被人压着"}, {"role": "assistant", "text": "箱子后面别动，我顶<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000052", "turns": [{"role": "user", "text": "我快被人压死了"}, {"role": "assistant", "text": "回出生点，我断后<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000053", "turns": [{"role": "user", "text": "我打不出子弹"}, {"role": "assistant", "text": "先退，我给你拖时间<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000054", "turns": [{"role": "user", "text": "[血32 弹6] 报下状态"}, {"role": "assistant", "text": "我这边血32弹6<sep><cmd>REPORT_STATUS 血32 弹6<eos>"}]}
+{"id": "SEED-GSTATE-000055", "turns": [{"role": "user", "text": "我被人锁死了"}, {"role": "assistant", "text": "先别动，我把火力引开<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000056", "turns": [{"role": "user", "text": "我被人架着"}, {"role": "assistant", "text": "墙后待着，我封他视线<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000057", "turns": [{"role": "user", "text": "我挨了几下"}, {"role": "assistant", "text": "躲好，别让人补刀<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000058", "turns": [{"role": "user", "text": "我快倒了"}, {"role": "assistant", "text": "往后撤，我接你<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000059", "turns": [{"role": "user", "text": "[血83 弹26] 报下状态"}, {"role": "assistant", "text": "血83弹26<sep><cmd>REPORT_STATUS 血83 弹26<eos>"}]}
+{"id": "SEED-GSTATE-000060", "turns": [{"role": "user", "text": "我这边火力封死了"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000061", "turns": [{"role": "user", "text": "我这样对吗"}, {"role": "assistant", "text": "怎么不对，说具体<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000062", "turns": [{"role": "user", "text": "我被人盯着"}, {"role": "assistant", "text": "我压着，你换位置<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000063", "turns": [{"role": "user", "text": "[血87 弹4] 自己什么情况"}, {"role": "assistant", "text": "报一下：血87弹4<sep><cmd>REPORT_STATUS 血87 弹4<eos>"}]}
+{"id": "SEED-GSTATE-000064", "turns": [{"role": "user", "text": "[血67 弹30] 自己什么情况"}, {"role": "assistant", "text": "我血67弹30，还撑得住<sep><cmd>REPORT_STATUS 血67 弹30<eos>"}]}
+{"id": "SEED-GSTATE-000065", "turns": [{"role": "user", "text": "[血15 弹0] 自己什么情况"}, {"role": "assistant", "text": "报一下：血15弹0<sep><cmd>REPORT_STATUS 血15 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000066", "turns": [{"role": "user", "text": "[血53 弹23] 报下状态"}, {"role": "assistant", "text": "我这边血53弹23<sep><cmd>REPORT_STATUS 血53 弹23<eos>"}]}
+{"id": "SEED-GSTATE-000067", "turns": [{"role": "user", "text": "谁来救一下"}, {"role": "assistant", "text": "坚持一下，我在路上<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000068", "turns": [{"role": "user", "text": "来搭把手"}, {"role": "assistant", "text": "高台那边，我这就去<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000069", "turns": [{"role": "user", "text": "我弹要空了"}, {"role": "assistant", "text": "退后面，我顶着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000070", "turns": [{"role": "user", "text": "过来一下"}, {"role": "assistant", "text": "往前压一点，我过来了<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000071", "turns": [{"role": "user", "text": "我出不去"}, {"role": "assistant", "text": "先别动，我把火力引开<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000072", "turns": [{"role": "user", "text": "[血51 弹13] 报下状态"}, {"role": "assistant", "text": "血51弹13，还行<sep><cmd>REPORT_STATUS 血51 弹13<eos>"}]}
+{"id": "SEED-GSTATE-000073", "turns": [{"role": "user", "text": "你顶得住吗"}, {"role": "assistant", "text": "我一身铁，抗打，你放心冲<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000074", "turns": [{"role": "user", "text": "要不要冲"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000075", "turns": [{"role": "user", "text": "我剩几发"}, {"role": "assistant", "text": "省着打，点射<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000076", "turns": [{"role": "user", "text": "我要挂了"}, {"role": "assistant", "text": "通道那边等我，我马上到<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000077", "turns": [{"role": "user", "text": "我快被人端了"}, {"role": "assistant", "text": "往右退，我接你<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000078", "turns": [{"role": "user", "text": "开不开打"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000079", "turns": [{"role": "user", "text": "我动不了"}, {"role": "assistant", "text": "墙后待着，我封他视线<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000080", "turns": [{"role": "user", "text": "我状态怪怪的"}, {"role": "assistant", "text": "你自己不知道吗，报个血和弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000081", "turns": [{"role": "user", "text": "[血30 弹2] 自己什么情况"}, {"role": "assistant", "text": "血30弹2，能用<sep><cmd>REPORT_STATUS 血30 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000082", "turns": [{"role": "user", "text": "我血少了"}, {"role": "assistant", "text": "先找地方喘口气，我盯着<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000083", "turns": [{"role": "user", "text": "[血23 弹5] 自己什么情况"}, {"role": "assistant", "text": "报一下：血23弹5<sep><cmd>REPORT_STATUS 血23 弹5<eos>"}]}
+{"id": "SEED-GSTATE-000084", "turns": [{"role": "user", "text": "我这边打得很凶"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000085", "turns": [{"role": "user", "text": "我这边被打得抬不起头"}, {"role": "assistant", "text": "先别动，我把火力引开<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000086", "turns": [{"role": "user", "text": "你能撑多久"}, {"role": "assistant", "text": "我一身铁，抗打，你放心冲<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000087", "turns": [{"role": "user", "text": "你弹够打吗"}, {"role": "assistant", "text": "撑到你打完这局没问题<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000088", "turns": [{"role": "user", "text": "[血7 弹0] 报下状态"}, {"role": "assistant", "text": "我这边血7弹0<sep><cmd>REPORT_STATUS 血7 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000089", "turns": [{"role": "user", "text": "继续吗"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000090", "turns": [{"role": "user", "text": "上还是退"}, {"role": "assistant", "text": "我等你一句<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000091", "turns": [{"role": "user", "text": "[血90 弹7] 报下状态"}, {"role": "assistant", "text": "我这边血90弹7<sep><cmd>REPORT_STATUS 血90 弹7<eos>"}]}
+{"id": "SEED-GSTATE-000092", "turns": [{"role": "user", "text": "[血18 弹14] 报下状态"}, {"role": "assistant", "text": "血18弹14<sep><cmd>REPORT_STATUS 血18 弹14<eos>"}]}
+{"id": "SEED-GSTATE-000093", "turns": [{"role": "user", "text": "你弹够打吗"}, {"role": "assistant", "text": "厚，你放心打<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000094", "turns": [{"role": "user", "text": "我抬不起头"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000095", "turns": [{"role": "user", "text": "我被打残了"}, {"role": "assistant", "text": "门口先别站，往回撤<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000096", "turns": [{"role": "user", "text": "谁来帮我"}, {"role": "assistant", "text": "高台那边，我这就去<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000097", "turns": [{"role": "user", "text": "我情况不太好"}, {"role": "assistant", "text": "行不行你自己清楚，报个数<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000098", "turns": [{"role": "user", "text": "[血4 弹24] 自己什么情况"}, {"role": "assistant", "text": "血4弹24，能用<sep><cmd>REPORT_STATUS 血4 弹24<eos>"}]}
+{"id": "SEED-GSTATE-000099", "turns": [{"role": "user", "text": "[血9 弹3] 报下状态"}, {"role": "assistant", "text": "我这边血9弹3<sep><cmd>REPORT_STATUS 血9 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000100", "turns": [{"role": "user", "text": "我血几乎空了"}, {"role": "assistant", "text": "先缩着，我给你清路<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000101", "turns": [{"role": "user", "text": "我快流血死了"}, {"role": "assistant", "text": "血不多就先躲墙后，我给你压着<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000102", "turns": [{"role": "user", "text": "你受伤会疼吗"}, {"role": "assistant", "text": "厚，你放心打<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000103", "turns": [{"role": "user", "text": "我被人瞄着"}, {"role": "assistant", "text": "我压着，你换位置<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000104", "turns": [{"role": "user", "text": "继续吗"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000105", "turns": [{"role": "user", "text": "[血74 弹28] 自己什么情况"}, {"role": "assistant", "text": "血74弹28，能用<sep><cmd>REPORT_STATUS 血74 弹28<eos>"}]}
+{"id": "SEED-GSTATE-000106", "turns": [{"role": "user", "text": "你血多吗"}, {"role": "assistant", "text": "不疼，就是零件有点响<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000107", "turns": [{"role": "user", "text": "撤不撤"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000108", "turns": [{"role": "user", "text": "我动不了"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000109", "turns": [{"role": "user", "text": "我出不去"}, {"role": "assistant", "text": "我压着，你换位置<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000110", "turns": [{"role": "user", "text": "动不动手"}, {"role": "assistant", "text": "我等你一句<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000111", "turns": [{"role": "user", "text": "我血还剩一点"}, {"role": "assistant", "text": "先退到拐角，别硬顶<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000112", "turns": [{"role": "user", "text": "[血1 弹1] 报下状态"}, {"role": "assistant", "text": "我这边血1弹1<sep><cmd>REPORT_STATUS 血1 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000113", "turns": [{"role": "user", "text": "接应一下"}, {"role": "assistant", "text": "右边，我绕过去<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000114", "turns": [{"role": "user", "text": "来救一下"}, {"role": "assistant", "text": "通道口等我<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000115", "turns": [{"role": "user", "text": "我撑不住了"}, {"role": "assistant", "text": "往补给点跑，我掩护<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000116", "turns": [{"role": "user", "text": "过来搭把手"}, {"role": "assistant", "text": "高台那边，我这就去<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000117", "turns": [{"role": "user", "text": "你血条厚吗"}, {"role": "assistant", "text": "厚，你放心打<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000118", "turns": [{"role": "user", "text": "我弹打没了"}, {"role": "assistant", "text": "弹不多就别扫射<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000119", "turns": [{"role": "user", "text": "我血线很危险"}, {"role": "assistant", "text": "先缩着，我给你清路<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000120", "turns": [{"role": "user", "text": "要不要压"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000121", "turns": [{"role": "user", "text": "我撑不住了"}, {"role": "assistant", "text": "高台上去，我给你压<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-GSTATE-000122", "turns": [{"role": "user", "text": "我没火力了"}, {"role": "assistant", "text": "空了就退，我给你顶<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000123", "turns": [{"role": "user", "text": "我出去就挨打"}, {"role": "assistant", "text": "我这就压上去<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000124", "turns": [{"role": "user", "text": "我弹快没了"}, {"role": "assistant", "text": "弹不够就别硬上，先退<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000125", "turns": [{"role": "user", "text": "我弹少得可怜"}, {"role": "assistant", "text": "先换弹，我给你看住<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000126", "turns": [{"role": "user", "text": "我弹不多了"}, {"role": "assistant", "text": "先退，我给你拖时间<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000127", "turns": [{"role": "user", "text": "[血43 弹18] 自己什么情况"}, {"role": "assistant", "text": "我血43弹18，还撑得住<sep><cmd>REPORT_STATUS 血43 弹18<eos>"}]}
+{"id": "SEED-GSTATE-000128", "turns": [{"role": "user", "text": "我搞不明白我这"}, {"role": "assistant", "text": "我看不到你的数，你自己报<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000129", "turns": [{"role": "user", "text": "[血31 弹6] 报下状态"}, {"role": "assistant", "text": "我这边血31弹6<sep><cmd>REPORT_STATUS 血31 弹6<eos>"}]}
+{"id": "SEED-GSTATE-000130", "turns": [{"role": "user", "text": "压不压"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000131", "turns": [{"role": "user", "text": "我弹快没了"}, {"role": "assistant", "text": "先找掩体，别空手站着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000132", "turns": [{"role": "user", "text": "来人帮我"}, {"role": "assistant", "text": "门口等着，我马上到<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000133", "turns": [{"role": "user", "text": "[血6 弹0] 自己什么情况"}, {"role": "assistant", "text": "我血6弹0，还撑得住<sep><cmd>REPORT_STATUS 血6 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000134", "turns": [{"role": "user", "text": "你会不会疼"}, {"role": "assistant", "text": "够打两波，你省着点我就能撑住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000135", "turns": [{"role": "user", "text": "我这有点怪"}, {"role": "assistant", "text": "哪方面，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000136", "turns": [{"role": "user", "text": "过来支援"}, {"role": "assistant", "text": "坚持一下，我在路上<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000137", "turns": [{"role": "user", "text": "来个人"}, {"role": "assistant", "text": "通道口等我<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000138", "turns": [{"role": "user", "text": "[血65 弹25] 报下状态"}, {"role": "assistant", "text": "血65弹25<sep><cmd>REPORT_STATUS 血65 弹25<eos>"}]}
+{"id": "SEED-GSTATE-000139", "turns": [{"role": "user", "text": "上不上"}, {"role": "assistant", "text": "我等你一句<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000140", "turns": [{"role": "user", "text": "[血15 弹3] 报下状态"}, {"role": "assistant", "text": "我这边血15弹3<sep><cmd>REPORT_STATUS 血15 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000141", "turns": [{"role": "user", "text": "我快没血了"}, {"role": "assistant", "text": "先找地方喘口气，我盯着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000142", "turns": [{"role": "user", "text": "我挂了彩"}, {"role": "assistant", "text": "退到后面，我顶这波<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000143", "turns": [{"role": "user", "text": "[血8 弹3] 自己什么情况"}, {"role": "assistant", "text": "血8弹3，能用<sep><cmd>REPORT_STATUS 血8 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000144", "turns": [{"role": "user", "text": "我血很低"}, {"role": "assistant", "text": "别硬顶，先退<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000145", "turns": [{"role": "user", "text": "来个人接应"}, {"role": "assistant", "text": "通道口等我<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000146", "turns": [{"role": "user", "text": "有人打我"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000147", "turns": [{"role": "user", "text": "[血81 弹28] 自己什么情况"}, {"role": "assistant", "text": "我血81弹28，还撑得住<sep><cmd>REPORT_STATUS 血81 弹28<eos>"}]}
+{"id": "SEED-GSTATE-000148", "turns": [{"role": "user", "text": "[血93 弹24] 报下状态"}, {"role": "assistant", "text": "血93弹24，还行<sep><cmd>REPORT_STATUS 血93 弹24<eos>"}]}
+{"id": "SEED-GSTATE-000149", "turns": [{"role": "user", "text": "我被人锁死了"}, {"role": "assistant", "text": "撑一下，我马上到<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000150", "turns": [{"role": "user", "text": "我血掉没了"}, {"role": "assistant", "text": "血不多就先躲墙后，我给你压着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000151", "turns": [{"role": "user", "text": "我这边乱"}, {"role": "assistant", "text": "怎么不对，说具体<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000152", "turns": [{"role": "user", "text": "我顶不住了"}, {"role": "assistant", "text": "先躲，我这就到<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000153", "turns": [{"role": "user", "text": "能上吗"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000154", "turns": [{"role": "user", "text": "我这点血顶不住"}, {"role": "assistant", "text": "门口先别站，往回撤<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000155", "turns": [{"role": "user", "text": "你硬不硬"}, {"role": "assistant", "text": "会，但我不怕，你别管我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000156", "turns": [{"role": "user", "text": "来个人接应"}, {"role": "assistant", "text": "往后看，我到了<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000157", "turns": [{"role": "user", "text": "干不干"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000158", "turns": [{"role": "user", "text": "你血条厚吗"}, {"role": "assistant", "text": "撑到你打完这局没问题<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000159", "turns": [{"role": "user", "text": "还打吗"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000160", "turns": [{"role": "user", "text": "你会不会坏"}, {"role": "assistant", "text": "弹够，你尽管喊<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000161", "turns": [{"role": "user", "text": "我快被压垮了"}, {"role": "assistant", "text": "往后撤，我接你<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000162", "turns": [{"role": "user", "text": "我被人架死"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000163", "turns": [{"role": "user", "text": "你能顶几枪"}, {"role": "assistant", "text": "不疼，就是零件有点响<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000164", "turns": [{"role": "user", "text": "我情况说不清"}, {"role": "assistant", "text": "行不行你自己清楚，报个数<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000165", "turns": [{"role": "user", "text": "[血66 弹24] 自己什么情况"}, {"role": "assistant", "text": "我血66弹24，还撑得住<sep><cmd>REPORT_STATUS 血66 弹24<eos>"}]}
+{"id": "SEED-GSTATE-000166", "turns": [{"role": "user", "text": "我没法开火了"}, {"role": "assistant", "text": "先找掩体，别空手站着<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000167", "turns": [{"role": "user", "text": "来人接应"}, {"role": "assistant", "text": "路口等我，马上到<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000168", "turns": [{"role": "user", "text": "我血撑不住"}, {"role": "assistant", "text": "往回走，我接应你<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000169", "turns": [{"role": "user", "text": "你弹足不足"}, {"role": "assistant", "text": "行，别废话，上<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000170", "turns": [{"role": "user", "text": "[血16 弹1] 自己什么情况"}, {"role": "assistant", "text": "报一下：血16弹1<sep><cmd>REPORT_STATUS 血16 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000171", "turns": [{"role": "user", "text": "[血2 弹19] 自己什么情况"}, {"role": "assistant", "text": "我血2弹19，还撑得住<sep><cmd>REPORT_STATUS 血2 弹19<eos>"}]}
+{"id": "SEED-GSTATE-000172", "turns": [{"role": "user", "text": "过来搭把手"}, {"role": "assistant", "text": "通道口等我<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000173", "turns": [{"role": "user", "text": "你经打吗"}, {"role": "assistant", "text": "不疼，我这不是肉长的<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000174", "turns": [{"role": "user", "text": "[血39 弹0] 自己什么情况"}, {"role": "assistant", "text": "我血39弹0，还撑得住<sep><cmd>REPORT_STATUS 血39 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000175", "turns": [{"role": "user", "text": "来个人"}, {"role": "assistant", "text": "左边，我冲过来<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000176", "turns": [{"role": "user", "text": "我弹不够使"}, {"role": "assistant", "text": "弹不够就别硬上，先退<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000177", "turns": [{"role": "user", "text": "过来帮个忙"}, {"role": "assistant", "text": "路口等我，马上到<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000178", "turns": [{"role": "user", "text": "我这边有点问题"}, {"role": "assistant", "text": "怎么不对，说具体<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000179", "turns": [{"role": "user", "text": "我被人堵了"}, {"role": "assistant", "text": "我给你挡，你找机会退<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000180", "turns": [{"role": "user", "text": "我这边火力封死了"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000181", "turns": [{"role": "user", "text": "我弹不够了"}, {"role": "assistant", "text": "先找掩体，别空手站着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000182", "turns": [{"role": "user", "text": "你弹够打吗"}, {"role": "assistant", "text": "死不了，坏了也能修<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000183", "turns": [{"role": "user", "text": "你会不会疼啊"}, {"role": "assistant", "text": "我一身铁，抗打，你放心冲<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000184", "turns": [{"role": "user", "text": "我有点问题"}, {"role": "assistant", "text": "说具体点，我才能帮你<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000185", "turns": [{"role": "user", "text": "血快见底了"}, {"role": "assistant", "text": "先找地方喘口气，我盯着<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000186", "turns": [{"role": "user", "text": "我快被人端了"}, {"role": "assistant", "text": "往左靠，我过来了<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000187", "turns": [{"role": "user", "text": "[血25 弹8] 报下状态"}, {"role": "assistant", "text": "我这边血25弹8<sep><cmd>REPORT_STATUS 血25 弹8<eos>"}]}
+{"id": "SEED-GSTATE-000188", "turns": [{"role": "user", "text": "我打不出去了"}, {"role": "assistant", "text": "先找掩体，别空手站着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000189", "turns": [{"role": "user", "text": "我这边火力猛"}, {"role": "assistant", "text": "先别动，我把火力引开<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000190", "turns": [{"role": "user", "text": "我快断气了"}, {"role": "assistant", "text": "往补给点跑，我掩护<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-GSTATE-000191", "turns": [{"role": "user", "text": "来个人"}, {"role": "assistant", "text": "右边，我绕过去<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000192", "turns": [{"role": "user", "text": "[血87 弹13] 报下状态"}, {"role": "assistant", "text": "血87弹13，还行<sep><cmd>REPORT_STATUS 血87 弹13<eos>"}]}
+{"id": "SEED-GSTATE-000193", "turns": [{"role": "user", "text": "我弹少"}, {"role": "assistant", "text": "没弹就退墙后，先换弹<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000194", "turns": [{"role": "user", "text": "我什么情况"}, {"role": "assistant", "text": "说具体点，我才能帮你<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000195", "turns": [{"role": "user", "text": "我快守不住这里"}, {"role": "assistant", "text": "往我这边跑，我给你挡<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000196", "turns": [{"role": "user", "text": "我弹匣要空"}, {"role": "assistant", "text": "往我这边靠，我给你掩护<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000197", "turns": [{"role": "user", "text": "[血42 弹1] 自己什么情况"}, {"role": "assistant", "text": "血42弹1，能用<sep><cmd>REPORT_STATUS 血42 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000198", "turns": [{"role": "user", "text": "[血98 弹23] 自己什么情况"}, {"role": "assistant", "text": "我血98弹23，还撑得住<sep><cmd>REPORT_STATUS 血98 弹23<eos>"}]}
+{"id": "SEED-GSTATE-000199", "turns": [{"role": "user", "text": "我顶不住了"}, {"role": "assistant", "text": "通道那边等我，我马上到<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000200", "turns": [{"role": "user", "text": "你怕死吗"}, {"role": "assistant", "text": "抗揍，你躲我后面就行<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000201", "turns": [{"role": "user", "text": "我弹尽了"}, {"role": "assistant", "text": "没弹就退墙后，先换弹<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000202", "turns": [{"role": "user", "text": "能打吗"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000203", "turns": [{"role": "user", "text": "我好像有点问题"}, {"role": "assistant", "text": "说清楚点，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000204", "turns": [{"role": "user", "text": "我这边快崩了"}, {"role": "assistant", "text": "往右退，我接你<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000205", "turns": [{"role": "user", "text": "我被人封了"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000206", "turns": [{"role": "user", "text": "你撑得住吗"}, {"role": "assistant", "text": "坏不了，我皮实<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000207", "turns": [{"role": "user", "text": "我快被压死了"}, {"role": "assistant", "text": "往后撤，我接你<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000208", "turns": [{"role": "user", "text": "还上吗"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000209", "turns": [{"role": "user", "text": "要不要冲"}, {"role": "assistant", "text": "我等你一句<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000210", "turns": [{"role": "user", "text": "支援我"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000211", "turns": [{"role": "user", "text": "我快被人围了"}, {"role": "assistant", "text": "先上楼，我堵门口<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000212", "turns": [{"role": "user", "text": "要不要推"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000213", "turns": [{"role": "user", "text": "[血50 弹14] 自己什么情况"}, {"role": "assistant", "text": "我血50弹14，还撑得住<sep><cmd>REPORT_STATUS 血50 弹14<eos>"}]}
+{"id": "SEED-GSTATE-000214", "turns": [{"role": "user", "text": "我快完了"}, {"role": "assistant", "text": "撑住，我马上过来<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000215", "turns": [{"role": "user", "text": "我快扛不住了"}, {"role": "assistant", "text": "往我这边跑，我给你挡<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-GSTATE-000216", "turns": [{"role": "user", "text": "压上去吗"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000217", "turns": [{"role": "user", "text": "[血30 弹25] 自己什么情况"}, {"role": "assistant", "text": "血30弹25，能用<sep><cmd>REPORT_STATUS 血30 弹25<eos>"}]}
+{"id": "SEED-GSTATE-000218", "turns": [{"role": "user", "text": "[血15 弹30] 自己什么情况"}, {"role": "assistant", "text": "报一下：血15弹30<sep><cmd>REPORT_STATUS 血15 弹30<eos>"}]}
+{"id": "SEED-GSTATE-000219", "turns": [{"role": "user", "text": "你弹够不够"}, {"role": "assistant", "text": "死不了，坏了也能修<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000220", "turns": [{"role": "user", "text": "你会不会疼啊"}, {"role": "assistant", "text": "够打两波，你省着点我就能撑住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000221", "turns": [{"role": "user", "text": "你受伤会疼吗"}, {"role": "assistant", "text": "撑到你打完这局没问题<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000222", "turns": [{"role": "user", "text": "我这边火力太猛"}, {"role": "assistant", "text": "我给你挡，你找机会退<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000223", "turns": [{"role": "user", "text": "我在被打"}, {"role": "assistant", "text": "撑一下，我马上到<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000224", "turns": [{"role": "user", "text": "来人"}, {"role": "assistant", "text": "坚持一下，我在路上<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-000225", "turns": [{"role": "user", "text": "[血2 弹27] 自己什么情况"}, {"role": "assistant", "text": "血2弹27，能用<sep><cmd>REPORT_STATUS 血2 弹27<eos>"}]}
+{"id": "SEED-GSTATE-000226", "turns": [{"role": "user", "text": "我枪空了"}, {"role": "assistant", "text": "打光就去箱子后面装<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000227", "turns": [{"role": "user", "text": "我弹不够压"}, {"role": "assistant", "text": "先退，我给你拖时间<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000228", "turns": [{"role": "user", "text": "快来帮我"}, {"role": "assistant", "text": "高台那边，我这就去<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-000229", "turns": [{"role": "user", "text": "我打光了弹"}, {"role": "assistant", "text": "省着打，点射<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000230", "turns": [{"role": "user", "text": "[血30 弹5] 报下状态"}, {"role": "assistant", "text": "血30弹5<sep><cmd>REPORT_STATUS 血30 弹5<eos>"}]}
+{"id": "SEED-GSTATE-000231", "turns": [{"role": "user", "text": "我弹快干"}, {"role": "assistant", "text": "先换弹，我给你看住<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000232", "turns": [{"role": "user", "text": "赶紧过来"}, {"role": "assistant", "text": "我这就过去<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000233", "turns": [{"role": "user", "text": "[血54 弹12] 自己什么情况"}, {"role": "assistant", "text": "报一下：血54弹12<sep><cmd>REPORT_STATUS 血54 弹12<eos>"}]}
+{"id": "SEED-GSTATE-000234", "turns": [{"role": "user", "text": "我这边火力猛"}, {"role": "assistant", "text": "我给你挡，你找机会退<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000235", "turns": [{"role": "user", "text": "我血不多了"}, {"role": "assistant", "text": "先找地方喘口气，我盯着<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000236", "turns": [{"role": "user", "text": "我被人架死"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000237", "turns": [{"role": "user", "text": "我有点麻烦"}, {"role": "assistant", "text": "哪儿不好，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000238", "turns": [{"role": "user", "text": "我快没命了"}, {"role": "assistant", "text": "往补给点跑，我掩护<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000239", "turns": [{"role": "user", "text": "能不能打"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000240", "turns": [{"role": "user", "text": "上不上"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000241", "turns": [{"role": "user", "text": "[血55 弹22] 报下状态"}, {"role": "assistant", "text": "血55弹22<sep><cmd>REPORT_STATUS 血55 弹22<eos>"}]}
+{"id": "SEED-GSTATE-000242", "turns": [{"role": "user", "text": "你抗不抗打"}, {"role": "assistant", "text": "坏不了，我皮实<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000243", "turns": [{"role": "user", "text": "我被压住了"}, {"role": "assistant", "text": "先别动，我把火力引开<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000244", "turns": [{"role": "user", "text": "我被人堵了"}, {"role": "assistant", "text": "先别动，我把火力引开<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000245", "turns": [{"role": "user", "text": "我快被堵死了"}, {"role": "assistant", "text": "回出生点，我断后<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000246", "turns": [{"role": "user", "text": "[血86 弹6] 报下状态"}, {"role": "assistant", "text": "血86弹6<sep><cmd>REPORT_STATUS 血86 弹6<eos>"}]}
+{"id": "SEED-GSTATE-000247", "turns": [{"role": "user", "text": "我血掉得凶"}, {"role": "assistant", "text": "先找地方喘口气，我盯着<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000248", "turns": [{"role": "user", "text": "我弹打完了"}, {"role": "assistant", "text": "打光就去箱子后面装<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000249", "turns": [{"role": "user", "text": "快点来"}, {"role": "assistant", "text": "左边，我冲过来<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000250", "turns": [{"role": "user", "text": "上不上啊"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000251", "turns": [{"role": "user", "text": "我快被人围了"}, {"role": "assistant", "text": "往左靠，我过来了<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000252", "turns": [{"role": "user", "text": "[血8 弹2] 自己什么情况"}, {"role": "assistant", "text": "报一下：血8弹2<sep><cmd>REPORT_STATUS 血8 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000253", "turns": [{"role": "user", "text": "能上吗"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000254", "turns": [{"role": "user", "text": "我状态如何"}, {"role": "assistant", "text": "什么问题，直说<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000255", "turns": [{"role": "user", "text": "我中枪了"}, {"role": "assistant", "text": "躲好，别让人补刀<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000256", "turns": [{"role": "user", "text": "来人啊"}, {"role": "assistant", "text": "高台那边，我这就去<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000257", "turns": [{"role": "user", "text": "我这点血顶不住"}, {"role": "assistant", "text": "去箱子后面，我给你掩护<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000258", "turns": [{"role": "user", "text": "要不要硬上"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000259", "turns": [{"role": "user", "text": "[血90 弹14] 报下状态"}, {"role": "assistant", "text": "我这边血90弹14<sep><cmd>REPORT_STATUS 血90 弹14<eos>"}]}
+{"id": "SEED-GSTATE-000260", "turns": [{"role": "user", "text": "[血14 弹3] 报下状态"}, {"role": "assistant", "text": "血14弹3<sep><cmd>REPORT_STATUS 血14 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000261", "turns": [{"role": "user", "text": "我有点懵"}, {"role": "assistant", "text": "哪方面，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000262", "turns": [{"role": "user", "text": "我快被人围了"}, {"role": "assistant", "text": "往右退，我接你<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-GSTATE-000263", "turns": [{"role": "user", "text": "我快被打穿了"}, {"role": "assistant", "text": "先躲，我这就到<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000264", "turns": [{"role": "user", "text": "[血13 弹2] 报下状态"}, {"role": "assistant", "text": "我这边血13弹2<sep><cmd>REPORT_STATUS 血13 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000265", "turns": [{"role": "user", "text": "[血90 弹27] 报下状态"}, {"role": "assistant", "text": "血90弹27，还行<sep><cmd>REPORT_STATUS 血90 弹27<eos>"}]}
+{"id": "SEED-GSTATE-000266", "turns": [{"role": "user", "text": "帮我一下"}, {"role": "assistant", "text": "我这就过去<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000267", "turns": [{"role": "user", "text": "我被人盯着"}, {"role": "assistant", "text": "我给你挡，你找机会退<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000268", "turns": [{"role": "user", "text": "来帮我"}, {"role": "assistant", "text": "左边，我冲过来<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000269", "turns": [{"role": "user", "text": "[血12 弹2] 报下状态"}, {"role": "assistant", "text": "血12弹2，还行<sep><cmd>REPORT_STATUS 血12 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000270", "turns": [{"role": "user", "text": "支援我"}, {"role": "assistant", "text": "门口等着，我马上到<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000271", "turns": [{"role": "user", "text": "[血54 弹20] 自己什么情况"}, {"role": "assistant", "text": "报一下：血54弹20<sep><cmd>REPORT_STATUS 血54 弹20<eos>"}]}
+{"id": "SEED-GSTATE-000272", "turns": [{"role": "user", "text": "来人"}, {"role": "assistant", "text": "马上到，别慌<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000273", "turns": [{"role": "user", "text": "我弹要空了"}, {"role": "assistant", "text": "别硬上，等我压住<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000274", "turns": [{"role": "user", "text": "我被人封了"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000275", "turns": [{"role": "user", "text": "我需要支援"}, {"role": "assistant", "text": "通道口等我<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000276", "turns": [{"role": "user", "text": "快来帮我"}, {"role": "assistant", "text": "往前压一点，我过来了<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-000277", "turns": [{"role": "user", "text": "该不该打"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000278", "turns": [{"role": "user", "text": "[血92 弹26] 报下状态"}, {"role": "assistant", "text": "我这边血92弹26<sep><cmd>REPORT_STATUS 血92 弹26<eos>"}]}
+{"id": "SEED-GSTATE-000279", "turns": [{"role": "user", "text": "我中枪了"}, {"role": "assistant", "text": "别硬顶，先退<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000280", "turns": [{"role": "user", "text": "我快撑不住了"}, {"role": "assistant", "text": "往后撤，我接你<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000281", "turns": [{"role": "user", "text": "我被架住了"}, {"role": "assistant", "text": "墙后待着，我封他视线<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000282", "turns": [{"role": "user", "text": "上不上啊"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000283", "turns": [{"role": "user", "text": "[血24 弹6] 自己什么情况"}, {"role": "assistant", "text": "血24弹6，能用<sep><cmd>REPORT_STATUS 血24 弹6<eos>"}]}
+{"id": "SEED-GSTATE-000284", "turns": [{"role": "user", "text": "[血67 弹27] 自己什么情况"}, {"role": "assistant", "text": "报一下：血67弹27<sep><cmd>REPORT_STATUS 血67 弹27<eos>"}]}
+{"id": "SEED-GSTATE-000285", "turns": [{"role": "user", "text": "[血7 弹3] 自己什么情况"}, {"role": "assistant", "text": "血7弹3，能用<sep><cmd>REPORT_STATUS 血7 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000286", "turns": [{"role": "user", "text": "你弹够不够"}, {"role": "assistant", "text": "不疼，我这不是肉长的<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000287", "turns": [{"role": "user", "text": "我血量低了"}, {"role": "assistant", "text": "退到后面，我顶这波<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000288", "turns": [{"role": "user", "text": "我这样行吗"}, {"role": "assistant", "text": "我看不到你的数，你自己报<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000289", "turns": [{"role": "user", "text": "还继续吗"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000290", "turns": [{"role": "user", "text": "[血65 弹13] 报下状态"}, {"role": "assistant", "text": "血65弹13<sep><cmd>REPORT_STATUS 血65 弹13<eos>"}]}
+{"id": "SEED-GSTATE-000291", "turns": [{"role": "user", "text": "[血12 弹22] 报下状态"}, {"role": "assistant", "text": "我这边血12弹22<sep><cmd>REPORT_STATUS 血12 弹22<eos>"}]}
+{"id": "SEED-GSTATE-000292", "turns": [{"role": "user", "text": "谁来救一下"}, {"role": "assistant", "text": "路口等我，马上到<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000293", "turns": [{"role": "user", "text": "我搞不明白我这"}, {"role": "assistant", "text": "你自己不知道吗，报个血和弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000294", "turns": [{"role": "user", "text": "你怕死吗"}, {"role": "assistant", "text": "行，别废话，上<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000295", "turns": [{"role": "user", "text": "我快被打了"}, {"role": "assistant", "text": "别慌，我这就到<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-GSTATE-000296", "turns": [{"role": "user", "text": "我出不去"}, {"role": "assistant", "text": "箱子后面别动，我顶<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000297", "turns": [{"role": "user", "text": "[血21 弹8] 自己什么情况"}, {"role": "assistant", "text": "血21弹8，能用<sep><cmd>REPORT_STATUS 血21 弹8<eos>"}]}
+{"id": "SEED-GSTATE-000298", "turns": [{"role": "user", "text": "我打不出子弹"}, {"role": "assistant", "text": "没弹就退墙后，先换弹<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000299", "turns": [{"role": "user", "text": "[血18 弹1] 报下状态"}, {"role": "assistant", "text": "血18弹1，还行<sep><cmd>REPORT_STATUS 血18 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000300", "turns": [{"role": "user", "text": "我在挨打"}, {"role": "assistant", "text": "箱子后面别动，我顶<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000301", "turns": [{"role": "user", "text": "[血76 弹23] 自己什么情况"}, {"role": "assistant", "text": "血76弹23，能用<sep><cmd>REPORT_STATUS 血76 弹23<eos>"}]}
+{"id": "SEED-GSTATE-000302", "turns": [{"role": "user", "text": "我弹少"}, {"role": "assistant", "text": "打光就去箱子后面装<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000303", "turns": [{"role": "user", "text": "我受伤了"}, {"role": "assistant", "text": "残血就下楼，我断后<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000304", "turns": [{"role": "user", "text": "我这样行吗"}, {"role": "assistant", "text": "你自己不知道吗，报个血和弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000305", "turns": [{"role": "user", "text": "我快守不住这里"}, {"role": "assistant", "text": "先躲，我这就到<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000306", "turns": [{"role": "user", "text": "我血槽要空了"}, {"role": "assistant", "text": "退到后面，我顶这波<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000307", "turns": [{"role": "user", "text": "[血70 弹10] 自己什么情况"}, {"role": "assistant", "text": "我血70弹10，还撑得住<sep><cmd>REPORT_STATUS 血70 弹10<eos>"}]}
+{"id": "SEED-GSTATE-000308", "turns": [{"role": "user", "text": "[血23 弹2] 报下状态"}, {"role": "assistant", "text": "血23弹2，还行<sep><cmd>REPORT_STATUS 血23 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000309", "turns": [{"role": "user", "text": "我不敢动"}, {"role": "assistant", "text": "箱子后面别动，我顶<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000310", "turns": [{"role": "user", "text": "我这不知道怎么了"}, {"role": "assistant", "text": "哪不行，说清楚我才能帮你<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000311", "turns": [{"role": "user", "text": "[血30 弹30] 自己什么情况"}, {"role": "assistant", "text": "血30弹30，能用<sep><cmd>REPORT_STATUS 血30 弹30<eos>"}]}
+{"id": "SEED-GSTATE-000312", "turns": [{"role": "user", "text": "[血67 弹17] 自己什么情况"}, {"role": "assistant", "text": "血67弹17，能用<sep><cmd>REPORT_STATUS 血67 弹17<eos>"}]}
+{"id": "SEED-GSTATE-000313", "turns": [{"role": "user", "text": "我快被人冲了"}, {"role": "assistant", "text": "回出生点，我断后<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000314", "turns": [{"role": "user", "text": "[血29 弹8] 自己什么情况"}, {"role": "assistant", "text": "我血29弹8，还撑得住<sep><cmd>REPORT_STATUS 血29 弹8<eos>"}]}
+{"id": "SEED-GSTATE-000315", "turns": [{"role": "user", "text": "[血35 弹21] 自己什么情况"}, {"role": "assistant", "text": "报一下：血35弹21<sep><cmd>REPORT_STATUS 血35 弹21<eos>"}]}
+{"id": "SEED-GSTATE-000316", "turns": [{"role": "user", "text": "撤不撤"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000317", "turns": [{"role": "user", "text": "我挨了几下"}, {"role": "assistant", "text": "先缩着，我给你清路<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000318", "turns": [{"role": "user", "text": "我这算啥情况"}, {"role": "assistant", "text": "怎么不对，说具体<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000319", "turns": [{"role": "user", "text": "[血51 弹23] 报下状态"}, {"role": "assistant", "text": "血51弹23<sep><cmd>REPORT_STATUS 血51 弹23<eos>"}]}
+{"id": "SEED-GSTATE-000320", "turns": [{"role": "user", "text": "要不要硬上"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000321", "turns": [{"role": "user", "text": "[血73 弹27] 自己什么情况"}, {"role": "assistant", "text": "报一下：血73弹27<sep><cmd>REPORT_STATUS 血73 弹27<eos>"}]}
+{"id": "SEED-GSTATE-000322", "turns": [{"role": "user", "text": "[血18 弹3] 自己什么情况"}, {"role": "assistant", "text": "报一下：血18弹3<sep><cmd>REPORT_STATUS 血18 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000323", "turns": [{"role": "user", "text": "我掉血了"}, {"role": "assistant", "text": "先缩着，我给你清路<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000324", "turns": [{"role": "user", "text": "我没子弹了"}, {"role": "assistant", "text": "往我这边靠，我给你掩护<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000325", "turns": [{"role": "user", "text": "[血99 弹5] 自己什么情况"}, {"role": "assistant", "text": "我血99弹5，还撑得住<sep><cmd>REPORT_STATUS 血99 弹5<eos>"}]}
+{"id": "SEED-GSTATE-000326", "turns": [{"role": "user", "text": "我弹不够使"}, {"role": "assistant", "text": "没弹就退墙后，先换弹<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000327", "turns": [{"role": "user", "text": "我快断气了"}, {"role": "assistant", "text": "往后撤，我接你<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000328", "turns": [{"role": "user", "text": "我现在怎么样"}, {"role": "assistant", "text": "说清楚点，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000329", "turns": [{"role": "user", "text": "[血19 弹2] 报下状态"}, {"role": "assistant", "text": "血19弹2，还行<sep><cmd>REPORT_STATUS 血19 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000330", "turns": [{"role": "user", "text": "你行不行"}, {"role": "assistant", "text": "坏不了，我皮实<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000331", "turns": [{"role": "user", "text": "[血27 弹7] 自己什么情况"}, {"role": "assistant", "text": "我血27弹7，还撑得住<sep><cmd>REPORT_STATUS 血27 弹7<eos>"}]}
+{"id": "SEED-GSTATE-000332", "turns": [{"role": "user", "text": "我被人架着"}, {"role": "assistant", "text": "箱子后面别动，我顶<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000333", "turns": [{"role": "user", "text": "我弹匣要空"}, {"role": "assistant", "text": "先找掩体，别空手站着<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000334", "turns": [{"role": "user", "text": "我弹打没了"}, {"role": "assistant", "text": "退后面，我顶着<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000335", "turns": [{"role": "user", "text": "[血1 弹0] 自己什么情况"}, {"role": "assistant", "text": "报一下：血1弹0<sep><cmd>REPORT_STATUS 血1 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000336", "turns": [{"role": "user", "text": "我这样算好吗"}, {"role": "assistant", "text": "出什么事了，说清楚<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000337", "turns": [{"role": "user", "text": "我快被人端了"}, {"role": "assistant", "text": "别慌，我这就到<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000338", "turns": [{"role": "user", "text": "我挂了彩"}, {"role": "assistant", "text": "别硬顶，先退<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000339", "turns": [{"role": "user", "text": "[血50 弹1] 自己什么情况"}, {"role": "assistant", "text": "我血50弹1，还撑得住<sep><cmd>REPORT_STATUS 血50 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000340", "turns": [{"role": "user", "text": "[血68 弹16] 自己什么情况"}, {"role": "assistant", "text": "报一下：血68弹16<sep><cmd>REPORT_STATUS 血68 弹16<eos>"}]}
+{"id": "SEED-GSTATE-000341", "turns": [{"role": "user", "text": "我没子弹了"}, {"role": "assistant", "text": "别硬上，等我压住<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000342", "turns": [{"role": "user", "text": "我这边要崩"}, {"role": "assistant", "text": "先上楼，我堵门口<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000343", "turns": [{"role": "user", "text": "我快撑不住了"}, {"role": "assistant", "text": "回出生点，我断后<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000344", "turns": [{"role": "user", "text": "你能撑多久"}, {"role": "assistant", "text": "能打好几波，你稳住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000345", "turns": [{"role": "user", "text": "[血82 弹25] 报下状态"}, {"role": "assistant", "text": "血82弹25，还行<sep><cmd>REPORT_STATUS 血82 弹25<eos>"}]}
+{"id": "SEED-GSTATE-000346", "turns": [{"role": "user", "text": "[血1 弹22] 报下状态"}, {"role": "assistant", "text": "我这边血1弹22<sep><cmd>REPORT_STATUS 血1 弹22<eos>"}]}
+{"id": "SEED-GSTATE-000347", "turns": [{"role": "user", "text": "[血60 弹14] 报下状态"}, {"role": "assistant", "text": "我这边血60弹14<sep><cmd>REPORT_STATUS 血60 弹14<eos>"}]}
+{"id": "SEED-GSTATE-000348", "turns": [{"role": "user", "text": "谁过来"}, {"role": "assistant", "text": "高台那边，我这就去<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000349", "turns": [{"role": "user", "text": "有人打我"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000350", "turns": [{"role": "user", "text": "你能撑多久"}, {"role": "assistant", "text": "坏不了，我皮实<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000351", "turns": [{"role": "user", "text": "[血11 弹2] 自己什么情况"}, {"role": "assistant", "text": "我血11弹2，还撑得住<sep><cmd>REPORT_STATUS 血11 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000352", "turns": [{"role": "user", "text": "我这边火力猛"}, {"role": "assistant", "text": "撑一下，我马上到<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000353", "turns": [{"role": "user", "text": "[血9 弹1] 报下状态"}, {"role": "assistant", "text": "血9弹1，还行<sep><cmd>REPORT_STATUS 血9 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000354", "turns": [{"role": "user", "text": "[血68 弹28] 报下状态"}, {"role": "assistant", "text": "血68弹28<sep><cmd>REPORT_STATUS 血68 弹28<eos>"}]}
+{"id": "SEED-GSTATE-000355", "turns": [{"role": "user", "text": "我没法开火了"}, {"role": "assistant", "text": "往我这边靠，我给你掩护<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000356", "turns": [{"role": "user", "text": "快点来人"}, {"role": "assistant", "text": "往前压一点，我过来了<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000357", "turns": [{"role": "user", "text": "我弹匣空了"}, {"role": "assistant", "text": "省着打，点射<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000358", "turns": [{"role": "user", "text": "我说不清"}, {"role": "assistant", "text": "什么问题，直说<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000359", "turns": [{"role": "user", "text": "我弹药快没了"}, {"role": "assistant", "text": "别硬上，等我压住<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000360", "turns": [{"role": "user", "text": "我这算正常吗"}, {"role": "assistant", "text": "怎么不对，说具体<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000361", "turns": [{"role": "user", "text": "要不要停"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000362", "turns": [{"role": "user", "text": "谁搭把手"}, {"role": "assistant", "text": "往后看，我到了<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000363", "turns": [{"role": "user", "text": "[血33 弹25] 自己什么情况"}, {"role": "assistant", "text": "报一下：血33弹25<sep><cmd>REPORT_STATUS 血33 弹25<eos>"}]}
+{"id": "SEED-GSTATE-000364", "turns": [{"role": "user", "text": "我不敢动"}, {"role": "assistant", "text": "先别动，我把火力引开<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000365", "turns": [{"role": "user", "text": "帮我一下"}, {"role": "assistant", "text": "路口等我，马上到<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000366", "turns": [{"role": "user", "text": "我状态不好"}, {"role": "assistant", "text": "你自己不知道吗，报个血和弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000367", "turns": [{"role": "user", "text": "我打不出子弹"}, {"role": "assistant", "text": "弹不多就别扫射<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000368", "turns": [{"role": "user", "text": "来帮个忙"}, {"role": "assistant", "text": "马上到，别慌<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000369", "turns": [{"role": "user", "text": "你经打吗"}, {"role": "assistant", "text": "死不了，坏了也能修<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000370", "turns": [{"role": "user", "text": "[血57 弹24] 报下状态"}, {"role": "assistant", "text": "我这边血57弹24<sep><cmd>REPORT_STATUS 血57 弹24<eos>"}]}
+{"id": "SEED-GSTATE-000371", "turns": [{"role": "user", "text": "你疼不疼"}, {"role": "assistant", "text": "还有，够你使唤<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000372", "turns": [{"role": "user", "text": "你能打几波"}, {"role": "assistant", "text": "弹够，你尽管喊<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000373", "turns": [{"role": "user", "text": "我血不多了啊"}, {"role": "assistant", "text": "先缩着，我给你清路<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000374", "turns": [{"role": "user", "text": "我这边打得很凶"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000375", "turns": [{"role": "user", "text": "我血还剩一点"}, {"role": "assistant", "text": "血不多就先躲墙后，我给你压着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000376", "turns": [{"role": "user", "text": "我弹不够压"}, {"role": "assistant", "text": "弹不多就别扫射<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000377", "turns": [{"role": "user", "text": "[血50 弹3] 报下状态"}, {"role": "assistant", "text": "我这边血50弹3<sep><cmd>REPORT_STATUS 血50 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000378", "turns": [{"role": "user", "text": "我快完蛋了"}, {"role": "assistant", "text": "回出生点，我断后<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000379", "turns": [{"role": "user", "text": "接应一下"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000380", "turns": [{"role": "user", "text": "过来帮我一把"}, {"role": "assistant", "text": "马上到，别慌<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000381", "turns": [{"role": "user", "text": "我快被压垮了"}, {"role": "assistant", "text": "通道那边等我，我马上到<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-GSTATE-000382", "turns": [{"role": "user", "text": "我中枪了"}, {"role": "assistant", "text": "先缩着，我给你清路<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000383", "turns": [{"role": "user", "text": "我快被端了"}, {"role": "assistant", "text": "撑住，我马上过来<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000384", "turns": [{"role": "user", "text": "我现在怎么样"}, {"role": "assistant", "text": "哪儿不好，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000385", "turns": [{"role": "user", "text": "快点来人"}, {"role": "assistant", "text": "高台那边，我这就去<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000386", "turns": [{"role": "user", "text": "[血89 弹13] 自己什么情况"}, {"role": "assistant", "text": "我血89弹13，还撑得住<sep><cmd>REPORT_STATUS 血89 弹13<eos>"}]}
+{"id": "SEED-GSTATE-000387", "turns": [{"role": "user", "text": "[血17 弹1] 报下状态"}, {"role": "assistant", "text": "血17弹1，还行<sep><cmd>REPORT_STATUS 血17 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000388", "turns": [{"role": "user", "text": "来个帮手"}, {"role": "assistant", "text": "往前压一点，我过来了<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000389", "turns": [{"role": "user", "text": "我没几发了"}, {"role": "assistant", "text": "空了就退，我给你顶<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000390", "turns": [{"role": "user", "text": "我快守不住了"}, {"role": "assistant", "text": "先上楼，我堵门口<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000391", "turns": [{"role": "user", "text": "打得过吗"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000392", "turns": [{"role": "user", "text": "你疼不疼"}, {"role": "assistant", "text": "耐打，别操心我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000393", "turns": [{"role": "user", "text": "干不干"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000394", "turns": [{"role": "user", "text": "我感觉不对"}, {"role": "assistant", "text": "哪方面，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000395", "turns": [{"role": "user", "text": "[血46 弹7] 自己什么情况"}, {"role": "assistant", "text": "血46弹7，能用<sep><cmd>REPORT_STATUS 血46 弹7<eos>"}]}
+{"id": "SEED-GSTATE-000396", "turns": [{"role": "user", "text": "我被人压住头"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000397", "turns": [{"role": "user", "text": "我这边压力大"}, {"role": "assistant", "text": "撑一下，我马上到<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000398", "turns": [{"role": "user", "text": "压不压"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000399", "turns": [{"role": "user", "text": "[血14 弹2] 自己什么情况"}, {"role": "assistant", "text": "报一下：血14弹2<sep><cmd>REPORT_STATUS 血14 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000400", "turns": [{"role": "user", "text": "我被人压得动不了"}, {"role": "assistant", "text": "撑一下，我马上到<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000401", "turns": [{"role": "user", "text": "需要支援"}, {"role": "assistant", "text": "左边，我冲过来<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000402", "turns": [{"role": "user", "text": "[血21 弹18] 报下状态"}, {"role": "assistant", "text": "血21弹18<sep><cmd>REPORT_STATUS 血21 弹18<eos>"}]}
+{"id": "SEED-GSTATE-000403", "turns": [{"role": "user", "text": "我弹不多了"}, {"role": "assistant", "text": "弹不多就别扫射<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000404", "turns": [{"role": "user", "text": "我快撑不下去"}, {"role": "assistant", "text": "先躲，我这就到<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000405", "turns": [{"role": "user", "text": "[血58 弹12] 自己什么情况"}, {"role": "assistant", "text": "报一下：血58弹12<sep><cmd>REPORT_STATUS 血58 弹12<eos>"}]}
+{"id": "SEED-GSTATE-000406", "turns": [{"role": "user", "text": "[血39 弹1] 自己什么情况"}, {"role": "assistant", "text": "我血39弹1，还撑得住<sep><cmd>REPORT_STATUS 血39 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000407", "turns": [{"role": "user", "text": "你受伤了没"}, {"role": "assistant", "text": "死不了，坏了也能修<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000408", "turns": [{"role": "user", "text": "[血92 弹10] 自己什么情况"}, {"role": "assistant", "text": "我血92弹10，还撑得住<sep><cmd>REPORT_STATUS 血92 弹10<eos>"}]}
+{"id": "SEED-GSTATE-000409", "turns": [{"role": "user", "text": "[血49 弹5] 报下状态"}, {"role": "assistant", "text": "我这边血49弹5<sep><cmd>REPORT_STATUS 血49 弹5<eos>"}]}
+{"id": "SEED-GSTATE-000410", "turns": [{"role": "user", "text": "你怕疼吗"}, {"role": "assistant", "text": "不疼，就是零件有点响<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000411", "turns": [{"role": "user", "text": "你行不行"}, {"role": "assistant", "text": "够打两波，你省着点我就能撑住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000412", "turns": [{"role": "user", "text": "我快被人冲了"}, {"role": "assistant", "text": "往补给点跑，我掩护<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000413", "turns": [{"role": "user", "text": "[血12 弹9] 自己什么情况"}, {"role": "assistant", "text": "我血12弹9，还撑得住<sep><cmd>REPORT_STATUS 血12 弹9<eos>"}]}
+{"id": "SEED-GSTATE-000414", "turns": [{"role": "user", "text": "我血槽要空了"}, {"role": "assistant", "text": "血不多就先躲墙后，我给你压着<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000415", "turns": [{"role": "user", "text": "我弹光了"}, {"role": "assistant", "text": "弹不够就别硬上，先退<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000416", "turns": [{"role": "user", "text": "我这样算好吗"}, {"role": "assistant", "text": "哪方面，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000417", "turns": [{"role": "user", "text": "谁来搭把手"}, {"role": "assistant", "text": "门口等着，我马上到<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000418", "turns": [{"role": "user", "text": "我弹见底了"}, {"role": "assistant", "text": "退后面，我顶着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000419", "turns": [{"role": "user", "text": "我快被人冲了"}, {"role": "assistant", "text": "往后撤，我接你<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000420", "turns": [{"role": "user", "text": "我危险了"}, {"role": "assistant", "text": "撑住，我马上过来<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000421", "turns": [{"role": "user", "text": "我头都抬不起来"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000422", "turns": [{"role": "user", "text": "我快不行了兄弟"}, {"role": "assistant", "text": "高台上去，我给你压<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000423", "turns": [{"role": "user", "text": "[血5 弹0] 自己什么情况"}, {"role": "assistant", "text": "血5弹0，能用<sep><cmd>REPORT_STATUS 血5 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000424", "turns": [{"role": "user", "text": "[血71 弹27] 自己什么情况"}, {"role": "assistant", "text": "报一下：血71弹27<sep><cmd>REPORT_STATUS 血71 弹27<eos>"}]}
+{"id": "SEED-GSTATE-000425", "turns": [{"role": "user", "text": "[血12 弹1] 报下状态"}, {"role": "assistant", "text": "我这边血12弹1<sep><cmd>REPORT_STATUS 血12 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000426", "turns": [{"role": "user", "text": "[血50 弹7] 自己什么情况"}, {"role": "assistant", "text": "血50弹7，能用<sep><cmd>REPORT_STATUS 血50 弹7<eos>"}]}
+{"id": "SEED-GSTATE-000427", "turns": [{"role": "user", "text": "过来接我"}, {"role": "assistant", "text": "右边，我绕过去<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000428", "turns": [{"role": "user", "text": "你血多不多"}, {"role": "assistant", "text": "不疼，就是零件有点响<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000429", "turns": [{"role": "user", "text": "[血9 弹1] 自己什么情况"}, {"role": "assistant", "text": "我血9弹1，还撑得住<sep><cmd>REPORT_STATUS 血9 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000430", "turns": [{"role": "user", "text": "[血51 弹13] 自己什么情况"}, {"role": "assistant", "text": "报一下：血51弹13<sep><cmd>REPORT_STATUS 血51 弹13<eos>"}]}
+{"id": "SEED-GSTATE-000431", "turns": [{"role": "user", "text": "[血48 弹0] 报下状态"}, {"role": "assistant", "text": "血48弹0，还行<sep><cmd>REPORT_STATUS 血48 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000432", "turns": [{"role": "user", "text": "[血33 弹6] 自己什么情况"}, {"role": "assistant", "text": "报一下：血33弹6<sep><cmd>REPORT_STATUS 血33 弹6<eos>"}]}
+{"id": "SEED-GSTATE-000433", "turns": [{"role": "user", "text": "我血量见底"}, {"role": "assistant", "text": "退到后面，我顶这波<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000434", "turns": [{"role": "user", "text": "快来人啊"}, {"role": "assistant", "text": "我这就过去<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000435", "turns": [{"role": "user", "text": "[血75 弹9] 自己什么情况"}, {"role": "assistant", "text": "我血75弹9，还撑得住<sep><cmd>REPORT_STATUS 血75 弹9<eos>"}]}
+{"id": "SEED-GSTATE-000436", "turns": [{"role": "user", "text": "能不能打"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000437", "turns": [{"role": "user", "text": "[血58 弹29] 自己什么情况"}, {"role": "assistant", "text": "报一下：血58弹29<sep><cmd>REPORT_STATUS 血58 弹29<eos>"}]}
+{"id": "SEED-GSTATE-000438", "turns": [{"role": "user", "text": "我血量低了"}, {"role": "assistant", "text": "这波不值得，先撤<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000439", "turns": [{"role": "user", "text": "我血不剩多少"}, {"role": "assistant", "text": "门口先别站，往回撤<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000440", "turns": [{"role": "user", "text": "我顶不住了"}, {"role": "assistant", "text": "往我这边跑，我给你挡<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000441", "turns": [{"role": "user", "text": "[血16 弹1] 报下状态"}, {"role": "assistant", "text": "血16弹1<sep><cmd>REPORT_STATUS 血16 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000442", "turns": [{"role": "user", "text": "[血34 弹6] 自己什么情况"}, {"role": "assistant", "text": "我血34弹6，还撑得住<sep><cmd>REPORT_STATUS 血34 弹6<eos>"}]}
+{"id": "SEED-GSTATE-000443", "turns": [{"role": "user", "text": "我这不知道怎么了"}, {"role": "assistant", "text": "什么问题，直说<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000444", "turns": [{"role": "user", "text": "你会不会死"}, {"role": "assistant", "text": "擦破点皮，不碍事<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000445", "turns": [{"role": "user", "text": "我被人瞄着不敢动"}, {"role": "assistant", "text": "我这就压上去<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000446", "turns": [{"role": "user", "text": "你怕疼吗"}, {"role": "assistant", "text": "会，但我不怕，你别管我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000447", "turns": [{"role": "user", "text": "我残血了"}, {"role": "assistant", "text": "先找地方喘口气，我盯着<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000448", "turns": [{"role": "user", "text": "我血掉得凶"}, {"role": "assistant", "text": "往回走，我接应你<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000449", "turns": [{"role": "user", "text": "我好像出问题了"}, {"role": "assistant", "text": "哪不行，说清楚我才能帮你<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000450", "turns": [{"role": "user", "text": "[血38 弹3] 报下状态"}, {"role": "assistant", "text": "血38弹3，还行<sep><cmd>REPORT_STATUS 血38 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000451", "turns": [{"role": "user", "text": "要不要干"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000452", "turns": [{"role": "user", "text": "要不要撤"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000453", "turns": [{"role": "user", "text": "我这儿有点乱"}, {"role": "assistant", "text": "你自己不知道吗，报个血和弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000454", "turns": [{"role": "user", "text": "我快守不住"}, {"role": "assistant", "text": "往后撤，我接你<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000455", "turns": [{"role": "user", "text": "[血36 弹8] 报下状态"}, {"role": "assistant", "text": "血36弹8，还行<sep><cmd>REPORT_STATUS 血36 弹8<eos>"}]}
+{"id": "SEED-GSTATE-000456", "turns": [{"role": "user", "text": "[血10 弹23] 报下状态"}, {"role": "assistant", "text": "血10弹23<sep><cmd>REPORT_STATUS 血10 弹23<eos>"}]}
+{"id": "SEED-GSTATE-000457", "turns": [{"role": "user", "text": "我挨了一枪"}, {"role": "assistant", "text": "别恋战，先回血<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000458", "turns": [{"role": "user", "text": "我吃了几枪"}, {"role": "assistant", "text": "先退到拐角，别硬顶<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000459", "turns": [{"role": "user", "text": "[血63 弹26] 自己什么情况"}, {"role": "assistant", "text": "血63弹26，能用<sep><cmd>REPORT_STATUS 血63 弹26<eos>"}]}
+{"id": "SEED-GSTATE-000460", "turns": [{"role": "user", "text": "我弹光了"}, {"role": "assistant", "text": "打光就去箱子后面装<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000461", "turns": [{"role": "user", "text": "我出状况了"}, {"role": "assistant", "text": "出什么事了，说清楚<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000462", "turns": [{"role": "user", "text": "[血66 弹25] 自己什么情况"}, {"role": "assistant", "text": "血66弹25，能用<sep><cmd>REPORT_STATUS 血66 弹25<eos>"}]}
+{"id": "SEED-GSTATE-000463", "turns": [{"role": "user", "text": "我抬不起头"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000464", "turns": [{"role": "user", "text": "[血19 弹3] 自己什么情况"}, {"role": "assistant", "text": "我血19弹3，还撑得住<sep><cmd>REPORT_STATUS 血19 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000465", "turns": [{"role": "user", "text": "[血46 弹4] 自己什么情况"}, {"role": "assistant", "text": "血46弹4，能用<sep><cmd>REPORT_STATUS 血46 弹4<eos>"}]}
+{"id": "SEED-GSTATE-000466", "turns": [{"role": "user", "text": "我什么情况"}, {"role": "assistant", "text": "行不行你自己清楚，报个数<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000467", "turns": [{"role": "user", "text": "来接下我"}, {"role": "assistant", "text": "左边，我冲过来<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000468", "turns": [{"role": "user", "text": "我感觉不对"}, {"role": "assistant", "text": "出什么事了，说清楚<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000469", "turns": [{"role": "user", "text": "我需要支援"}, {"role": "assistant", "text": "高台那边，我这就去<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000470", "turns": [{"role": "user", "text": "[血6 弹3] 自己什么情况"}, {"role": "assistant", "text": "血6弹3，能用<sep><cmd>REPORT_STATUS 血6 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000471", "turns": [{"role": "user", "text": "[血15 弹1] 自己什么情况"}, {"role": "assistant", "text": "血15弹1，能用<sep><cmd>REPORT_STATUS 血15 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000472", "turns": [{"role": "user", "text": "你弹药多吗"}, {"role": "assistant", "text": "顶得住，你放心往前<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000473", "turns": [{"role": "user", "text": "[血11 弹3] 自己什么情况"}, {"role": "assistant", "text": "报一下：血11弹3<sep><cmd>REPORT_STATUS 血11 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000474", "turns": [{"role": "user", "text": "我这边有火力"}, {"role": "assistant", "text": "撑一下，我马上到<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000475", "turns": [{"role": "user", "text": "我中弹了"}, {"role": "assistant", "text": "别恋战，先回血<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000476", "turns": [{"role": "user", "text": "我也不知道怎么回事"}, {"role": "assistant", "text": "说清楚点，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000477", "turns": [{"role": "user", "text": "撤不撤"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000478", "turns": [{"role": "user", "text": "我没弹了"}, {"role": "assistant", "text": "先换弹，我给你看住<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000479", "turns": [{"role": "user", "text": "冲不冲"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000480", "turns": [{"role": "user", "text": "我被人压得动不了"}, {"role": "assistant", "text": "我这就压上去<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000481", "turns": [{"role": "user", "text": "你掉血疼吗"}, {"role": "assistant", "text": "能打，你指哪我打哪<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000482", "turns": [{"role": "user", "text": "我被打了"}, {"role": "assistant", "text": "箱子后面别动，我顶<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000483", "turns": [{"role": "user", "text": "[血12 弹0] 报下状态"}, {"role": "assistant", "text": "血12弹0<sep><cmd>REPORT_STATUS 血12 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000484", "turns": [{"role": "user", "text": "我有点问题"}, {"role": "assistant", "text": "出什么事了，说清楚<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000485", "turns": [{"role": "user", "text": "我血线很危险"}, {"role": "assistant", "text": "躲好，别让人补刀<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000486", "turns": [{"role": "user", "text": "快来"}, {"role": "assistant", "text": "往前压一点，我过来了<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000487", "turns": [{"role": "user", "text": "快点过来"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000488", "turns": [{"role": "user", "text": "我被压得动不了"}, {"role": "assistant", "text": "我给你挡，你找机会退<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000489", "turns": [{"role": "user", "text": "我没法开火了"}, {"role": "assistant", "text": "别硬上，等我压住<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000490", "turns": [{"role": "user", "text": "[血10 弹3] 报下状态"}, {"role": "assistant", "text": "血10弹3，还行<sep><cmd>REPORT_STATUS 血10 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000491", "turns": [{"role": "user", "text": "我快扛不住了"}, {"role": "assistant", "text": "别慌，我这就到<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000492", "turns": [{"role": "user", "text": "[血50 弹9] 报下状态"}, {"role": "assistant", "text": "血50弹9<sep><cmd>REPORT_STATUS 血50 弹9<eos>"}]}
+{"id": "SEED-GSTATE-000493", "turns": [{"role": "user", "text": "我血撑不住"}, {"role": "assistant", "text": "慢慢退，我挡着<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000494", "turns": [{"role": "user", "text": "你抗不抗打"}, {"role": "assistant", "text": "能打好几波，你稳住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000495", "turns": [{"role": "user", "text": "我有点懵"}, {"role": "assistant", "text": "哪儿不好，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000496", "turns": [{"role": "user", "text": "[血49 弹3] 报下状态"}, {"role": "assistant", "text": "我这边血49弹3<sep><cmd>REPORT_STATUS 血49 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000497", "turns": [{"role": "user", "text": "我这边火力封死了"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000498", "turns": [{"role": "user", "text": "我弹打完了"}, {"role": "assistant", "text": "先退，我给你拖时间<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000499", "turns": [{"role": "user", "text": "我血不多了快掩护"}, {"role": "assistant", "text": "慢慢退，我挡着<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000500", "turns": [{"role": "user", "text": "[血61 弹30] 自己什么情况"}, {"role": "assistant", "text": "报一下：血61弹30<sep><cmd>REPORT_STATUS 血61 弹30<eos>"}]}
+{"id": "SEED-GSTATE-000501", "turns": [{"role": "user", "text": "[血82 弹30] 自己什么情况"}, {"role": "assistant", "text": "我血82弹30，还撑得住<sep><cmd>REPORT_STATUS 血82 弹30<eos>"}]}
+{"id": "SEED-GSTATE-000502", "turns": [{"role": "user", "text": "我血皮了"}, {"role": "assistant", "text": "往回走，我接应你<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000503", "turns": [{"role": "user", "text": "[血46 弹0] 报下状态"}, {"role": "assistant", "text": "血46弹0<sep><cmd>REPORT_STATUS 血46 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000504", "turns": [{"role": "user", "text": "[血83 弹28] 自己什么情况"}, {"role": "assistant", "text": "血83弹28，能用<sep><cmd>REPORT_STATUS 血83 弹28<eos>"}]}
+{"id": "SEED-GSTATE-000505", "turns": [{"role": "user", "text": "来搭把手啊"}, {"role": "assistant", "text": "坚持一下，我在路上<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-000506", "turns": [{"role": "user", "text": "干不干"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000507", "turns": [{"role": "user", "text": "[血75 弹12] 自己什么情况"}, {"role": "assistant", "text": "我血75弹12，还撑得住<sep><cmd>REPORT_STATUS 血75 弹12<eos>"}]}
+{"id": "SEED-GSTATE-000508", "turns": [{"role": "user", "text": "我被人瞄着不敢动"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000509", "turns": [{"role": "user", "text": "能打吗"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000510", "turns": [{"role": "user", "text": "[血57 弹9] 报下状态"}, {"role": "assistant", "text": "血57弹9，还行<sep><cmd>REPORT_STATUS 血57 弹9<eos>"}]}
+{"id": "SEED-GSTATE-000511", "turns": [{"role": "user", "text": "能不能打"}, {"role": "assistant", "text": "我等你一句<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000512", "turns": [{"role": "user", "text": "[血1 弹0] 报下状态"}, {"role": "assistant", "text": "血1弹0<sep><cmd>REPORT_STATUS 血1 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000513", "turns": [{"role": "user", "text": "我在被打"}, {"role": "assistant", "text": "我这就压上去<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000514", "turns": [{"role": "user", "text": "打得过吗"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000515", "turns": [{"role": "user", "text": "[血5 弹1] 自己什么情况"}, {"role": "assistant", "text": "报一下：血5弹1<sep><cmd>REPORT_STATUS 血5 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000516", "turns": [{"role": "user", "text": "过来搭把手"}, {"role": "assistant", "text": "往后看，我到了<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000517", "turns": [{"role": "user", "text": "[血4 弹3] 报下状态"}, {"role": "assistant", "text": "血4弹3，还行<sep><cmd>REPORT_STATUS 血4 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000518", "turns": [{"role": "user", "text": "我血很低"}, {"role": "assistant", "text": "退到后面，我顶这波<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000519", "turns": [{"role": "user", "text": "我血条见红了"}, {"role": "assistant", "text": "别恋战，先回血<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000520", "turns": [{"role": "user", "text": "来个人接应"}, {"role": "assistant", "text": "左边，我冲过来<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000521", "turns": [{"role": "user", "text": "我血不剩多少"}, {"role": "assistant", "text": "别恋战，先回血<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000522", "turns": [{"role": "user", "text": "我快崩了"}, {"role": "assistant", "text": "回出生点，我断后<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-GSTATE-000523", "turns": [{"role": "user", "text": "冲不冲"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000524", "turns": [{"role": "user", "text": "我剩几发"}, {"role": "assistant", "text": "先换弹，我给你看住<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000525", "turns": [{"role": "user", "text": "我顶不住了兄弟"}, {"role": "assistant", "text": "往右退，我接你<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000526", "turns": [{"role": "user", "text": "我掉血掉得厉害"}, {"role": "assistant", "text": "先退到拐角，别硬顶<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000527", "turns": [{"role": "user", "text": "我弹不够压"}, {"role": "assistant", "text": "省着打，点射<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000528", "turns": [{"role": "user", "text": "我子弹打光"}, {"role": "assistant", "text": "省着打，点射<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000529", "turns": [{"role": "user", "text": "来接下我"}, {"role": "assistant", "text": "右边，我绕过去<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000530", "turns": [{"role": "user", "text": "我这边快崩了"}, {"role": "assistant", "text": "先上楼，我堵门口<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000531", "turns": [{"role": "user", "text": "我快倒了"}, {"role": "assistant", "text": "往补给点跑，我掩护<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000532", "turns": [{"role": "user", "text": "你顶得住吗"}, {"role": "assistant", "text": "够打两波，你省着点我就能撑住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000533", "turns": [{"role": "user", "text": "我血皮了"}, {"role": "assistant", "text": "慢慢退，我挡着<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000534", "turns": [{"role": "user", "text": "我有点不对劲"}, {"role": "assistant", "text": "什么问题，直说<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000535", "turns": [{"role": "user", "text": "我这边压力大"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000536", "turns": [{"role": "user", "text": "[血57 弹29] 自己什么情况"}, {"role": "assistant", "text": "我血57弹29，还撑得住<sep><cmd>REPORT_STATUS 血57 弹29<eos>"}]}
+{"id": "SEED-GSTATE-000537", "turns": [{"role": "user", "text": "来支援"}, {"role": "assistant", "text": "马上到，别慌<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000538", "turns": [{"role": "user", "text": "[血65 弹29] 自己什么情况"}, {"role": "assistant", "text": "报一下：血65弹29<sep><cmd>REPORT_STATUS 血65 弹29<eos>"}]}
+{"id": "SEED-GSTATE-000539", "turns": [{"role": "user", "text": "我弹少得可怜"}, {"role": "assistant", "text": "省着打，点射<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000540", "turns": [{"role": "user", "text": "[血75 弹19] 报下状态"}, {"role": "assistant", "text": "我这边血75弹19<sep><cmd>REPORT_STATUS 血75 弹19<eos>"}]}
+{"id": "SEED-GSTATE-000541", "turns": [{"role": "user", "text": "你经不经打"}, {"role": "assistant", "text": "行，别废话，上<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000542", "turns": [{"role": "user", "text": "来点人"}, {"role": "assistant", "text": "往前压一点，我过来了<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000543", "turns": [{"role": "user", "text": "我弹药快没了"}, {"role": "assistant", "text": "往我这边靠，我给你掩护<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000544", "turns": [{"role": "user", "text": "该打吗"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000545", "turns": [{"role": "user", "text": "我被锁了"}, {"role": "assistant", "text": "我给你挡，你找机会退<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000546", "turns": [{"role": "user", "text": "我伤得不轻"}, {"role": "assistant", "text": "血不多就先躲墙后，我给你压着<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000547", "turns": [{"role": "user", "text": "我被人架死"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000548", "turns": [{"role": "user", "text": "[血24 弹8] 自己什么情况"}, {"role": "assistant", "text": "报一下：血24弹8<sep><cmd>REPORT_STATUS 血24 弹8<eos>"}]}
+{"id": "SEED-GSTATE-000549", "turns": [{"role": "user", "text": "要不要动手"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000550", "turns": [{"role": "user", "text": "[血80 弹15] 自己什么情况"}, {"role": "assistant", "text": "血80弹15，能用<sep><cmd>REPORT_STATUS 血80 弹15<eos>"}]}
+{"id": "SEED-GSTATE-000551", "turns": [{"role": "user", "text": "我出去就挨打"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000552", "turns": [{"role": "user", "text": "打不打啊"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000553", "turns": [{"role": "user", "text": "我状态如何"}, {"role": "assistant", "text": "怎么不对，说具体<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000554", "turns": [{"role": "user", "text": "我弹匣空了"}, {"role": "assistant", "text": "弹不多就别扫射<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000555", "turns": [{"role": "user", "text": "我快被打死了"}, {"role": "assistant", "text": "回出生点，我断后<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-GSTATE-000556", "turns": [{"role": "user", "text": "我弹快打光了"}, {"role": "assistant", "text": "先找掩体，别空手站着<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000557", "turns": [{"role": "user", "text": "我被打了一枪"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000558", "turns": [{"role": "user", "text": "我快被压死了"}, {"role": "assistant", "text": "先躲，我这就到<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000559", "turns": [{"role": "user", "text": "我快被冲垮了"}, {"role": "assistant", "text": "高台上去，我给你压<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000560", "turns": [{"role": "user", "text": "上还是退"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000561", "turns": [{"role": "user", "text": "[血5 弹0] 报下状态"}, {"role": "assistant", "text": "我这边血5弹0<sep><cmd>REPORT_STATUS 血5 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000562", "turns": [{"role": "user", "text": "我快被打崩了"}, {"role": "assistant", "text": "先上楼，我堵门口<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000563", "turns": [{"role": "user", "text": "打不打"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000564", "turns": [{"role": "user", "text": "过来一下"}, {"role": "assistant", "text": "坚持一下，我在路上<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000565", "turns": [{"role": "user", "text": "我不太对劲"}, {"role": "assistant", "text": "我看不到你的数，你自己报<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000566", "turns": [{"role": "user", "text": "我血薄"}, {"role": "assistant", "text": "残血就下楼，我断后<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000567", "turns": [{"role": "user", "text": "来点人"}, {"role": "assistant", "text": "路口等我，马上到<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000568", "turns": [{"role": "user", "text": "上不上啊"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000569", "turns": [{"role": "user", "text": "你血少不少"}, {"role": "assistant", "text": "够打两波，你省着点我就能撑住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000570", "turns": [{"role": "user", "text": "我被人锁死了"}, {"role": "assistant", "text": "我给你挡，你找机会退<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000571", "turns": [{"role": "user", "text": "[血36 弹2] 报下状态"}, {"role": "assistant", "text": "我这边血36弹2<sep><cmd>REPORT_STATUS 血36 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000572", "turns": [{"role": "user", "text": "我血不太够"}, {"role": "assistant", "text": "别硬顶，先退<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000573", "turns": [{"role": "user", "text": "有人打我"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000574", "turns": [{"role": "user", "text": "我这边出事了"}, {"role": "assistant", "text": "我看不到你的数，你自己报<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000575", "turns": [{"role": "user", "text": "压上去吗"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000576", "turns": [{"role": "user", "text": "我快扛不住了"}, {"role": "assistant", "text": "撑住，我马上过来<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000577", "turns": [{"role": "user", "text": "我这边出事了"}, {"role": "assistant", "text": "行不行你自己清楚，报个数<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000578", "turns": [{"role": "user", "text": "你会不会坏"}, {"role": "assistant", "text": "还有，够你使唤<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000579", "turns": [{"role": "user", "text": "来个帮手"}, {"role": "assistant", "text": "高台那边，我这就去<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000580", "turns": [{"role": "user", "text": "[血14 弹1] 报下状态"}, {"role": "assistant", "text": "血14弹1，还行<sep><cmd>REPORT_STATUS 血14 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000581", "turns": [{"role": "user", "text": "我挨了几下"}, {"role": "assistant", "text": "别硬顶，先退<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000582", "turns": [{"role": "user", "text": "[血94 弹9] 报下状态"}, {"role": "assistant", "text": "我这边血94弹9<sep><cmd>REPORT_STATUS 血94 弹9<eos>"}]}
+{"id": "SEED-GSTATE-000583", "turns": [{"role": "user", "text": "[血34 弹4] 报下状态"}, {"role": "assistant", "text": "我这边血34弹4<sep><cmd>REPORT_STATUS 血34 弹4<eos>"}]}
+{"id": "SEED-GSTATE-000584", "turns": [{"role": "user", "text": "我弹夹打空了"}, {"role": "assistant", "text": "弹不够就别硬上，先退<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000585", "turns": [{"role": "user", "text": "[血33 弹1] 报下状态"}, {"role": "assistant", "text": "血33弹1<sep><cmd>REPORT_STATUS 血33 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000586", "turns": [{"role": "user", "text": "[血6 弹2] 自己什么情况"}, {"role": "assistant", "text": "我血6弹2，还撑得住<sep><cmd>REPORT_STATUS 血6 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000587", "turns": [{"role": "user", "text": "我需要支援"}, {"role": "assistant", "text": "往后看，我到了<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000588", "turns": [{"role": "user", "text": "开不开打"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000589", "turns": [{"role": "user", "text": "我血低"}, {"role": "assistant", "text": "这波不值得，先撤<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000590", "turns": [{"role": "user", "text": "[血59 弹18] 自己什么情况"}, {"role": "assistant", "text": "我血59弹18，还撑得住<sep><cmd>REPORT_STATUS 血59 弹18<eos>"}]}
+{"id": "SEED-GSTATE-000591", "turns": [{"role": "user", "text": "[血16 弹2] 报下状态"}, {"role": "assistant", "text": "我这边血16弹2<sep><cmd>REPORT_STATUS 血16 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000592", "turns": [{"role": "user", "text": "[血44 弹0] 自己什么情况"}, {"role": "assistant", "text": "血44弹0，能用<sep><cmd>REPORT_STATUS 血44 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000593", "turns": [{"role": "user", "text": "[血20 弹3] 报下状态"}, {"role": "assistant", "text": "我这边血20弹3<sep><cmd>REPORT_STATUS 血20 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000594", "turns": [{"role": "user", "text": "[血91 弹9] 自己什么情况"}, {"role": "assistant", "text": "血91弹9，能用<sep><cmd>REPORT_STATUS 血91 弹9<eos>"}]}
+{"id": "SEED-GSTATE-000595", "turns": [{"role": "user", "text": "我快被打了"}, {"role": "assistant", "text": "往我这边跑，我给你挡<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-GSTATE-000596", "turns": [{"role": "user", "text": "我被打残了"}, {"role": "assistant", "text": "去箱子后面，我给你掩护<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000597", "turns": [{"role": "user", "text": "我弹匣空了"}, {"role": "assistant", "text": "先退，我给你拖时间<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000598", "turns": [{"role": "user", "text": "我被锁了"}, {"role": "assistant", "text": "我压着，你换位置<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000599", "turns": [{"role": "user", "text": "我血不够厚"}, {"role": "assistant", "text": "先缩着，我给你清路<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000600", "turns": [{"role": "user", "text": "[血27 弹5] 报下状态"}, {"role": "assistant", "text": "血27弹5<sep><cmd>REPORT_STATUS 血27 弹5<eos>"}]}
+{"id": "SEED-GSTATE-000601", "turns": [{"role": "user", "text": "我也不知道怎么回事"}, {"role": "assistant", "text": "哪儿不好，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000602", "turns": [{"role": "user", "text": "还上吗"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000603", "turns": [{"role": "user", "text": "我有点懵"}, {"role": "assistant", "text": "说清楚点，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000604", "turns": [{"role": "user", "text": "你硬不硬"}, {"role": "assistant", "text": "够打两波，你省着点我就能撑住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000605", "turns": [{"role": "user", "text": "[血71 弹24] 报下状态"}, {"role": "assistant", "text": "血71弹24<sep><cmd>REPORT_STATUS 血71 弹24<eos>"}]}
+{"id": "SEED-GSTATE-000606", "turns": [{"role": "user", "text": "来搭把手"}, {"role": "assistant", "text": "往后看，我到了<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000607", "turns": [{"role": "user", "text": "有人冲我"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000608", "turns": [{"role": "user", "text": "我是不是有问题"}, {"role": "assistant", "text": "你自己不知道吗，报个血和弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000609", "turns": [{"role": "user", "text": "我这算啥情况"}, {"role": "assistant", "text": "报血和弹，我给你判断<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000610", "turns": [{"role": "user", "text": "[血60 弹22] 报下状态"}, {"role": "assistant", "text": "血60弹22，还行<sep><cmd>REPORT_STATUS 血60 弹22<eos>"}]}
+{"id": "SEED-GSTATE-000611", "turns": [{"role": "user", "text": "我血量见底"}, {"role": "assistant", "text": "先缩着，我给你清路<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000612", "turns": [{"role": "user", "text": "我快被围了"}, {"role": "assistant", "text": "通道那边等我，我马上到<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000613", "turns": [{"role": "user", "text": "我被人瞄着"}, {"role": "assistant", "text": "先别动，我把火力引开<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000614", "turns": [{"role": "user", "text": "你弹药多吗"}, {"role": "assistant", "text": "擦破点皮，不碍事<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000615", "turns": [{"role": "user", "text": "我弹快打光了"}, {"role": "assistant", "text": "弹不够就别硬上，先退<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000616", "turns": [{"role": "user", "text": "我这边不太对"}, {"role": "assistant", "text": "出什么事了，说清楚<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000617", "turns": [{"role": "user", "text": "我被人压住头"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000618", "turns": [{"role": "user", "text": "我弹匣要空"}, {"role": "assistant", "text": "空了就退，我给你顶<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000619", "turns": [{"role": "user", "text": "[血36 弹4] 报下状态"}, {"role": "assistant", "text": "血36弹4，还行<sep><cmd>REPORT_STATUS 血36 弹4<eos>"}]}
+{"id": "SEED-GSTATE-000620", "turns": [{"role": "user", "text": "[血4 弹2] 自己什么情况"}, {"role": "assistant", "text": "报一下：血4弹2<sep><cmd>REPORT_STATUS 血4 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000621", "turns": [{"role": "user", "text": "[血27 弹2] 自己什么情况"}, {"role": "assistant", "text": "血27弹2，能用<sep><cmd>REPORT_STATUS 血27 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000622", "turns": [{"role": "user", "text": "我枪里没东西了"}, {"role": "assistant", "text": "没弹就退墙后，先换弹<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000623", "turns": [{"role": "user", "text": "[血68 弹21] 报下状态"}, {"role": "assistant", "text": "我这边血68弹21<sep><cmd>REPORT_STATUS 血68 弹21<eos>"}]}
+{"id": "SEED-GSTATE-000624", "turns": [{"role": "user", "text": "[血73 弹16] 报下状态"}, {"role": "assistant", "text": "血73弹16<sep><cmd>REPORT_STATUS 血73 弹16<eos>"}]}
+{"id": "SEED-GSTATE-000625", "turns": [{"role": "user", "text": "[血53 弹22] 自己什么情况"}, {"role": "assistant", "text": "报一下：血53弹22<sep><cmd>REPORT_STATUS 血53 弹22<eos>"}]}
+{"id": "SEED-GSTATE-000626", "turns": [{"role": "user", "text": "[血2 弹3] 自己什么情况"}, {"role": "assistant", "text": "血2弹3，能用<sep><cmd>REPORT_STATUS 血2 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000627", "turns": [{"role": "user", "text": "[血12 弹1] 自己什么情况"}, {"role": "assistant", "text": "报一下：血12弹1<sep><cmd>REPORT_STATUS 血12 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000628", "turns": [{"role": "user", "text": "打吗"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000629", "turns": [{"role": "user", "text": "我快流干了"}, {"role": "assistant", "text": "躲好，别让人补刀<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000630", "turns": [{"role": "user", "text": "我被压得动不了"}, {"role": "assistant", "text": "撑一下，我马上到<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000631", "turns": [{"role": "user", "text": "我血薄"}, {"role": "assistant", "text": "门口先别站，往回撤<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000632", "turns": [{"role": "user", "text": "我血不太够"}, {"role": "assistant", "text": "退到后面，我顶这波<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000633", "turns": [{"role": "user", "text": "[血34 弹7] 报下状态"}, {"role": "assistant", "text": "我这边血34弹7<sep><cmd>REPORT_STATUS 血34 弹7<eos>"}]}
+{"id": "SEED-GSTATE-000634", "turns": [{"role": "user", "text": "[血96 弹13] 报下状态"}, {"role": "assistant", "text": "我这边血96弹13<sep><cmd>REPORT_STATUS 血96 弹13<eos>"}]}
+{"id": "SEED-GSTATE-000635", "turns": [{"role": "user", "text": "我一露头就挨打"}, {"role": "assistant", "text": "箱子后面别动，我顶<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000636", "turns": [{"role": "user", "text": "[血41 弹1] 报下状态"}, {"role": "assistant", "text": "我这边血41弹1<sep><cmd>REPORT_STATUS 血41 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000637", "turns": [{"role": "user", "text": "动手吗"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000638", "turns": [{"role": "user", "text": "该不该打"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000639", "turns": [{"role": "user", "text": "我这边火力太猛"}, {"role": "assistant", "text": "先别动，我把火力引开<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000640", "turns": [{"role": "user", "text": "我这边火力太猛"}, {"role": "assistant", "text": "我压着，你换位置<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000641", "turns": [{"role": "user", "text": "我中弹了"}, {"role": "assistant", "text": "慢慢退，我挡着<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000642", "turns": [{"role": "user", "text": "我搞不明白我这"}, {"role": "assistant", "text": "行不行你自己清楚，报个数<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000643", "turns": [{"role": "user", "text": "上还是退"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000644", "turns": [{"role": "user", "text": "我快被打崩了"}, {"role": "assistant", "text": "高台上去，我给你压<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000645", "turns": [{"role": "user", "text": "我这有点怪"}, {"role": "assistant", "text": "哪儿不好，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000646", "turns": [{"role": "user", "text": "我让人盯上了"}, {"role": "assistant", "text": "撑一下，我马上到<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000647", "turns": [{"role": "user", "text": "我这边有点事"}, {"role": "assistant", "text": "说清楚点，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000648", "turns": [{"role": "user", "text": "我情况不太好"}, {"role": "assistant", "text": "我看不到你的数，你自己报<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000649", "turns": [{"role": "user", "text": "我一动就挨打"}, {"role": "assistant", "text": "我压着，你换位置<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000650", "turns": [{"role": "user", "text": "我不太对劲"}, {"role": "assistant", "text": "报血和弹，我给你判断<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000651", "turns": [{"role": "user", "text": "推不推"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000652", "turns": [{"role": "user", "text": "[血19 弹11] 自己什么情况"}, {"role": "assistant", "text": "我血19弹11，还撑得住<sep><cmd>REPORT_STATUS 血19 弹11<eos>"}]}
+{"id": "SEED-GSTATE-000653", "turns": [{"role": "user", "text": "我好像有点问题"}, {"role": "assistant", "text": "什么问题，直说<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000654", "turns": [{"role": "user", "text": "我快断气了"}, {"role": "assistant", "text": "通道那边等我，我马上到<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000655", "turns": [{"role": "user", "text": "我被人压着"}, {"role": "assistant", "text": "墙后待着，我封他视线<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000656", "turns": [{"role": "user", "text": "要不要上"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000657", "turns": [{"role": "user", "text": "我伤得不轻"}, {"role": "assistant", "text": "先退到拐角，别硬顶<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000658", "turns": [{"role": "user", "text": "我红血了"}, {"role": "assistant", "text": "先退到拐角，别硬顶<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000659", "turns": [{"role": "user", "text": "我弹夹干了"}, {"role": "assistant", "text": "往我这边靠，我给你掩护<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000660", "turns": [{"role": "user", "text": "我血少了"}, {"role": "assistant", "text": "往回走，我接应你<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000661", "turns": [{"role": "user", "text": "[血46 弹30] 自己什么情况"}, {"role": "assistant", "text": "我血46弹30，还撑得住<sep><cmd>REPORT_STATUS 血46 弹30<eos>"}]}
+{"id": "SEED-GSTATE-000662", "turns": [{"role": "user", "text": "你经不经打"}, {"role": "assistant", "text": "抗揍，你躲我后面就行<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000663", "turns": [{"role": "user", "text": "歇会儿吗"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000664", "turns": [{"role": "user", "text": "我快被打了"}, {"role": "assistant", "text": "撑住，我马上过来<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000665", "turns": [{"role": "user", "text": "我被打了"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000666", "turns": [{"role": "user", "text": "我血不够厚"}, {"role": "assistant", "text": "血少就别冲前面，跟在我后面<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000667", "turns": [{"role": "user", "text": "来支援"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000668", "turns": [{"role": "user", "text": "我吃了几枪"}, {"role": "assistant", "text": "残血就下楼，我断后<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000669", "turns": [{"role": "user", "text": "我枪空了"}, {"role": "assistant", "text": "空了就退，我给你顶<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000670", "turns": [{"role": "user", "text": "我什么情况"}, {"role": "assistant", "text": "出什么事了，说清楚<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000671", "turns": [{"role": "user", "text": "还继续吗"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000672", "turns": [{"role": "user", "text": "打不打"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000673", "turns": [{"role": "user", "text": "我快流血死了"}, {"role": "assistant", "text": "残血就下楼，我断后<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000674", "turns": [{"role": "user", "text": "[血37 弹8] 自己什么情况"}, {"role": "assistant", "text": "血37弹8，能用<sep><cmd>REPORT_STATUS 血37 弹8<eos>"}]}
+{"id": "SEED-GSTATE-000675", "turns": [{"role": "user", "text": "我顶不住了兄弟"}, {"role": "assistant", "text": "往左靠，我过来了<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000676", "turns": [{"role": "user", "text": "我血快没了"}, {"role": "assistant", "text": "往回走，我接应你<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000677", "turns": [{"role": "user", "text": "我就剩一丝血"}, {"role": "assistant", "text": "血少就别冲前面，跟在我后面<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000678", "turns": [{"role": "user", "text": "[血32 弹4] 自己什么情况"}, {"role": "assistant", "text": "我血32弹4，还撑得住<sep><cmd>REPORT_STATUS 血32 弹4<eos>"}]}
+{"id": "SEED-GSTATE-000679", "turns": [{"role": "user", "text": "[血95 弹18] 自己什么情况"}, {"role": "assistant", "text": "血95弹18，能用<sep><cmd>REPORT_STATUS 血95 弹18<eos>"}]}
+{"id": "SEED-GSTATE-000680", "turns": [{"role": "user", "text": "[血44 弹5] 报下状态"}, {"role": "assistant", "text": "血44弹5<sep><cmd>REPORT_STATUS 血44 弹5<eos>"}]}
+{"id": "SEED-GSTATE-000681", "turns": [{"role": "user", "text": "支援一下"}, {"role": "assistant", "text": "马上到，别慌<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000682", "turns": [{"role": "user", "text": "我弹匣见底"}, {"role": "assistant", "text": "省着打，点射<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000683", "turns": [{"role": "user", "text": "我这边被打得抬不起头"}, {"role": "assistant", "text": "箱子后面别动，我顶<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000684", "turns": [{"role": "user", "text": "我要挂了"}, {"role": "assistant", "text": "往补给点跑，我掩护<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000685", "turns": [{"role": "user", "text": "来人帮我"}, {"role": "assistant", "text": "右边，我绕过去<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000686", "turns": [{"role": "user", "text": "打吗"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000687", "turns": [{"role": "user", "text": "我是不是有问题"}, {"role": "assistant", "text": "怎么不对，说具体<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000688", "turns": [{"role": "user", "text": "我这边快没了"}, {"role": "assistant", "text": "撑住，我马上过来<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000689", "turns": [{"role": "user", "text": "你怕不怕打"}, {"role": "assistant", "text": "能打好几波，你稳住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000690", "turns": [{"role": "user", "text": "我这情况有点复杂"}, {"role": "assistant", "text": "行不行你自己清楚，报个数<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000691", "turns": [{"role": "user", "text": "我一动就挨打"}, {"role": "assistant", "text": "墙后待着，我封他视线<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000692", "turns": [{"role": "user", "text": "要不要压"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000693", "turns": [{"role": "user", "text": "我掉血掉得厉害"}, {"role": "assistant", "text": "血不多就先躲墙后，我给你压着<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000694", "turns": [{"role": "user", "text": "我被压得动不了"}, {"role": "assistant", "text": "我这就压上去<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000695", "turns": [{"role": "user", "text": "来人啊"}, {"role": "assistant", "text": "通道口等我<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000696", "turns": [{"role": "user", "text": "你会不会坏"}, {"role": "assistant", "text": "能打好几波，你稳住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000697", "turns": [{"role": "user", "text": "来人接应"}, {"role": "assistant", "text": "坚持一下，我在路上<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000698", "turns": [{"role": "user", "text": "[血12 弹2] 自己什么情况"}, {"role": "assistant", "text": "我血12弹2，还撑得住<sep><cmd>REPORT_STATUS 血12 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000699", "turns": [{"role": "user", "text": "[血22 弹6] 自己什么情况"}, {"role": "assistant", "text": "血22弹6，能用<sep><cmd>REPORT_STATUS 血22 弹6<eos>"}]}
+{"id": "SEED-GSTATE-000700", "turns": [{"role": "user", "text": "还继续吗"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000701", "turns": [{"role": "user", "text": "你弹匣多大"}, {"role": "assistant", "text": "能打，你指哪我打哪<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000702", "turns": [{"role": "user", "text": "我弹药快没了"}, {"role": "assistant", "text": "先找掩体，别空手站着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000703", "turns": [{"role": "user", "text": "我血线很危险"}, {"role": "assistant", "text": "血少就别冲前面，跟在我后面<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000704", "turns": [{"role": "user", "text": "我这有点状况"}, {"role": "assistant", "text": "行不行你自己清楚，报个数<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000705", "turns": [{"role": "user", "text": "我弹快没了"}, {"role": "assistant", "text": "空了就退，我给你顶<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000706", "turns": [{"role": "user", "text": "[血32 弹1] 自己什么情况"}, {"role": "assistant", "text": "我血32弹1，还撑得住<sep><cmd>REPORT_STATUS 血32 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000707", "turns": [{"role": "user", "text": "[血37 弹5] 自己什么情况"}, {"role": "assistant", "text": "报一下：血37弹5<sep><cmd>REPORT_STATUS 血37 弹5<eos>"}]}
+{"id": "SEED-GSTATE-000708", "turns": [{"role": "user", "text": "我被打到了"}, {"role": "assistant", "text": "别恋战，先回血<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000709", "turns": [{"role": "user", "text": "有人冲我"}, {"role": "assistant", "text": "墙后待着，我封他视线<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000710", "turns": [{"role": "user", "text": "我没弹了"}, {"role": "assistant", "text": "别硬上，等我压住<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000711", "turns": [{"role": "user", "text": "[血48 弹1] 报下状态"}, {"role": "assistant", "text": "血48弹1，还行<sep><cmd>REPORT_STATUS 血48 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000712", "turns": [{"role": "user", "text": "我快倒了"}, {"role": "assistant", "text": "通道那边等我，我马上到<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000713", "turns": [{"role": "user", "text": "我状态怪怪的"}, {"role": "assistant", "text": "我看不到你的数，你自己报<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000714", "turns": [{"role": "user", "text": "我这边被压了"}, {"role": "assistant", "text": "先别动，我把火力引开<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000715", "turns": [{"role": "user", "text": "我挺不住了"}, {"role": "assistant", "text": "往后撤，我接你<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000716", "turns": [{"role": "user", "text": "我这样算好吗"}, {"role": "assistant", "text": "说具体点，我才能帮你<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000717", "turns": [{"role": "user", "text": "我这算正常吗"}, {"role": "assistant", "text": "报血和弹，我给你判断<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000718", "turns": [{"role": "user", "text": "过来支援"}, {"role": "assistant", "text": "我这就过去<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000719", "turns": [{"role": "user", "text": "你掉血疼吗"}, {"role": "assistant", "text": "行，别废话，上<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000720", "turns": [{"role": "user", "text": "[血83 弹7] 自己什么情况"}, {"role": "assistant", "text": "报一下：血83弹7<sep><cmd>REPORT_STATUS 血83 弹7<eos>"}]}
+{"id": "SEED-GSTATE-000721", "turns": [{"role": "user", "text": "[血58 弹17] 自己什么情况"}, {"role": "assistant", "text": "我血58弹17，还撑得住<sep><cmd>REPORT_STATUS 血58 弹17<eos>"}]}
+{"id": "SEED-GSTATE-000722", "turns": [{"role": "user", "text": "我弹快打光了"}, {"role": "assistant", "text": "空了就退，我给你顶<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000723", "turns": [{"role": "user", "text": "我中弹了"}, {"role": "assistant", "text": "去箱子后面，我给你掩护<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000724", "turns": [{"role": "user", "text": "我动不了"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000725", "turns": [{"role": "user", "text": "[血36 弹6] 自己什么情况"}, {"role": "assistant", "text": "报一下：血36弹6<sep><cmd>REPORT_STATUS 血36 弹6<eos>"}]}
+{"id": "SEED-GSTATE-000726", "turns": [{"role": "user", "text": "你会掉血吗"}, {"role": "assistant", "text": "厚，你放心打<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000727", "turns": [{"role": "user", "text": "歇会儿吗"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000728", "turns": [{"role": "user", "text": "你能挨打吗"}, {"role": "assistant", "text": "撑到你打完这局没问题<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000729", "turns": [{"role": "user", "text": "你怕疼吗"}, {"role": "assistant", "text": "擦破点皮，不碍事<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000730", "turns": [{"role": "user", "text": "[血45 弹5] 报下状态"}, {"role": "assistant", "text": "血45弹5，还行<sep><cmd>REPORT_STATUS 血45 弹5<eos>"}]}
+{"id": "SEED-GSTATE-000731", "turns": [{"role": "user", "text": "我这儿有点乱"}, {"role": "assistant", "text": "怎么不对，说具体<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000732", "turns": [{"role": "user", "text": "来帮个忙"}, {"role": "assistant", "text": "我这就过去<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000733", "turns": [{"role": "user", "text": "我快撑不下去"}, {"role": "assistant", "text": "撑住，我马上过来<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000734", "turns": [{"role": "user", "text": "[血14 弹2] 报下状态"}, {"role": "assistant", "text": "血14弹2，还行<sep><cmd>REPORT_STATUS 血14 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000735", "turns": [{"role": "user", "text": "我这点血顶不住"}, {"role": "assistant", "text": "残血就下楼，我断后<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000736", "turns": [{"role": "user", "text": "我好像有点问题"}, {"role": "assistant", "text": "哪不行，说清楚我才能帮你<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000737", "turns": [{"role": "user", "text": "你血多吗"}, {"role": "assistant", "text": "够打两波，你省着点我就能撑住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000738", "turns": [{"role": "user", "text": "你能扛几下"}, {"role": "assistant", "text": "厚，你放心打<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000739", "turns": [{"role": "user", "text": "你能扛几下"}, {"role": "assistant", "text": "撑到你打完这局没问题<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000740", "turns": [{"role": "user", "text": "搭把手"}, {"role": "assistant", "text": "右边，我绕过去<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000741", "turns": [{"role": "user", "text": "我这算啥情况"}, {"role": "assistant", "text": "什么问题，直说<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000742", "turns": [{"role": "user", "text": "[血91 弹18] 报下状态"}, {"role": "assistant", "text": "我这边血91弹18<sep><cmd>REPORT_STATUS 血91 弹18<eos>"}]}
+{"id": "SEED-GSTATE-000743", "turns": [{"role": "user", "text": "我被人压着"}, {"role": "assistant", "text": "我压着，你换位置<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000744", "turns": [{"role": "user", "text": "谁来搭把手"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000745", "turns": [{"role": "user", "text": "我血亏了"}, {"role": "assistant", "text": "门口先别站，往回撤<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000746", "turns": [{"role": "user", "text": "歇会儿吗"}, {"role": "assistant", "text": "我等你一句<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000747", "turns": [{"role": "user", "text": "要不要上"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000748", "turns": [{"role": "user", "text": "[血44 弹7] 报下状态"}, {"role": "assistant", "text": "血44弹7<sep><cmd>REPORT_STATUS 血44 弹7<eos>"}]}
+{"id": "SEED-GSTATE-000749", "turns": [{"role": "user", "text": "我被人盯着"}, {"role": "assistant", "text": "先别动，我把火力引开<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000750", "turns": [{"role": "user", "text": "我还行吗"}, {"role": "assistant", "text": "怎么不对，说具体<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000751", "turns": [{"role": "user", "text": "要不要打"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000752", "turns": [{"role": "user", "text": "[血33 弹0] 报下状态"}, {"role": "assistant", "text": "我这边血33弹0<sep><cmd>REPORT_STATUS 血33 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000753", "turns": [{"role": "user", "text": "[血79 弹30] 报下状态"}, {"role": "assistant", "text": "血79弹30，还行<sep><cmd>REPORT_STATUS 血79 弹30<eos>"}]}
+{"id": "SEED-GSTATE-000754", "turns": [{"role": "user", "text": "[血58 弹23] 自己什么情况"}, {"role": "assistant", "text": "我血58弹23，还撑得住<sep><cmd>REPORT_STATUS 血58 弹23<eos>"}]}
+{"id": "SEED-GSTATE-000755", "turns": [{"role": "user", "text": "我好像出问题了"}, {"role": "assistant", "text": "什么问题，直说<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000756", "turns": [{"role": "user", "text": "[血45 弹6] 报下状态"}, {"role": "assistant", "text": "血45弹6，还行<sep><cmd>REPORT_STATUS 血45 弹6<eos>"}]}
+{"id": "SEED-GSTATE-000757", "turns": [{"role": "user", "text": "[血13 弹29] 自己什么情况"}, {"role": "assistant", "text": "报一下：血13弹29<sep><cmd>REPORT_STATUS 血13 弹29<eos>"}]}
+{"id": "SEED-GSTATE-000758", "turns": [{"role": "user", "text": "[血55 弹28] 自己什么情况"}, {"role": "assistant", "text": "我血55弹28，还撑得住<sep><cmd>REPORT_STATUS 血55 弹28<eos>"}]}
+{"id": "SEED-GSTATE-000759", "turns": [{"role": "user", "text": "我要挂了"}, {"role": "assistant", "text": "往后撤，我接你<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000760", "turns": [{"role": "user", "text": "[血56 弹18] 报下状态"}, {"role": "assistant", "text": "血56弹18，还行<sep><cmd>REPORT_STATUS 血56 弹18<eos>"}]}
+{"id": "SEED-GSTATE-000761", "turns": [{"role": "user", "text": "能上吗"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000762", "turns": [{"role": "user", "text": "我血掉没了"}, {"role": "assistant", "text": "残血就下楼，我断后<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000763", "turns": [{"role": "user", "text": "你耐打吗"}, {"role": "assistant", "text": "不疼，我这不是肉长的<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000764", "turns": [{"role": "user", "text": "我子弹用完了"}, {"role": "assistant", "text": "没弹就退墙后，先换弹<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000765", "turns": [{"role": "user", "text": "推不推"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000766", "turns": [{"role": "user", "text": "来人接应"}, {"role": "assistant", "text": "往前压一点，我过来了<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000767", "turns": [{"role": "user", "text": "[血5 弹2] 自己什么情况"}, {"role": "assistant", "text": "报一下：血5弹2<sep><cmd>REPORT_STATUS 血5 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000768", "turns": [{"role": "user", "text": "我没弹了怎么办"}, {"role": "assistant", "text": "退后面，我顶着<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000769", "turns": [{"role": "user", "text": "我挺不住了"}, {"role": "assistant", "text": "通道那边等我，我马上到<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-GSTATE-000770", "turns": [{"role": "user", "text": "[血53 弹12] 报下状态"}, {"role": "assistant", "text": "血53弹12，还行<sep><cmd>REPORT_STATUS 血53 弹12<eos>"}]}
+{"id": "SEED-GSTATE-000771", "turns": [{"role": "user", "text": "谁来救一下"}, {"role": "assistant", "text": "我这就过去<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000772", "turns": [{"role": "user", "text": "我弹不多了"}, {"role": "assistant", "text": "没弹就退墙后，先换弹<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000773", "turns": [{"role": "user", "text": "要不要停"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000774", "turns": [{"role": "user", "text": "我红血了"}, {"role": "assistant", "text": "这波不值得，先撤<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000775", "turns": [{"role": "user", "text": "[血31 弹8] 自己什么情况"}, {"role": "assistant", "text": "报一下：血31弹8<sep><cmd>REPORT_STATUS 血31 弹8<eos>"}]}
+{"id": "SEED-GSTATE-000776", "turns": [{"role": "user", "text": "来接下我"}, {"role": "assistant", "text": "通道口等我<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-000777", "turns": [{"role": "user", "text": "我弹要空了"}, {"role": "assistant", "text": "先换弹，我给你看住<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000778", "turns": [{"role": "user", "text": "我快流干了"}, {"role": "assistant", "text": "先缩着，我给你清路<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000779", "turns": [{"role": "user", "text": "我一动就挨打"}, {"role": "assistant", "text": "箱子后面别动，我顶<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000780", "turns": [{"role": "user", "text": "[血91 弹24] 自己什么情况"}, {"role": "assistant", "text": "报一下：血91弹24<sep><cmd>REPORT_STATUS 血91 弹24<eos>"}]}
+{"id": "SEED-GSTATE-000781", "turns": [{"role": "user", "text": "我让人盯上了"}, {"role": "assistant", "text": "我给你挡，你找机会退<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000782", "turns": [{"role": "user", "text": "我这有点状况"}, {"role": "assistant", "text": "说具体点，我才能帮你<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000783", "turns": [{"role": "user", "text": "我血皮了"}, {"role": "assistant", "text": "别恋战，先回血<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000784", "turns": [{"role": "user", "text": "[血9 弹2] 自己什么情况"}, {"role": "assistant", "text": "血9弹2，能用<sep><cmd>REPORT_STATUS 血9 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000785", "turns": [{"role": "user", "text": "我快死了"}, {"role": "assistant", "text": "往补给点跑，我掩护<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000786", "turns": [{"role": "user", "text": "我枪里没东西了"}, {"role": "assistant", "text": "打光就去箱子后面装<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000787", "turns": [{"role": "user", "text": "我怎么了"}, {"role": "assistant", "text": "哪不行，说清楚我才能帮你<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000788", "turns": [{"role": "user", "text": "你血多不多"}, {"role": "assistant", "text": "擦破点皮，不碍事<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000789", "turns": [{"role": "user", "text": "我就剩一丝血"}, {"role": "assistant", "text": "躲好，别让人补刀<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000790", "turns": [{"role": "user", "text": "我不太对劲"}, {"role": "assistant", "text": "你自己不知道吗，报个血和弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000791", "turns": [{"role": "user", "text": "我还行吗"}, {"role": "assistant", "text": "什么问题，直说<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000792", "turns": [{"role": "user", "text": "[血46 弹25] 自己什么情况"}, {"role": "assistant", "text": "我血46弹25，还撑得住<sep><cmd>REPORT_STATUS 血46 弹25<eos>"}]}
+{"id": "SEED-GSTATE-000793", "turns": [{"role": "user", "text": "我血不多了啊"}, {"role": "assistant", "text": "别硬顶，先退<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000794", "turns": [{"role": "user", "text": "我弹不够打"}, {"role": "assistant", "text": "别硬上，等我压住<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000795", "turns": [{"role": "user", "text": "[血98 弹9] 报下状态"}, {"role": "assistant", "text": "血98弹9<sep><cmd>REPORT_STATUS 血98 弹9<eos>"}]}
+{"id": "SEED-GSTATE-000796", "turns": [{"role": "user", "text": "我没弹了怎么办"}, {"role": "assistant", "text": "省着打，点射<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000797", "turns": [{"role": "user", "text": "要不要上"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000798", "turns": [{"role": "user", "text": "你血条长吗"}, {"role": "assistant", "text": "抗揍，你躲我后面就行<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000799", "turns": [{"role": "user", "text": "我血几乎空了"}, {"role": "assistant", "text": "别硬顶，先退<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000800", "turns": [{"role": "user", "text": "[血49 弹4] 自己什么情况"}, {"role": "assistant", "text": "我血49弹4，还撑得住<sep><cmd>REPORT_STATUS 血49 弹4<eos>"}]}
+{"id": "SEED-GSTATE-000801", "turns": [{"role": "user", "text": "我讲不明白"}, {"role": "assistant", "text": "哪不行，说清楚我才能帮你<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000802", "turns": [{"role": "user", "text": "你能打几波"}, {"role": "assistant", "text": "厚，你放心打<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000803", "turns": [{"role": "user", "text": "我快完了"}, {"role": "assistant", "text": "别慌，我这就到<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000804", "turns": [{"role": "user", "text": "谁来搭把手"}, {"role": "assistant", "text": "马上到，别慌<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000805", "turns": [{"role": "user", "text": "[血81 弹23] 自己什么情况"}, {"role": "assistant", "text": "血81弹23，能用<sep><cmd>REPORT_STATUS 血81 弹23<eos>"}]}
+{"id": "SEED-GSTATE-000806", "turns": [{"role": "user", "text": "我打光了弹"}, {"role": "assistant", "text": "退后面，我顶着<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000807", "turns": [{"role": "user", "text": "[血39 弹0] 报下状态"}, {"role": "assistant", "text": "血39弹0，还行<sep><cmd>REPORT_STATUS 血39 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000808", "turns": [{"role": "user", "text": "过来接我"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000809", "turns": [{"role": "user", "text": "需要帮忙"}, {"role": "assistant", "text": "左边，我冲过来<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000810", "turns": [{"role": "user", "text": "[血56 弹29] 自己什么情况"}, {"role": "assistant", "text": "报一下：血56弹29<sep><cmd>REPORT_STATUS 血56 弹29<eos>"}]}
+{"id": "SEED-GSTATE-000811", "turns": [{"role": "user", "text": "[血2 弹3] 报下状态"}, {"role": "assistant", "text": "血2弹3，还行<sep><cmd>REPORT_STATUS 血2 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000812", "turns": [{"role": "user", "text": "你血量高吗"}, {"role": "assistant", "text": "会，但我不怕，你别管我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000813", "turns": [{"role": "user", "text": "[血16 弹2] 自己什么情况"}, {"role": "assistant", "text": "报一下：血16弹2<sep><cmd>REPORT_STATUS 血16 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000814", "turns": [{"role": "user", "text": "你耐不耐揍"}, {"role": "assistant", "text": "还有，够你使唤<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000815", "turns": [{"role": "user", "text": "过来帮我一把"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-000816", "turns": [{"role": "user", "text": "[血8 弹1] 报下状态"}, {"role": "assistant", "text": "血8弹1，还行<sep><cmd>REPORT_STATUS 血8 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000817", "turns": [{"role": "user", "text": "动不动手"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000818", "turns": [{"role": "user", "text": "要不要干"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000819", "turns": [{"role": "user", "text": "我快被打死了"}, {"role": "assistant", "text": "先上楼，我堵门口<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000820", "turns": [{"role": "user", "text": "[血94 弹14] 报下状态"}, {"role": "assistant", "text": "血94弹14，还行<sep><cmd>REPORT_STATUS 血94 弹14<eos>"}]}
+{"id": "SEED-GSTATE-000821", "turns": [{"role": "user", "text": "[血3 弹0] 报下状态"}, {"role": "assistant", "text": "血3弹0，还行<sep><cmd>REPORT_STATUS 血3 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000822", "turns": [{"role": "user", "text": "[血10 弹1] 报下状态"}, {"role": "assistant", "text": "我这边血10弹1<sep><cmd>REPORT_STATUS 血10 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000823", "turns": [{"role": "user", "text": "搭把手"}, {"role": "assistant", "text": "左边，我冲过来<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000824", "turns": [{"role": "user", "text": "我这边有点问题"}, {"role": "assistant", "text": "报血和弹，我给你判断<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000825", "turns": [{"role": "user", "text": "我顶不住了兄弟"}, {"role": "assistant", "text": "别慌，我这就到<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000826", "turns": [{"role": "user", "text": "我在挨打"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000827", "turns": [{"role": "user", "text": "[血14 弹27] 自己什么情况"}, {"role": "assistant", "text": "报一下：血14弹27<sep><cmd>REPORT_STATUS 血14 弹27<eos>"}]}
+{"id": "SEED-GSTATE-000828", "turns": [{"role": "user", "text": "该打吗"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000829", "turns": [{"role": "user", "text": "[血99 弹5] 报下状态"}, {"role": "assistant", "text": "我这边血99弹5<sep><cmd>REPORT_STATUS 血99 弹5<eos>"}]}
+{"id": "SEED-GSTATE-000830", "turns": [{"role": "user", "text": "我这算正常吗"}, {"role": "assistant", "text": "什么问题，直说<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000831", "turns": [{"role": "user", "text": "我这有点状况"}, {"role": "assistant", "text": "我看不到你的数，你自己报<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000832", "turns": [{"role": "user", "text": "[血42 弹6] 自己什么情况"}, {"role": "assistant", "text": "我血42弹6，还撑得住<sep><cmd>REPORT_STATUS 血42 弹6<eos>"}]}
+{"id": "SEED-GSTATE-000833", "turns": [{"role": "user", "text": "搭把手"}, {"role": "assistant", "text": "门口等着，我马上到<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000834", "turns": [{"role": "user", "text": "我弹光了"}, {"role": "assistant", "text": "空了就退，我给你顶<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000835", "turns": [{"role": "user", "text": "我这边被压了"}, {"role": "assistant", "text": "我给你挡，你找机会退<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000836", "turns": [{"role": "user", "text": "我快被打穿了"}, {"role": "assistant", "text": "撑住，我马上过来<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000837", "turns": [{"role": "user", "text": "我残血了"}, {"role": "assistant", "text": "躲好，别让人补刀<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000838", "turns": [{"role": "user", "text": "[血96 弹14] 报下状态"}, {"role": "assistant", "text": "我这边血96弹14<sep><cmd>REPORT_STATUS 血96 弹14<eos>"}]}
+{"id": "SEED-GSTATE-000839", "turns": [{"role": "user", "text": "我弹尽了"}, {"role": "assistant", "text": "弹不多就别扫射<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000840", "turns": [{"role": "user", "text": "要不要冲"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000841", "turns": [{"role": "user", "text": "[血31 弹12] 报下状态"}, {"role": "assistant", "text": "血31弹12，还行<sep><cmd>REPORT_STATUS 血31 弹12<eos>"}]}
+{"id": "SEED-GSTATE-000842", "turns": [{"role": "user", "text": "我被人堵了"}, {"role": "assistant", "text": "撑一下，我马上到<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000843", "turns": [{"role": "user", "text": "我血不多了"}, {"role": "assistant", "text": "血少就别冲前面，跟在我后面<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000844", "turns": [{"role": "user", "text": "[血66 弹29] 报下状态"}, {"role": "assistant", "text": "血66弹29<sep><cmd>REPORT_STATUS 血66 弹29<eos>"}]}
+{"id": "SEED-GSTATE-000845", "turns": [{"role": "user", "text": "快点来人"}, {"role": "assistant", "text": "往后看，我到了<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000846", "turns": [{"role": "user", "text": "继续吗"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000847", "turns": [{"role": "user", "text": "我掉血掉得厉害"}, {"role": "assistant", "text": "残血就下楼，我断后<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000848", "turns": [{"role": "user", "text": "我快守不住"}, {"role": "assistant", "text": "回出生点，我断后<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000849", "turns": [{"role": "user", "text": "[血75 弹27] 报下状态"}, {"role": "assistant", "text": "我这边血75弹27<sep><cmd>REPORT_STATUS 血75 弹27<eos>"}]}
+{"id": "SEED-GSTATE-000850", "turns": [{"role": "user", "text": "能打吗"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000851", "turns": [{"role": "user", "text": "要不要停"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000852", "turns": [{"role": "user", "text": "我快被压死了"}, {"role": "assistant", "text": "通道那边等我，我马上到<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000853", "turns": [{"role": "user", "text": "我在挨火力"}, {"role": "assistant", "text": "箱子后面别动，我顶<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000854", "turns": [{"role": "user", "text": "我血不太够"}, {"role": "assistant", "text": "这波不值得，先撤<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000855", "turns": [{"role": "user", "text": "血快见底了"}, {"role": "assistant", "text": "慢慢退，我挡着<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000856", "turns": [{"role": "user", "text": "我这有点怪"}, {"role": "assistant", "text": "出什么事了，说清楚<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000857", "turns": [{"role": "user", "text": "要不要推"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000858", "turns": [{"role": "user", "text": "我快被端了"}, {"role": "assistant", "text": "别慌，我这就到<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000859", "turns": [{"role": "user", "text": "我快被堵死了"}, {"role": "assistant", "text": "高台上去，我给你压<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000860", "turns": [{"role": "user", "text": "我枪里没东西了"}, {"role": "assistant", "text": "先退，我给你拖时间<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000861", "turns": [{"role": "user", "text": "[血15 弹29] 自己什么情况"}, {"role": "assistant", "text": "我血15弹29，还撑得住<sep><cmd>REPORT_STATUS 血15 弹29<eos>"}]}
+{"id": "SEED-GSTATE-000862", "turns": [{"role": "user", "text": "过来接我"}, {"role": "assistant", "text": "门口等着，我马上到<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000863", "turns": [{"role": "user", "text": "我子弹打光"}, {"role": "assistant", "text": "弹不多就别扫射<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000864", "turns": [{"role": "user", "text": "[血75 弹25] 报下状态"}, {"role": "assistant", "text": "血75弹25<sep><cmd>REPORT_STATUS 血75 弹25<eos>"}]}
+{"id": "SEED-GSTATE-000865", "turns": [{"role": "user", "text": "谁过来"}, {"role": "assistant", "text": "路口等我，马上到<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000866", "turns": [{"role": "user", "text": "[血85 弹27] 自己什么情况"}, {"role": "assistant", "text": "血85弹27，能用<sep><cmd>REPORT_STATUS 血85 弹27<eos>"}]}
+{"id": "SEED-GSTATE-000867", "turns": [{"role": "user", "text": "我出状况了"}, {"role": "assistant", "text": "哪方面，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000868", "turns": [{"role": "user", "text": "我红血了"}, {"role": "assistant", "text": "血不多就先躲墙后，我给你压着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000869", "turns": [{"role": "user", "text": "你血条厚吗"}, {"role": "assistant", "text": "耐打，别操心我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000870", "turns": [{"role": "user", "text": "我快不行了兄弟"}, {"role": "assistant", "text": "往左靠，我过来了<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000871", "turns": [{"role": "user", "text": "我有点麻烦"}, {"role": "assistant", "text": "说清楚点，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000872", "turns": [{"role": "user", "text": "[血36 弹18] 报下状态"}, {"role": "assistant", "text": "我这边血36弹18<sep><cmd>REPORT_STATUS 血36 弹18<eos>"}]}
+{"id": "SEED-GSTATE-000873", "turns": [{"role": "user", "text": "[血7 弹1] 报下状态"}, {"role": "assistant", "text": "血7弹1<sep><cmd>REPORT_STATUS 血7 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000874", "turns": [{"role": "user", "text": "快点来"}, {"role": "assistant", "text": "门口等着，我马上到<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000875", "turns": [{"role": "user", "text": "快点过来"}, {"role": "assistant", "text": "右边，我绕过去<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000876", "turns": [{"role": "user", "text": "我被架住了"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000877", "turns": [{"role": "user", "text": "我残血了"}, {"role": "assistant", "text": "血少就别冲前面，跟在我后面<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000878", "turns": [{"role": "user", "text": "动不动手"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000879", "turns": [{"role": "user", "text": "[血95 弹30] 报下状态"}, {"role": "assistant", "text": "血95弹30<sep><cmd>REPORT_STATUS 血95 弹30<eos>"}]}
+{"id": "SEED-GSTATE-000880", "turns": [{"role": "user", "text": "要不要撤"}, {"role": "assistant", "text": "我等你一句<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000881", "turns": [{"role": "user", "text": "我在挨火力"}, {"role": "assistant", "text": "我压着，你换位置<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000882", "turns": [{"role": "user", "text": "我这边不太对"}, {"role": "assistant", "text": "说具体点，我才能帮你<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000883", "turns": [{"role": "user", "text": "我血薄"}, {"role": "assistant", "text": "先退到拐角，别硬顶<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000884", "turns": [{"role": "user", "text": "来个帮手"}, {"role": "assistant", "text": "往后看，我到了<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000885", "turns": [{"role": "user", "text": "我血少了"}, {"role": "assistant", "text": "血少就别冲前面，跟在我后面<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000886", "turns": [{"role": "user", "text": "你能扛住吗"}, {"role": "assistant", "text": "顶得住，你放心往前<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000887", "turns": [{"role": "user", "text": "我被压住了"}, {"role": "assistant", "text": "我压着，你换位置<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000888", "turns": [{"role": "user", "text": "你血条长吗"}, {"role": "assistant", "text": "顶得住，你放心往前<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000889", "turns": [{"role": "user", "text": "我情况不太好"}, {"role": "assistant", "text": "你自己不知道吗，报个血和弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000890", "turns": [{"role": "user", "text": "[血26 弹0] 自己什么情况"}, {"role": "assistant", "text": "我血26弹0，还撑得住<sep><cmd>REPORT_STATUS 血26 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000891", "turns": [{"role": "user", "text": "我弹夹打空了"}, {"role": "assistant", "text": "没弹就退墙后，先换弹<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000892", "turns": [{"role": "user", "text": "[血96 弹27] 报下状态"}, {"role": "assistant", "text": "血96弹27<sep><cmd>REPORT_STATUS 血96 弹27<eos>"}]}
+{"id": "SEED-GSTATE-000893", "turns": [{"role": "user", "text": "我这边压力大"}, {"role": "assistant", "text": "我这就压上去<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000894", "turns": [{"role": "user", "text": "你会不会死"}, {"role": "assistant", "text": "不疼，就是零件有点响<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000895", "turns": [{"role": "user", "text": "我血不剩多少"}, {"role": "assistant", "text": "去箱子后面，我给你掩护<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000896", "turns": [{"role": "user", "text": "我被人打了"}, {"role": "assistant", "text": "撑一下，我马上到<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000897", "turns": [{"role": "user", "text": "帮个忙"}, {"role": "assistant", "text": "左边，我冲过来<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000898", "turns": [{"role": "user", "text": "你经打吗"}, {"role": "assistant", "text": "撑到你打完这局没问题<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000899", "turns": [{"role": "user", "text": "我这边被打得抬不起头"}, {"role": "assistant", "text": "我压着，你换位置<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000900", "turns": [{"role": "user", "text": "我这样行吗"}, {"role": "assistant", "text": "报血和弹，我给你判断<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000901", "turns": [{"role": "user", "text": "我快被端了"}, {"role": "assistant", "text": "往右退，我接你<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000902", "turns": [{"role": "user", "text": "来搭把手"}, {"role": "assistant", "text": "通道口等我<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000903", "turns": [{"role": "user", "text": "我血不多了啊"}, {"role": "assistant", "text": "退到后面，我顶这波<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000904", "turns": [{"role": "user", "text": "我被人封了"}, {"role": "assistant", "text": "墙后待着，我封他视线<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000905", "turns": [{"role": "user", "text": "我快守不住"}, {"role": "assistant", "text": "往补给点跑，我掩护<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000906", "turns": [{"role": "user", "text": "我搞不清状况"}, {"role": "assistant", "text": "哪方面，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000907", "turns": [{"role": "user", "text": "我快守不住这里"}, {"role": "assistant", "text": "通道那边等我，我马上到<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000908", "turns": [{"role": "user", "text": "来搭把手啊"}, {"role": "assistant", "text": "我这就过去<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-000909", "turns": [{"role": "user", "text": "[血94 弹28] 报下状态"}, {"role": "assistant", "text": "血94弹28，还行<sep><cmd>REPORT_STATUS 血94 弹28<eos>"}]}
+{"id": "SEED-GSTATE-000910", "turns": [{"role": "user", "text": "我出状况了"}, {"role": "assistant", "text": "说具体点，我才能帮你<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000911", "turns": [{"role": "user", "text": "过来帮个忙"}, {"role": "assistant", "text": "坚持一下，我在路上<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000912", "turns": [{"role": "user", "text": "[血67 弹23] 报下状态"}, {"role": "assistant", "text": "血67弹23，还行<sep><cmd>REPORT_STATUS 血67 弹23<eos>"}]}
+{"id": "SEED-GSTATE-000913", "turns": [{"role": "user", "text": "我打光了弹"}, {"role": "assistant", "text": "弹不多就别扫射<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000914", "turns": [{"role": "user", "text": "我伤得不轻"}, {"role": "assistant", "text": "这波不值得，先撤<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000915", "turns": [{"role": "user", "text": "我这不知道怎么了"}, {"role": "assistant", "text": "说清楚点，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000916", "turns": [{"role": "user", "text": "你会不会死"}, {"role": "assistant", "text": "能打，你指哪我打哪<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000917", "turns": [{"role": "user", "text": "我血不多了快掩护"}, {"role": "assistant", "text": "去箱子后面，我给你掩护<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000918", "turns": [{"role": "user", "text": "我这边乱"}, {"role": "assistant", "text": "报血和弹，我给你判断<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000919", "turns": [{"role": "user", "text": "[血6 弹1] 报下状态"}, {"role": "assistant", "text": "血6弹1，还行<sep><cmd>REPORT_STATUS 血6 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000920", "turns": [{"role": "user", "text": "我危险了"}, {"role": "assistant", "text": "别慌，我这就到<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000921", "turns": [{"role": "user", "text": "[血20 弹1] 自己什么情况"}, {"role": "assistant", "text": "我血20弹1，还撑得住<sep><cmd>REPORT_STATUS 血20 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000922", "turns": [{"role": "user", "text": "[血28 弹7] 报下状态"}, {"role": "assistant", "text": "血28弹7<sep><cmd>REPORT_STATUS 血28 弹7<eos>"}]}
+{"id": "SEED-GSTATE-000923", "turns": [{"role": "user", "text": "过来支援"}, {"role": "assistant", "text": "马上到，别慌<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000924", "turns": [{"role": "user", "text": "我快撑不下去"}, {"role": "assistant", "text": "往我这边跑，我给你挡<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-000925", "turns": [{"role": "user", "text": "我状态怪怪的"}, {"role": "assistant", "text": "报血和弹，我给你判断<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000926", "turns": [{"role": "user", "text": "[血2 弹2] 自己什么情况"}, {"role": "assistant", "text": "我血2弹2，还撑得住<sep><cmd>REPORT_STATUS 血2 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000927", "turns": [{"role": "user", "text": "我快没命了"}, {"role": "assistant", "text": "通道那边等我，我马上到<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000928", "turns": [{"role": "user", "text": "谁搭把手"}, {"role": "assistant", "text": "高台那边，我这就去<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000929", "turns": [{"role": "user", "text": "我快被堵死了"}, {"role": "assistant", "text": "先上楼，我堵门口<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-000930", "turns": [{"role": "user", "text": "[血95 弹10] 报下状态"}, {"role": "assistant", "text": "血95弹10，还行<sep><cmd>REPORT_STATUS 血95 弹10<eos>"}]}
+{"id": "SEED-GSTATE-000931", "turns": [{"role": "user", "text": "你会不会疼"}, {"role": "assistant", "text": "我一身铁，抗打，你放心冲<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000932", "turns": [{"role": "user", "text": "[血69 弹17] 自己什么情况"}, {"role": "assistant", "text": "血69弹17，能用<sep><cmd>REPORT_STATUS 血69 弹17<eos>"}]}
+{"id": "SEED-GSTATE-000933", "turns": [{"role": "user", "text": "我血量见底"}, {"role": "assistant", "text": "别硬顶，先退<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000934", "turns": [{"role": "user", "text": "我快死了"}, {"role": "assistant", "text": "回出生点，我断后<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-GSTATE-000935", "turns": [{"role": "user", "text": "我快死了"}, {"role": "assistant", "text": "高台上去，我给你压<sep><cmd>REQUEST_SUPPORT 地点出生点<eos>"}]}
+{"id": "SEED-GSTATE-000936", "turns": [{"role": "user", "text": "我血亏了"}, {"role": "assistant", "text": "别恋战，先回血<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000937", "turns": [{"role": "user", "text": "[血93 弹27] 自己什么情况"}, {"role": "assistant", "text": "我血93弹27，还撑得住<sep><cmd>REPORT_STATUS 血93 弹27<eos>"}]}
+{"id": "SEED-GSTATE-000938", "turns": [{"role": "user", "text": "[血68 弹30] 自己什么情况"}, {"role": "assistant", "text": "报一下：血68弹30<sep><cmd>REPORT_STATUS 血68 弹30<eos>"}]}
+{"id": "SEED-GSTATE-000939", "turns": [{"role": "user", "text": "我讲不明白"}, {"role": "assistant", "text": "哪儿不好，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000940", "turns": [{"role": "user", "text": "[血89 弹8] 自己什么情况"}, {"role": "assistant", "text": "报一下：血89弹8<sep><cmd>REPORT_STATUS 血89 弹8<eos>"}]}
+{"id": "SEED-GSTATE-000941", "turns": [{"role": "user", "text": "我弹匣见底"}, {"role": "assistant", "text": "退后面，我顶着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-000942", "turns": [{"role": "user", "text": "我受伤了"}, {"role": "assistant", "text": "去箱子后面，我给你掩护<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000943", "turns": [{"role": "user", "text": "我被压住了"}, {"role": "assistant", "text": "箱子后面别动，我顶<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000944", "turns": [{"role": "user", "text": "[血27 弹4] 报下状态"}, {"role": "assistant", "text": "血27弹4，还行<sep><cmd>REPORT_STATUS 血27 弹4<eos>"}]}
+{"id": "SEED-GSTATE-000945", "turns": [{"role": "user", "text": "[血60 弹25] 报下状态"}, {"role": "assistant", "text": "血60弹25<sep><cmd>REPORT_STATUS 血60 弹25<eos>"}]}
+{"id": "SEED-GSTATE-000946", "turns": [{"role": "user", "text": "我血低"}, {"role": "assistant", "text": "血不多就先躲墙后，我给你压着<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000947", "turns": [{"role": "user", "text": "我这边出事了"}, {"role": "assistant", "text": "说具体点，我才能帮你<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000948", "turns": [{"role": "user", "text": "我这边有点问题"}, {"role": "assistant", "text": "你自己不知道吗，报个血和弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000949", "turns": [{"role": "user", "text": "[血92 弹28] 自己什么情况"}, {"role": "assistant", "text": "报一下：血92弹28<sep><cmd>REPORT_STATUS 血92 弹28<eos>"}]}
+{"id": "SEED-GSTATE-000950", "turns": [{"role": "user", "text": "[血77 弹16] 报下状态"}, {"role": "assistant", "text": "血77弹16<sep><cmd>REPORT_STATUS 血77 弹16<eos>"}]}
+{"id": "SEED-GSTATE-000951", "turns": [{"role": "user", "text": "[血34 弹5] 自己什么情况"}, {"role": "assistant", "text": "报一下：血34弹5<sep><cmd>REPORT_STATUS 血34 弹5<eos>"}]}
+{"id": "SEED-GSTATE-000952", "turns": [{"role": "user", "text": "需要帮忙"}, {"role": "assistant", "text": "门口等着，我马上到<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000953", "turns": [{"role": "user", "text": "我被打到了"}, {"role": "assistant", "text": "慢慢退，我挡着<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000954", "turns": [{"role": "user", "text": "[血6 弹26] 报下状态"}, {"role": "assistant", "text": "血6弹26<sep><cmd>REPORT_STATUS 血6 弹26<eos>"}]}
+{"id": "SEED-GSTATE-000955", "turns": [{"role": "user", "text": "我被人架着"}, {"role": "assistant", "text": "掉血就先缩，我给你看着<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000956", "turns": [{"role": "user", "text": "来帮我"}, {"role": "assistant", "text": "通道口等我<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-000957", "turns": [{"role": "user", "text": "[血22 弹2] 自己什么情况"}, {"role": "assistant", "text": "报一下：血22弹2<sep><cmd>REPORT_STATUS 血22 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000958", "turns": [{"role": "user", "text": "[血3 弹6] 报下状态"}, {"role": "assistant", "text": "血3弹6<sep><cmd>REPORT_STATUS 血3 弹6<eos>"}]}
+{"id": "SEED-GSTATE-000959", "turns": [{"role": "user", "text": "赶紧来个人"}, {"role": "assistant", "text": "左边，我冲过来<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-000960", "turns": [{"role": "user", "text": "我这边有火力"}, {"role": "assistant", "text": "我这就压上去<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000961", "turns": [{"role": "user", "text": "我快被打崩了"}, {"role": "assistant", "text": "往左靠，我过来了<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-000962", "turns": [{"role": "user", "text": "我伤着了"}, {"role": "assistant", "text": "慢慢退，我挡着<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000963", "turns": [{"role": "user", "text": "我没弹了怎么办"}, {"role": "assistant", "text": "先换弹，我给你看住<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000964", "turns": [{"role": "user", "text": "我有点不对劲"}, {"role": "assistant", "text": "哪不行，说清楚我才能帮你<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000965", "turns": [{"role": "user", "text": "我血不够厚"}, {"role": "assistant", "text": "躲好，别让人补刀<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-000966", "turns": [{"role": "user", "text": "我有点问题"}, {"role": "assistant", "text": "行不行你自己清楚，报个数<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000967", "turns": [{"role": "user", "text": "我情况说不清"}, {"role": "assistant", "text": "我看不到你的数，你自己报<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000968", "turns": [{"role": "user", "text": "我让人盯上了"}, {"role": "assistant", "text": "我这就压上去<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000969", "turns": [{"role": "user", "text": "我一露头就挨打"}, {"role": "assistant", "text": "墙后待着，我封他视线<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000970", "turns": [{"role": "user", "text": "打还是撤"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000971", "turns": [{"role": "user", "text": "[血16 弹0] 报下状态"}, {"role": "assistant", "text": "血16弹0<sep><cmd>REPORT_STATUS 血16 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000972", "turns": [{"role": "user", "text": "我说不清"}, {"role": "assistant", "text": "哪不行，说清楚我才能帮你<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000973", "turns": [{"role": "user", "text": "[血56 弹10] 自己什么情况"}, {"role": "assistant", "text": "血56弹10，能用<sep><cmd>REPORT_STATUS 血56 弹10<eos>"}]}
+{"id": "SEED-GSTATE-000974", "turns": [{"role": "user", "text": "我这边有点事"}, {"role": "assistant", "text": "什么问题，直说<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000975", "turns": [{"role": "user", "text": "我不太行了不知道为啥"}, {"role": "assistant", "text": "说具体点，我才能帮你<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000976", "turns": [{"role": "user", "text": "[血57 弹10] 报下状态"}, {"role": "assistant", "text": "血57弹10<sep><cmd>REPORT_STATUS 血57 弹10<eos>"}]}
+{"id": "SEED-GSTATE-000977", "turns": [{"role": "user", "text": "[血18 弹1] 自己什么情况"}, {"role": "assistant", "text": "报一下：血18弹1<sep><cmd>REPORT_STATUS 血18 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000978", "turns": [{"role": "user", "text": "[血20 弹0] 报下状态"}, {"role": "assistant", "text": "血20弹0<sep><cmd>REPORT_STATUS 血20 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000979", "turns": [{"role": "user", "text": "[血32 弹2] 报下状态"}, {"role": "assistant", "text": "血32弹2<sep><cmd>REPORT_STATUS 血32 弹2<eos>"}]}
+{"id": "SEED-GSTATE-000980", "turns": [{"role": "user", "text": "你受伤了没"}, {"role": "assistant", "text": "抗揍，你躲我后面就行<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000981", "turns": [{"role": "user", "text": "过来帮个忙"}, {"role": "assistant", "text": "往前压一点，我过来了<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-000982", "turns": [{"role": "user", "text": "[血28 弹6] 自己什么情况"}, {"role": "assistant", "text": "我血28弹6，还撑得住<sep><cmd>REPORT_STATUS 血28 弹6<eos>"}]}
+{"id": "SEED-GSTATE-000983", "turns": [{"role": "user", "text": "血快见底了"}, {"role": "assistant", "text": "往回走，我接应你<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-000984", "turns": [{"role": "user", "text": "你能挨打吗"}, {"role": "assistant", "text": "不疼，我这不是肉长的<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000985", "turns": [{"role": "user", "text": "[血96 弹28] 自己什么情况"}, {"role": "assistant", "text": "我血96弹28，还撑得住<sep><cmd>REPORT_STATUS 血96 弹28<eos>"}]}
+{"id": "SEED-GSTATE-000986", "turns": [{"role": "user", "text": "动手吗"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-000987", "turns": [{"role": "user", "text": "我这边乱"}, {"role": "assistant", "text": "什么问题，直说<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-000988", "turns": [{"role": "user", "text": "我在挨打"}, {"role": "assistant", "text": "墙后待着，我封他视线<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-000989", "turns": [{"role": "user", "text": "我被人瞄着"}, {"role": "assistant", "text": "我给你挡，你找机会退<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-000990", "turns": [{"role": "user", "text": "我弹不够打"}, {"role": "assistant", "text": "往我这边靠，我给你掩护<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-000991", "turns": [{"role": "user", "text": "[血69 弹15] 自己什么情况"}, {"role": "assistant", "text": "血69弹15，能用<sep><cmd>REPORT_STATUS 血69 弹15<eos>"}]}
+{"id": "SEED-GSTATE-000992", "turns": [{"role": "user", "text": "[血19 弹0] 自己什么情况"}, {"role": "assistant", "text": "血19弹0，能用<sep><cmd>REPORT_STATUS 血19 弹0<eos>"}]}
+{"id": "SEED-GSTATE-000993", "turns": [{"role": "user", "text": "[血35 弹1] 自己什么情况"}, {"role": "assistant", "text": "血35弹1，能用<sep><cmd>REPORT_STATUS 血35 弹1<eos>"}]}
+{"id": "SEED-GSTATE-000994", "turns": [{"role": "user", "text": "我被打到了"}, {"role": "assistant", "text": "往回走，我接应你<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-000995", "turns": [{"role": "user", "text": "[血8 弹3] 报下状态"}, {"role": "assistant", "text": "血8弹3<sep><cmd>REPORT_STATUS 血8 弹3<eos>"}]}
+{"id": "SEED-GSTATE-000996", "turns": [{"role": "user", "text": "我这边要崩"}, {"role": "assistant", "text": "往右退，我接你<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-000997", "turns": [{"role": "user", "text": "你会掉血吗"}, {"role": "assistant", "text": "耐打，别操心我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000998", "turns": [{"role": "user", "text": "你耐不耐揍"}, {"role": "assistant", "text": "弹够，你尽管喊<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-000999", "turns": [{"role": "user", "text": "打不打啊"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001000", "turns": [{"role": "user", "text": "[血33 弹7] 自己什么情况"}, {"role": "assistant", "text": "我血33弹7，还撑得住<sep><cmd>REPORT_STATUS 血33 弹7<eos>"}]}
+{"id": "SEED-GSTATE-001001", "turns": [{"role": "user", "text": "来搭把手啊"}, {"role": "assistant", "text": "马上到，别慌<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-001002", "turns": [{"role": "user", "text": "冲不冲"}, {"role": "assistant", "text": "我等你一句<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001003", "turns": [{"role": "user", "text": "我在被打"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-001004", "turns": [{"role": "user", "text": "我弹不够了"}, {"role": "assistant", "text": "往我这边靠，我给你掩护<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001005", "turns": [{"role": "user", "text": "要不要打"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001006", "turns": [{"role": "user", "text": "我状态不好"}, {"role": "assistant", "text": "怎么不对，说具体<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001007", "turns": [{"role": "user", "text": "[血98 弹19] 自己什么情况"}, {"role": "assistant", "text": "报一下：血98弹19<sep><cmd>REPORT_STATUS 血98 弹19<eos>"}]}
+{"id": "SEED-GSTATE-001008", "turns": [{"role": "user", "text": "我打不出去了"}, {"role": "assistant", "text": "往我这边靠，我给你掩护<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001009", "turns": [{"role": "user", "text": "[血30 弹9] 自己什么情况"}, {"role": "assistant", "text": "我血30弹9，还撑得住<sep><cmd>REPORT_STATUS 血30 弹9<eos>"}]}
+{"id": "SEED-GSTATE-001010", "turns": [{"role": "user", "text": "[血40 弹0] 报下状态"}, {"role": "assistant", "text": "血40弹0，还行<sep><cmd>REPORT_STATUS 血40 弹0<eos>"}]}
+{"id": "SEED-GSTATE-001011", "turns": [{"role": "user", "text": "来帮我"}, {"role": "assistant", "text": "右边，我绕过去<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-001012", "turns": [{"role": "user", "text": "我一露头就挨打"}, {"role": "assistant", "text": "我压着，你换位置<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001013", "turns": [{"role": "user", "text": "[血20 弹2] 自己什么情况"}, {"role": "assistant", "text": "报一下：血20弹2<sep><cmd>REPORT_STATUS 血20 弹2<eos>"}]}
+{"id": "SEED-GSTATE-001014", "turns": [{"role": "user", "text": "[血76 弹10] 报下状态"}, {"role": "assistant", "text": "血76弹10，还行<sep><cmd>REPORT_STATUS 血76 弹10<eos>"}]}
+{"id": "SEED-GSTATE-001015", "turns": [{"role": "user", "text": "我快流血死了"}, {"role": "assistant", "text": "先退到拐角，别硬顶<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-001016", "turns": [{"role": "user", "text": "我弹少得可怜"}, {"role": "assistant", "text": "退后面，我顶着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-001017", "turns": [{"role": "user", "text": "我头都抬不起来"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001018", "turns": [{"role": "user", "text": "[血69 弹13] 报下状态"}, {"role": "assistant", "text": "血69弹13，还行<sep><cmd>REPORT_STATUS 血69 弹13<eos>"}]}
+{"id": "SEED-GSTATE-001019", "turns": [{"role": "user", "text": "我弹不够打"}, {"role": "assistant", "text": "先换弹，我给你看住<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-001020", "turns": [{"role": "user", "text": "[血47 弹8] 自己什么情况"}, {"role": "assistant", "text": "我血47弹8，还撑得住<sep><cmd>REPORT_STATUS 血47 弹8<eos>"}]}
+{"id": "SEED-GSTATE-001021", "turns": [{"role": "user", "text": "需要支援"}, {"role": "assistant", "text": "右边，我绕过去<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001022", "turns": [{"role": "user", "text": "你会掉血吗"}, {"role": "assistant", "text": "弹够，你尽管喊<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001023", "turns": [{"role": "user", "text": "[血17 弹2] 自己什么情况"}, {"role": "assistant", "text": "报一下：血17弹2<sep><cmd>REPORT_STATUS 血17 弹2<eos>"}]}
+{"id": "SEED-GSTATE-001024", "turns": [{"role": "user", "text": "我这情况有点复杂"}, {"role": "assistant", "text": "你自己不知道吗，报个血和弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001025", "turns": [{"role": "user", "text": "[血68 弹13] 报下状态"}, {"role": "assistant", "text": "我这边血68弹13<sep><cmd>REPORT_STATUS 血68 弹13<eos>"}]}
+{"id": "SEED-GSTATE-001026", "turns": [{"role": "user", "text": "[血3 弹10] 报下状态"}, {"role": "assistant", "text": "我这边血3弹10<sep><cmd>REPORT_STATUS 血3 弹10<eos>"}]}
+{"id": "SEED-GSTATE-001027", "turns": [{"role": "user", "text": "我快被人打穿了"}, {"role": "assistant", "text": "往右退，我接你<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001028", "turns": [{"role": "user", "text": "[血84 弹27] 报下状态"}, {"role": "assistant", "text": "我这边血84弹27<sep><cmd>REPORT_STATUS 血84 弹27<eos>"}]}
+{"id": "SEED-GSTATE-001029", "turns": [{"role": "user", "text": "你受伤了没"}, {"role": "assistant", "text": "不疼，我这不是肉长的<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001030", "turns": [{"role": "user", "text": "我血见底了"}, {"role": "assistant", "text": "先退到拐角，别硬顶<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-001031", "turns": [{"role": "user", "text": "打不打啊"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001032", "turns": [{"role": "user", "text": "我不太行了不知道为啥"}, {"role": "assistant", "text": "行不行你自己清楚，报个数<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001033", "turns": [{"role": "user", "text": "[血34 弹5] 报下状态"}, {"role": "assistant", "text": "血34弹5，还行<sep><cmd>REPORT_STATUS 血34 弹5<eos>"}]}
+{"id": "SEED-GSTATE-001034", "turns": [{"role": "user", "text": "[血82 弹13] 自己什么情况"}, {"role": "assistant", "text": "报一下：血82弹13<sep><cmd>REPORT_STATUS 血82 弹13<eos>"}]}
+{"id": "SEED-GSTATE-001035", "turns": [{"role": "user", "text": "我快完蛋了"}, {"role": "assistant", "text": "高台上去，我给你压<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-001036", "turns": [{"role": "user", "text": "你血量高吗"}, {"role": "assistant", "text": "不疼，就是零件有点响<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001037", "turns": [{"role": "user", "text": "我挨了一枪"}, {"role": "assistant", "text": "去箱子后面，我给你掩护<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-001038", "turns": [{"role": "user", "text": "[血20 弹12] 自己什么情况"}, {"role": "assistant", "text": "我血20弹12，还撑得住<sep><cmd>REPORT_STATUS 血20 弹12<eos>"}]}
+{"id": "SEED-GSTATE-001039", "turns": [{"role": "user", "text": "我快撑不住了"}, {"role": "assistant", "text": "往补给点跑，我掩护<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-001040", "turns": [{"role": "user", "text": "[血13 弹3] 自己什么情况"}, {"role": "assistant", "text": "血13弹3，能用<sep><cmd>REPORT_STATUS 血13 弹3<eos>"}]}
+{"id": "SEED-GSTATE-001041", "turns": [{"role": "user", "text": "打还是撤"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001042", "turns": [{"role": "user", "text": "[血24 弹1] 报下状态"}, {"role": "assistant", "text": "血24弹1，还行<sep><cmd>REPORT_STATUS 血24 弹1<eos>"}]}
+{"id": "SEED-GSTATE-001043", "turns": [{"role": "user", "text": "你抗揍吗"}, {"role": "assistant", "text": "会，但我不怕，你别管我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001044", "turns": [{"role": "user", "text": "我还行吗"}, {"role": "assistant", "text": "哪不行，说清楚我才能帮你<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001045", "turns": [{"role": "user", "text": "你弹匣多大"}, {"role": "assistant", "text": "擦破点皮，不碍事<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001046", "turns": [{"role": "user", "text": "需要帮忙"}, {"role": "assistant", "text": "右边，我绕过去<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-001047", "turns": [{"role": "user", "text": "我血见底了"}, {"role": "assistant", "text": "门口先别站，往回撤<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-001048", "turns": [{"role": "user", "text": "你弹足不足"}, {"role": "assistant", "text": "顶得住，你放心往前<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001049", "turns": [{"role": "user", "text": "我出去就挨打"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001050", "turns": [{"role": "user", "text": "[血25 弹3] 自己什么情况"}, {"role": "assistant", "text": "我血25弹3，还撑得住<sep><cmd>REPORT_STATUS 血25 弹3<eos>"}]}
+{"id": "SEED-GSTATE-001051", "turns": [{"role": "user", "text": "[血28 弹26] 报下状态"}, {"role": "assistant", "text": "血28弹26，还行<sep><cmd>REPORT_STATUS 血28 弹26<eos>"}]}
+{"id": "SEED-GSTATE-001052", "turns": [{"role": "user", "text": "我这边快崩了"}, {"role": "assistant", "text": "往左靠，我过来了<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-001053", "turns": [{"role": "user", "text": "[血20 弹29] 报下状态"}, {"role": "assistant", "text": "血20弹29，还行<sep><cmd>REPORT_STATUS 血20 弹29<eos>"}]}
+{"id": "SEED-GSTATE-001054", "turns": [{"role": "user", "text": "你耐不耐揍"}, {"role": "assistant", "text": "耐打，别操心我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001055", "turns": [{"role": "user", "text": "我不太行了不知道为啥"}, {"role": "assistant", "text": "出什么事了，说清楚<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001056", "turns": [{"role": "user", "text": "我快崩了"}, {"role": "assistant", "text": "往补给点跑，我掩护<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-001057", "turns": [{"role": "user", "text": "[血50 弹8] 自己什么情况"}, {"role": "assistant", "text": "我血50弹8，还撑得住<sep><cmd>REPORT_STATUS 血50 弹8<eos>"}]}
+{"id": "SEED-GSTATE-001058", "turns": [{"role": "user", "text": "[血50 弹3] 自己什么情况"}, {"role": "assistant", "text": "血50弹3，能用<sep><cmd>REPORT_STATUS 血50 弹3<eos>"}]}
+{"id": "SEED-GSTATE-001059", "turns": [{"role": "user", "text": "[血19 弹18] 自己什么情况"}, {"role": "assistant", "text": "报一下：血19弹18<sep><cmd>REPORT_STATUS 血19 弹18<eos>"}]}
+{"id": "SEED-GSTATE-001060", "turns": [{"role": "user", "text": "我被人打了"}, {"role": "assistant", "text": "我这就压上去<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001061", "turns": [{"role": "user", "text": "上不上"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001062", "turns": [{"role": "user", "text": "需要支援"}, {"role": "assistant", "text": "通道口等我<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-001063", "turns": [{"role": "user", "text": "我这边不太对"}, {"role": "assistant", "text": "哪方面，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001064", "turns": [{"role": "user", "text": "[血53 弹26] 自己什么情况"}, {"role": "assistant", "text": "我血53弹26，还撑得住<sep><cmd>REPORT_STATUS 血53 弹26<eos>"}]}
+{"id": "SEED-GSTATE-001065", "turns": [{"role": "user", "text": "[血12 弹3] 报下状态"}, {"role": "assistant", "text": "血12弹3，还行<sep><cmd>REPORT_STATUS 血12 弹3<eos>"}]}
+{"id": "SEED-GSTATE-001066", "turns": [{"role": "user", "text": "我快被人压死了"}, {"role": "assistant", "text": "往补给点跑，我掩护<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-001067", "turns": [{"role": "user", "text": "[血22 弹1] 报下状态"}, {"role": "assistant", "text": "血22弹1<sep><cmd>REPORT_STATUS 血22 弹1<eos>"}]}
+{"id": "SEED-GSTATE-001068", "turns": [{"role": "user", "text": "你能顶几枪"}, {"role": "assistant", "text": "擦破点皮，不碍事<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001069", "turns": [{"role": "user", "text": "谁过来"}, {"role": "assistant", "text": "往前压一点，我过来了<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-001070", "turns": [{"role": "user", "text": "我这边被压了"}, {"role": "assistant", "text": "撑一下，我马上到<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001071", "turns": [{"role": "user", "text": "我掉血了"}, {"role": "assistant", "text": "别硬顶，先退<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-001072", "turns": [{"role": "user", "text": "你血少不少"}, {"role": "assistant", "text": "我一身铁，抗打，你放心冲<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001073", "turns": [{"role": "user", "text": "我弹少"}, {"role": "assistant", "text": "弹不够就别硬上，先退<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001074", "turns": [{"role": "user", "text": "[血21 弹2] 自己什么情况"}, {"role": "assistant", "text": "报一下：血21弹2<sep><cmd>REPORT_STATUS 血21 弹2<eos>"}]}
+{"id": "SEED-GSTATE-001075", "turns": [{"role": "user", "text": "我这边快没了"}, {"role": "assistant", "text": "先躲，我这就到<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-001076", "turns": [{"role": "user", "text": "[血88 弹12] 报下状态"}, {"role": "assistant", "text": "血88弹12，还行<sep><cmd>REPORT_STATUS 血88 弹12<eos>"}]}
+{"id": "SEED-GSTATE-001077", "turns": [{"role": "user", "text": "我弹见底了"}, {"role": "assistant", "text": "别硬上，等我压住<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001078", "turns": [{"role": "user", "text": "我快被压垮了"}, {"role": "assistant", "text": "先躲，我这就到<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001079", "turns": [{"role": "user", "text": "快来人啊"}, {"role": "assistant", "text": "马上到，别慌<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-001080", "turns": [{"role": "user", "text": "要不要干"}, {"role": "assistant", "text": "我等你一句<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001081", "turns": [{"role": "user", "text": "我也不知道怎么回事"}, {"role": "assistant", "text": "哪不行，说清楚我才能帮你<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001082", "turns": [{"role": "user", "text": "我快被人打穿了"}, {"role": "assistant", "text": "别慌，我这就到<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-001083", "turns": [{"role": "user", "text": "过来帮我一把"}, {"role": "assistant", "text": "我这就过去<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-001084", "turns": [{"role": "user", "text": "[血19 弹1] 自己什么情况"}, {"role": "assistant", "text": "我血19弹1，还撑得住<sep><cmd>REPORT_STATUS 血19 弹1<eos>"}]}
+{"id": "SEED-GSTATE-001085", "turns": [{"role": "user", "text": "我血低"}, {"role": "assistant", "text": "退到后面，我顶这波<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001086", "turns": [{"role": "user", "text": "来人"}, {"role": "assistant", "text": "我这就过去<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-001087", "turns": [{"role": "user", "text": "我有点不对劲"}, {"role": "assistant", "text": "怎么不对，说具体<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001088", "turns": [{"role": "user", "text": "[血18 弹2] 自己什么情况"}, {"role": "assistant", "text": "我血18弹2，还撑得住<sep><cmd>REPORT_STATUS 血18 弹2<eos>"}]}
+{"id": "SEED-GSTATE-001089", "turns": [{"role": "user", "text": "你弹药多吗"}, {"role": "assistant", "text": "能打，你指哪我打哪<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001090", "turns": [{"role": "user", "text": "你能扛住吗"}, {"role": "assistant", "text": "擦破点皮，不碍事<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001091", "turns": [{"role": "user", "text": "你血量高吗"}, {"role": "assistant", "text": "够打两波，你省着点我就能撑住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001092", "turns": [{"role": "user", "text": "我要倒了"}, {"role": "assistant", "text": "往左靠，我过来了<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-001093", "turns": [{"role": "user", "text": "你受伤会疼吗"}, {"role": "assistant", "text": "耐打，别操心我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001094", "turns": [{"role": "user", "text": "我要倒了"}, {"role": "assistant", "text": "别慌，我这就到<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-001095", "turns": [{"role": "user", "text": "[血26 弹3] 自己什么情况"}, {"role": "assistant", "text": "血26弹3，能用<sep><cmd>REPORT_STATUS 血26 弹3<eos>"}]}
+{"id": "SEED-GSTATE-001096", "turns": [{"role": "user", "text": "我这边快没了"}, {"role": "assistant", "text": "往我这边跑，我给你挡<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-001097", "turns": [{"role": "user", "text": "我被打残了"}, {"role": "assistant", "text": "残血就下楼，我断后<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001098", "turns": [{"role": "user", "text": "我血掉得凶"}, {"role": "assistant", "text": "慢慢退，我挡着<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001099", "turns": [{"role": "user", "text": "你会不会疼啊"}, {"role": "assistant", "text": "会，但我不怕，你别管我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001100", "turns": [{"role": "user", "text": "[血5 弹21] 报下状态"}, {"role": "assistant", "text": "血5弹21<sep><cmd>REPORT_STATUS 血5 弹21<eos>"}]}
+{"id": "SEED-GSTATE-001101", "turns": [{"role": "user", "text": "你抗揍吗"}, {"role": "assistant", "text": "擦破点皮，不碍事<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001102", "turns": [{"role": "user", "text": "我快守不住了"}, {"role": "assistant", "text": "往左靠，我过来了<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-001103", "turns": [{"role": "user", "text": "你会不会疼"}, {"role": "assistant", "text": "坏不了，我皮实<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001104", "turns": [{"role": "user", "text": "你撑得住吗"}, {"role": "assistant", "text": "能打好几波，你稳住<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001105", "turns": [{"role": "user", "text": "来救一下"}, {"role": "assistant", "text": "往后看，我到了<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-001106", "turns": [{"role": "user", "text": "我弹见底了"}, {"role": "assistant", "text": "先换弹，我给你看住<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001107", "turns": [{"role": "user", "text": "[血26 弹0] 报下状态"}, {"role": "assistant", "text": "我这边血26弹0<sep><cmd>REPORT_STATUS 血26 弹0<eos>"}]}
+{"id": "SEED-GSTATE-001108", "turns": [{"role": "user", "text": "[血49 弹6] 自己什么情况"}, {"role": "assistant", "text": "报一下：血49弹6<sep><cmd>REPORT_STATUS 血49 弹6<eos>"}]}
+{"id": "SEED-GSTATE-001109", "turns": [{"role": "user", "text": "你弹够不够"}, {"role": "assistant", "text": "抗揍，你躲我后面就行<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001110", "turns": [{"role": "user", "text": "我被人打了"}, {"role": "assistant", "text": "我给你挡，你找机会退<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-001111", "turns": [{"role": "user", "text": "我这样对吗"}, {"role": "assistant", "text": "报血和弹，我给你判断<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001112", "turns": [{"role": "user", "text": "打还是撤"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001113", "turns": [{"role": "user", "text": "[血29 弹2] 自己什么情况"}, {"role": "assistant", "text": "血29弹2，能用<sep><cmd>REPORT_STATUS 血29 弹2<eos>"}]}
+{"id": "SEED-GSTATE-001114", "turns": [{"role": "user", "text": "[血19 弹0] 报下状态"}, {"role": "assistant", "text": "我这边血19弹0<sep><cmd>REPORT_STATUS 血19 弹0<eos>"}]}
+{"id": "SEED-GSTATE-001115", "turns": [{"role": "user", "text": "[血75 弹17] 报下状态"}, {"role": "assistant", "text": "我这边血75弹17<sep><cmd>REPORT_STATUS 血75 弹17<eos>"}]}
+{"id": "SEED-GSTATE-001116", "turns": [{"role": "user", "text": "我搞不清状况"}, {"role": "assistant", "text": "出什么事了，说清楚<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001117", "turns": [{"role": "user", "text": "我这边打得很凶"}, {"role": "assistant", "text": "我这就压上去<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001118", "turns": [{"role": "user", "text": "帮个忙"}, {"role": "assistant", "text": "通道口等我<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-001119", "turns": [{"role": "user", "text": "[血70 弹28] 报下状态"}, {"role": "assistant", "text": "血70弹28<sep><cmd>REPORT_STATUS 血70 弹28<eos>"}]}
+{"id": "SEED-GSTATE-001120", "turns": [{"role": "user", "text": "开不开打"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001121", "turns": [{"role": "user", "text": "打得过吗"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001122", "turns": [{"role": "user", "text": "我吃了几枪"}, {"role": "assistant", "text": "门口先别站，往回撤<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001123", "turns": [{"role": "user", "text": "我好像出问题了"}, {"role": "assistant", "text": "说清楚点，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001124", "turns": [{"role": "user", "text": "你撑得住吗"}, {"role": "assistant", "text": "还有，够你使唤<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001125", "turns": [{"role": "user", "text": "我现在怎么样"}, {"role": "assistant", "text": "哪方面，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001126", "turns": [{"role": "user", "text": "[血76 弹22] 自己什么情况"}, {"role": "assistant", "text": "报一下：血76弹22<sep><cmd>REPORT_STATUS 血76 弹22<eos>"}]}
+{"id": "SEED-GSTATE-001127", "turns": [{"role": "user", "text": "你掉血疼吗"}, {"role": "assistant", "text": "顶得住，你放心往前<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001128", "turns": [{"role": "user", "text": "你弹匣多大"}, {"role": "assistant", "text": "不疼，就是零件有点响<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001129", "turns": [{"role": "user", "text": "你行不行"}, {"role": "assistant", "text": "我一身铁，抗打，你放心冲<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001130", "turns": [{"role": "user", "text": "我不敢动"}, {"role": "assistant", "text": "我压着，你换位置<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001131", "turns": [{"role": "user", "text": "压上去吗"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001132", "turns": [{"role": "user", "text": "[血6 弹13] 报下状态"}, {"role": "assistant", "text": "血6弹13<sep><cmd>REPORT_STATUS 血6 弹13<eos>"}]}
+{"id": "SEED-GSTATE-001133", "turns": [{"role": "user", "text": "你怕不怕打"}, {"role": "assistant", "text": "弹够，你尽管喊<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001134", "turns": [{"role": "user", "text": "来救一下"}, {"role": "assistant", "text": "左边，我冲过来<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-001135", "turns": [{"role": "user", "text": "我血见底了"}, {"role": "assistant", "text": "残血就下楼，我断后<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001136", "turns": [{"role": "user", "text": "你抗揍吗"}, {"role": "assistant", "text": "不疼，就是零件有点响<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001137", "turns": [{"role": "user", "text": "我剩几发"}, {"role": "assistant", "text": "退后面，我顶着<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-001138", "turns": [{"role": "user", "text": "[血16 弹3] 自己什么情况"}, {"role": "assistant", "text": "我血16弹3，还撑得住<sep><cmd>REPORT_STATUS 血16 弹3<eos>"}]}
+{"id": "SEED-GSTATE-001139", "turns": [{"role": "user", "text": "我快流干了"}, {"role": "assistant", "text": "血少就别冲前面，跟在我后面<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-001140", "turns": [{"role": "user", "text": "我就剩一丝血"}, {"role": "assistant", "text": "先找地方喘口气，我盯着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-001141", "turns": [{"role": "user", "text": "我被人压住头"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001142", "turns": [{"role": "user", "text": "推不推"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001143", "turns": [{"role": "user", "text": "我说不清"}, {"role": "assistant", "text": "怎么不对，说具体<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001144", "turns": [{"role": "user", "text": "我弹快干"}, {"role": "assistant", "text": "往我这边靠，我给你掩护<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001145", "turns": [{"role": "user", "text": "我挂了彩"}, {"role": "assistant", "text": "这波不值得，先撤<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-001146", "turns": [{"role": "user", "text": "我没几发了"}, {"role": "assistant", "text": "先找掩体，别空手站着<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-001147", "turns": [{"role": "user", "text": "我弹打完了"}, {"role": "assistant", "text": "没弹就退墙后，先换弹<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001148", "turns": [{"role": "user", "text": "你弹足不足"}, {"role": "assistant", "text": "能打，你指哪我打哪<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001149", "turns": [{"role": "user", "text": "我快崩了"}, {"role": "assistant", "text": "高台上去，我给你压<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001150", "turns": [{"role": "user", "text": "[血2 弹1] 自己什么情况"}, {"role": "assistant", "text": "报一下：血2弹1<sep><cmd>REPORT_STATUS 血2 弹1<eos>"}]}
+{"id": "SEED-GSTATE-001151", "turns": [{"role": "user", "text": "快来"}, {"role": "assistant", "text": "往后看，我到了<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-001152", "turns": [{"role": "user", "text": "要不要动手"}, {"role": "assistant", "text": "要冲就冲，别犹豫<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001153", "turns": [{"role": "user", "text": "我这出问题了"}, {"role": "assistant", "text": "说清楚点，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001154", "turns": [{"role": "user", "text": "要不要动手"}, {"role": "assistant", "text": "你定，我跟着<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001155", "turns": [{"role": "user", "text": "我子弹用完了"}, {"role": "assistant", "text": "先退，我给你拖时间<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-001156", "turns": [{"role": "user", "text": "还打吗"}, {"role": "assistant", "text": "你说打我就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001157", "turns": [{"role": "user", "text": "我头都抬不起来"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001158", "turns": [{"role": "user", "text": "你耐打吗"}, {"role": "assistant", "text": "行，别废话，上<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001159", "turns": [{"role": "user", "text": "赶紧过来"}, {"role": "assistant", "text": "路口等我，马上到<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-001160", "turns": [{"role": "user", "text": "谁搭把手"}, {"role": "assistant", "text": "往前压一点，我过来了<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-001161", "turns": [{"role": "user", "text": "你血少不少"}, {"role": "assistant", "text": "会，但我不怕，你别管我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001162", "turns": [{"role": "user", "text": "还打吗"}, {"role": "assistant", "text": "我等你一句<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001163", "turns": [{"role": "user", "text": "我这边有人打"}, {"role": "assistant", "text": "我这就压上去<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001164", "turns": [{"role": "user", "text": "我挺不住了"}, {"role": "assistant", "text": "先躲，我这就到<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-001165", "turns": [{"role": "user", "text": "[血14 弹1] 自己什么情况"}, {"role": "assistant", "text": "报一下：血14弹1<sep><cmd>REPORT_STATUS 血14 弹1<eos>"}]}
+{"id": "SEED-GSTATE-001166", "turns": [{"role": "user", "text": "我状态不好"}, {"role": "assistant", "text": "报血和弹，我给你判断<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001167", "turns": [{"role": "user", "text": "我血掉没了"}, {"role": "assistant", "text": "先退到拐角，别硬顶<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-001168", "turns": [{"role": "user", "text": "我弹夹打空了"}, {"role": "assistant", "text": "打光就去箱子后面装<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-001169", "turns": [{"role": "user", "text": "我怎么了"}, {"role": "assistant", "text": "说清楚点，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001170", "turns": [{"role": "user", "text": "过来一下"}, {"role": "assistant", "text": "路口等我，马上到<sep><cmd>REQUEST_SUPPORT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-001171", "turns": [{"role": "user", "text": "你能扛几下"}, {"role": "assistant", "text": "死不了，坏了也能修<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001172", "turns": [{"role": "user", "text": "[血99 弹4] 自己什么情况"}, {"role": "assistant", "text": "报一下：血99弹4<sep><cmd>REPORT_STATUS 血99 弹4<eos>"}]}
+{"id": "SEED-GSTATE-001173", "turns": [{"role": "user", "text": "你血多吗"}, {"role": "assistant", "text": "会，但我不怕，你别管我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001174", "turns": [{"role": "user", "text": "我枪空了"}, {"role": "assistant", "text": "弹不够就别硬上，先退<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001175", "turns": [{"role": "user", "text": "我快被人打穿了"}, {"role": "assistant", "text": "撑住，我马上过来<sep><cmd>REQUEST_SUPPORT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-001176", "turns": [{"role": "user", "text": "我被架住了"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001177", "turns": [{"role": "user", "text": "我血几乎空了"}, {"role": "assistant", "text": "躲好，别让人补刀<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001178", "turns": [{"role": "user", "text": "支援我"}, {"role": "assistant", "text": "右边，我绕过去<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-001179", "turns": [{"role": "user", "text": "我快被冲垮了"}, {"role": "assistant", "text": "回出生点，我断后<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-001180", "turns": [{"role": "user", "text": "[血12 弹12] 自己什么情况"}, {"role": "assistant", "text": "报一下：血12弹12<sep><cmd>REPORT_STATUS 血12 弹12<eos>"}]}
+{"id": "SEED-GSTATE-001181", "turns": [{"role": "user", "text": "[血26 弹4] 自己什么情况"}, {"role": "assistant", "text": "我血26弹4，还撑得住<sep><cmd>REPORT_STATUS 血26 弹4<eos>"}]}
+{"id": "SEED-GSTATE-001182", "turns": [{"role": "user", "text": "我弹不够了"}, {"role": "assistant", "text": "空了就退，我给你顶<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-001183", "turns": [{"role": "user", "text": "快点过来"}, {"role": "assistant", "text": "门口等着，我马上到<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-001184", "turns": [{"role": "user", "text": "你能顶几枪"}, {"role": "assistant", "text": "能打，你指哪我打哪<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001185", "turns": [{"role": "user", "text": "我这边有人打"}, {"role": "assistant", "text": "撑一下，我马上到<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-001186", "turns": [{"role": "user", "text": "我抬不起头"}, {"role": "assistant", "text": "我这就压上去<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001187", "turns": [{"role": "user", "text": "有人冲我"}, {"role": "assistant", "text": "箱子后面别动，我顶<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001188", "turns": [{"role": "user", "text": "[血21 弹22] 自己什么情况"}, {"role": "assistant", "text": "报一下：血21弹22<sep><cmd>REPORT_STATUS 血21 弹22<eos>"}]}
+{"id": "SEED-GSTATE-001189", "turns": [{"role": "user", "text": "[血13 弹3] 报下状态"}, {"role": "assistant", "text": "血13弹3，还行<sep><cmd>REPORT_STATUS 血13 弹3<eos>"}]}
+{"id": "SEED-GSTATE-001190", "turns": [{"role": "user", "text": "我挨了一枪"}, {"role": "assistant", "text": "慢慢退，我挡着<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-001191", "turns": [{"role": "user", "text": "[血59 弹19] 报下状态"}, {"role": "assistant", "text": "血59弹19<sep><cmd>REPORT_STATUS 血59 弹19<eos>"}]}
+{"id": "SEED-GSTATE-001192", "turns": [{"role": "user", "text": "帮个忙"}, {"role": "assistant", "text": "往后看，我到了<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-001193", "turns": [{"role": "user", "text": "我撑不住了"}, {"role": "assistant", "text": "回出生点，我断后<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-001194", "turns": [{"role": "user", "text": "我讲不明白"}, {"role": "assistant", "text": "说清楚点，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001195", "turns": [{"role": "user", "text": "快来人啊"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-001196", "turns": [{"role": "user", "text": "来人啊"}, {"role": "assistant", "text": "往后看，我到了<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-001197", "turns": [{"role": "user", "text": "你耐打吗"}, {"role": "assistant", "text": "抗揍，你躲我后面就行<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001198", "turns": [{"role": "user", "text": "[血19 弹14] 自己什么情况"}, {"role": "assistant", "text": "我血19弹14，还撑得住<sep><cmd>REPORT_STATUS 血19 弹14<eos>"}]}
+{"id": "SEED-GSTATE-001199", "turns": [{"role": "user", "text": "我是不是有问题"}, {"role": "assistant", "text": "报血和弹，我给你判断<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001200", "turns": [{"role": "user", "text": "我没子弹了"}, {"role": "assistant", "text": "先换弹，我给你看住<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001201", "turns": [{"role": "user", "text": "我被人瞄着不敢动"}, {"role": "assistant", "text": "躲好，我过来挡你前面<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-001202", "turns": [{"role": "user", "text": "快来帮我"}, {"role": "assistant", "text": "路口等我，马上到<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001203", "turns": [{"role": "user", "text": "你能挨打吗"}, {"role": "assistant", "text": "死不了，坏了也能修<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001204", "turns": [{"role": "user", "text": "要不要压"}, {"role": "assistant", "text": "我准备好了，你发话<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001205", "turns": [{"role": "user", "text": "你血多不多"}, {"role": "assistant", "text": "会，但我不怕，你别管我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001206", "turns": [{"role": "user", "text": "我弹不够使"}, {"role": "assistant", "text": "打光就去箱子后面装<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-001207", "turns": [{"role": "user", "text": "我快被人压死了"}, {"role": "assistant", "text": "往后撤，我接你<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-001208", "turns": [{"role": "user", "text": "[血54 弹23] 自己什么情况"}, {"role": "assistant", "text": "我血54弹23，还撑得住<sep><cmd>REPORT_STATUS 血54 弹23<eos>"}]}
+{"id": "SEED-GSTATE-001209", "turns": [{"role": "user", "text": "我弹尽了"}, {"role": "assistant", "text": "先退，我给你拖时间<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-001210", "turns": [{"role": "user", "text": "我血撑不住"}, {"role": "assistant", "text": "先找地方喘口气，我盯着<sep><cmd>RETREAT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-001211", "turns": [{"role": "user", "text": "要不要打"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001212", "turns": [{"role": "user", "text": "我血不多了"}, {"role": "assistant", "text": "躲好，别让人补刀<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001213", "turns": [{"role": "user", "text": "我快守不住了"}, {"role": "assistant", "text": "高台上去，我给你压<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-001214", "turns": [{"role": "user", "text": "[血18 弹3] 报下状态"}, {"role": "assistant", "text": "我这边血18弹3<sep><cmd>REPORT_STATUS 血18 弹3<eos>"}]}
+{"id": "SEED-GSTATE-001215", "turns": [{"role": "user", "text": "我这边要崩"}, {"role": "assistant", "text": "往左靠，我过来了<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001216", "turns": [{"role": "user", "text": "[血84 弹10] 报下状态"}, {"role": "assistant", "text": "我这边血84弹10<sep><cmd>REPORT_STATUS 血84 弹10<eos>"}]}
+{"id": "SEED-GSTATE-001217", "turns": [{"role": "user", "text": "[血28 弹22] 报下状态"}, {"role": "assistant", "text": "血28弹22，还行<sep><cmd>REPORT_STATUS 血28 弹22<eos>"}]}
+{"id": "SEED-GSTATE-001218", "turns": [{"role": "user", "text": "我这边有人打"}, {"role": "assistant", "text": "我给你挡，你找机会退<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-GSTATE-001219", "turns": [{"role": "user", "text": "我搞不清状况"}, {"role": "assistant", "text": "哪儿不好，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001220", "turns": [{"role": "user", "text": "我血很低"}, {"role": "assistant", "text": "这波不值得，先撤<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-001221", "turns": [{"role": "user", "text": "赶紧过来"}, {"role": "assistant", "text": "坚持一下，我在路上<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001222", "turns": [{"role": "user", "text": "我这情况有点复杂"}, {"role": "assistant", "text": "我看不到你的数，你自己报<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001223", "turns": [{"role": "user", "text": "我快不行了兄弟"}, {"role": "assistant", "text": "先上楼，我堵门口<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-001224", "turns": [{"role": "user", "text": "我血不多了快掩护"}, {"role": "assistant", "text": "别恋战，先回血<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-001225", "turns": [{"role": "user", "text": "我弹夹干了"}, {"role": "assistant", "text": "先找掩体，别空手站着<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001226", "turns": [{"role": "user", "text": "我这边有火力"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001227", "turns": [{"role": "user", "text": "[血82 弹24] 自己什么情况"}, {"role": "assistant", "text": "我血82弹24，还撑得住<sep><cmd>REPORT_STATUS 血82 弹24<eos>"}]}
+{"id": "SEED-GSTATE-001228", "turns": [{"role": "user", "text": "[血17 弹1] 自己什么情况"}, {"role": "assistant", "text": "报一下：血17弹1<sep><cmd>REPORT_STATUS 血17 弹1<eos>"}]}
+{"id": "SEED-GSTATE-001229", "turns": [{"role": "user", "text": "[血19 弹13] 自己什么情况"}, {"role": "assistant", "text": "我血19弹13，还撑得住<sep><cmd>REPORT_STATUS 血19 弹13<eos>"}]}
+{"id": "SEED-GSTATE-001230", "turns": [{"role": "user", "text": "我弹快干"}, {"role": "assistant", "text": "别硬上，等我压住<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001231", "turns": [{"role": "user", "text": "你怕不怕打"}, {"role": "assistant", "text": "还有，够你使唤<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001232", "turns": [{"role": "user", "text": "我子弹打光"}, {"role": "assistant", "text": "先退，我给你拖时间<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-001233", "turns": [{"role": "user", "text": "我快完了"}, {"role": "assistant", "text": "往我这边跑，我给你挡<sep><cmd>REQUEST_SUPPORT 地点补给点<eos>"}]}
+{"id": "SEED-GSTATE-001234", "turns": [{"role": "user", "text": "我子弹用完了"}, {"role": "assistant", "text": "打光就去箱子后面装<sep><cmd>RETREAT 地点低地<eos>"}]}
+{"id": "SEED-GSTATE-001235", "turns": [{"role": "user", "text": "我没几发了"}, {"role": "assistant", "text": "弹不够就别硬上，先退<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001236", "turns": [{"role": "user", "text": "[血4 弹0] 报下状态"}, {"role": "assistant", "text": "血4弹0<sep><cmd>REPORT_STATUS 血4 弹0<eos>"}]}
+{"id": "SEED-GSTATE-001237", "turns": [{"role": "user", "text": "我没弹了"}, {"role": "assistant", "text": "退后面，我顶着<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-001238", "turns": [{"role": "user", "text": "要不要撤"}, {"role": "assistant", "text": "你说了算<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001239", "turns": [{"role": "user", "text": "来帮个忙"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-001240", "turns": [{"role": "user", "text": "该不该打"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001241", "turns": [{"role": "user", "text": "我血亏了"}, {"role": "assistant", "text": "去箱子后面，我给你掩护<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-001242", "turns": [{"role": "user", "text": "[血26 弹23] 自己什么情况"}, {"role": "assistant", "text": "我血26弹23，还撑得住<sep><cmd>REPORT_STATUS 血26 弹23<eos>"}]}
+{"id": "SEED-GSTATE-001243", "turns": [{"role": "user", "text": "[血39 弹14] 报下状态"}, {"role": "assistant", "text": "血39弹14<sep><cmd>REPORT_STATUS 血39 弹14<eos>"}]}
+{"id": "SEED-GSTATE-001244", "turns": [{"role": "user", "text": "我没火力了"}, {"role": "assistant", "text": "打光就去箱子后面装<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-001245", "turns": [{"role": "user", "text": "[血6 弹2] 报下状态"}, {"role": "assistant", "text": "我这边血6弹2<sep><cmd>REPORT_STATUS 血6 弹2<eos>"}]}
+{"id": "SEED-GSTATE-001246", "turns": [{"role": "user", "text": "我快没命了"}, {"role": "assistant", "text": "往后撤，我接你<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-001247", "turns": [{"role": "user", "text": "[血93 弹26] 自己什么情况"}, {"role": "assistant", "text": "我血93弹26，还撑得住<sep><cmd>REPORT_STATUS 血93 弹26<eos>"}]}
+{"id": "SEED-GSTATE-001248", "turns": [{"role": "user", "text": "你疼不疼"}, {"role": "assistant", "text": "弹够，你尽管喊<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001249", "turns": [{"role": "user", "text": "[血9 弹0] 报下状态"}, {"role": "assistant", "text": "血9弹0，还行<sep><cmd>REPORT_STATUS 血9 弹0<eos>"}]}
+{"id": "SEED-GSTATE-001250", "turns": [{"role": "user", "text": "我被锁了"}, {"role": "assistant", "text": "先别动，我把火力引开<sep><cmd>COVER_ME 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001251", "turns": [{"role": "user", "text": "[血7 弹2] 报下状态"}, {"role": "assistant", "text": "血7弹2，还行<sep><cmd>REPORT_STATUS 血7 弹2<eos>"}]}
+{"id": "SEED-GSTATE-001252", "turns": [{"role": "user", "text": "我这出问题了"}, {"role": "assistant", "text": "哪儿不好，血还是弹<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001253", "turns": [{"role": "user", "text": "我血量低了"}, {"role": "assistant", "text": "血不多就先躲墙后，我给你压着<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001254", "turns": [{"role": "user", "text": "我血条见红了"}, {"role": "assistant", "text": "去箱子后面，我给你掩护<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001255", "turns": [{"role": "user", "text": "来人帮我"}, {"role": "assistant", "text": "左边，我冲过来<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-001256", "turns": [{"role": "user", "text": "来支援"}, {"role": "assistant", "text": "门口等着，我马上到<sep><cmd>REQUEST_SUPPORT 地点路口<eos>"}]}
+{"id": "SEED-GSTATE-001257", "turns": [{"role": "user", "text": "[血61 弹20] 自己什么情况"}, {"role": "assistant", "text": "报一下：血61弹20<sep><cmd>REPORT_STATUS 血61 弹20<eos>"}]}
+{"id": "SEED-GSTATE-001258", "turns": [{"role": "user", "text": "[血47 弹3] 自己什么情况"}, {"role": "assistant", "text": "报一下：血47弹3<sep><cmd>REPORT_STATUS 血47 弹3<eos>"}]}
+{"id": "SEED-GSTATE-001259", "turns": [{"role": "user", "text": "我快被打死了"}, {"role": "assistant", "text": "高台上去，我给你压<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-001260", "turns": [{"role": "user", "text": "我弹打没了"}, {"role": "assistant", "text": "省着打，点射<sep><cmd>RETREAT 地点墙后<eos>"}]}
+{"id": "SEED-GSTATE-001261", "turns": [{"role": "user", "text": "[血21 弹4] 自己什么情况"}, {"role": "assistant", "text": "报一下：血21弹4<sep><cmd>REPORT_STATUS 血21 弹4<eos>"}]}
+{"id": "SEED-GSTATE-001262", "turns": [{"role": "user", "text": "你抗不抗打"}, {"role": "assistant", "text": "我一身铁，抗打，你放心冲<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001263", "turns": [{"role": "user", "text": "[血85 弹20] 报下状态"}, {"role": "assistant", "text": "血85弹20，还行<sep><cmd>REPORT_STATUS 血85 弹20<eos>"}]}
+{"id": "SEED-GSTATE-001264", "turns": [{"role": "user", "text": "要不要硬上"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001265", "turns": [{"role": "user", "text": "我被人压得动不了"}, {"role": "assistant", "text": "别露头，我压住他<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001266", "turns": [{"role": "user", "text": "来点人"}, {"role": "assistant", "text": "高台那边，我这就去<sep><cmd>REQUEST_SUPPORT 方位前<eos>"}]}
+{"id": "SEED-GSTATE-001267", "turns": [{"role": "user", "text": "我被打了"}, {"role": "assistant", "text": "墙后待着，我封他视线<sep><cmd>COVER_ME 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001268", "turns": [{"role": "user", "text": "要不要推"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001269", "turns": [{"role": "user", "text": "[血8 弹1] 自己什么情况"}, {"role": "assistant", "text": "我血8弹1，还撑得住<sep><cmd>REPORT_STATUS 血8 弹1<eos>"}]}
+{"id": "SEED-GSTATE-001270", "turns": [{"role": "user", "text": "你顶得住吗"}, {"role": "assistant", "text": "会，但我不怕，你别管我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001271", "turns": [{"role": "user", "text": "我没火力了"}, {"role": "assistant", "text": "弹不够就别硬上，先退<sep><cmd>RETREAT 地点拐角<eos>"}]}
+{"id": "SEED-GSTATE-001272", "turns": [{"role": "user", "text": "赶紧来个人"}, {"role": "assistant", "text": "通道口等我<sep><cmd>REQUEST_SUPPORT 方位左<eos>"}]}
+{"id": "SEED-GSTATE-001273", "turns": [{"role": "user", "text": "帮我一下"}, {"role": "assistant", "text": "坚持一下，我在路上<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-001274", "turns": [{"role": "user", "text": "我危险了"}, {"role": "assistant", "text": "往右退，我接你<sep><cmd>REQUEST_SUPPORT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001275", "turns": [{"role": "user", "text": "我怎么了"}, {"role": "assistant", "text": "哪儿不好，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001276", "turns": [{"role": "user", "text": "谁来帮我"}, {"role": "assistant", "text": "路口等我，马上到<sep><cmd>REQUEST_SUPPORT 方位右<eos>"}]}
+{"id": "SEED-GSTATE-001277", "turns": [{"role": "user", "text": "我状态如何"}, {"role": "assistant", "text": "哪不行，说清楚我才能帮你<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001278", "turns": [{"role": "user", "text": "快来"}, {"role": "assistant", "text": "高台那边，我这就去<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-001279", "turns": [{"role": "user", "text": "[血59 弹29] 自己什么情况"}, {"role": "assistant", "text": "血59弹29，能用<sep><cmd>REPORT_STATUS 血59 弹29<eos>"}]}
+{"id": "SEED-GSTATE-001280", "turns": [{"role": "user", "text": "我有点麻烦"}, {"role": "assistant", "text": "哪方面，血还是弹<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001281", "turns": [{"role": "user", "text": "我情况说不清"}, {"role": "assistant", "text": "说具体点，我才能帮你<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001282", "turns": [{"role": "user", "text": "[血35 弹4] 自己什么情况"}, {"role": "assistant", "text": "报一下：血35弹4<sep><cmd>REPORT_STATUS 血35 弹4<eos>"}]}
+{"id": "SEED-GSTATE-001283", "turns": [{"role": "user", "text": "[血11 弹2] 报下状态"}, {"role": "assistant", "text": "血11弹2，还行<sep><cmd>REPORT_STATUS 血11 弹2<eos>"}]}
+{"id": "SEED-GSTATE-001284", "turns": [{"role": "user", "text": "我这样对吗"}, {"role": "assistant", "text": "什么问题，直说<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001285", "turns": [{"role": "user", "text": "我快没血了"}, {"role": "assistant", "text": "血少就别冲前面，跟在我后面<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-001286", "turns": [{"role": "user", "text": "我弹匣见底"}, {"role": "assistant", "text": "弹不多就别扫射<sep><cmd>RETREAT 地点箱子<eos>"}]}
+{"id": "SEED-GSTATE-001287", "turns": [{"role": "user", "text": "[血43 弹3] 自己什么情况"}, {"role": "assistant", "text": "我血43弹3，还撑得住<sep><cmd>REPORT_STATUS 血43 弹3<eos>"}]}
+{"id": "SEED-GSTATE-001288", "turns": [{"role": "user", "text": "[血22 弹1] 自己什么情况"}, {"role": "assistant", "text": "血22弹1，能用<sep><cmd>REPORT_STATUS 血22 弹1<eos>"}]}
+{"id": "SEED-GSTATE-001289", "turns": [{"role": "user", "text": "你能打几波"}, {"role": "assistant", "text": "耐打，别操心我<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001290", "turns": [{"role": "user", "text": "我快被冲垮了"}, {"role": "assistant", "text": "往补给点跑，我掩护<sep><cmd>REQUEST_SUPPORT 方位后<eos>"}]}
+{"id": "SEED-GSTATE-001291", "turns": [{"role": "user", "text": "该打吗"}, {"role": "assistant", "text": "你觉得能打就打<sep><cmd>CLARIFY<eos>"}]}
+{"id": "SEED-GSTATE-001292", "turns": [{"role": "user", "text": "支援一下"}, {"role": "assistant", "text": "门口等着，我马上到<sep><cmd>REQUEST_SUPPORT 地点高台<eos>"}]}
+{"id": "SEED-GSTATE-001293", "turns": [{"role": "user", "text": "[血11 弹3] 报下状态"}, {"role": "assistant", "text": "血11弹3<sep><cmd>REPORT_STATUS 血11 弹3<eos>"}]}
+{"id": "SEED-GSTATE-001294", "turns": [{"role": "user", "text": "我血还剩一点"}, {"role": "assistant", "text": "这波不值得，先撤<sep><cmd>RETREAT 地点通道<eos>"}]}
+{"id": "SEED-GSTATE-001295", "turns": [{"role": "user", "text": "[血32 弹0] 报下状态"}, {"role": "assistant", "text": "血32弹0，还行<sep><cmd>REPORT_STATUS 血32 弹0<eos>"}]}
+{"id": "SEED-GSTATE-001296", "turns": [{"role": "user", "text": "你怕死吗"}, {"role": "assistant", "text": "顶得住，你放心往前<sep><cmd>CHAT<eos>"}]}
+{"id": "SEED-GSTATE-001297", "turns": [{"role": "user", "text": "我血快没了"}, {"role": "assistant", "text": "血少就别冲前面，跟在我后面<sep><cmd>RETREAT 地点楼梯<eos>"}]}
+{"id": "SEED-GSTATE-001298", "turns": [{"role": "user", "text": "[血40 弹5] 自己什么情况"}, {"role": "assistant", "text": "我血40弹5，还撑得住<sep><cmd>REPORT_STATUS 血40 弹5<eos>"}]}
+{"id": "SEED-GSTATE-001299", "turns": [{"role": "user", "text": "打吗"}, {"role": "assistant", "text": "看你的，我随时能动<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-GSTATE-001300", "turns": [{"role": "user", "text": "[血33 弹4] 报下状态"}, {"role": "assistant", "text": "血33弹4，还行<sep><cmd>REPORT_STATUS 血33 弹4<eos>"}]}
+{"id": "SEED-GSTATE-001301", "turns": [{"role": "user", "text": "[血83 弹18] 报下状态"}, {"role": "assistant", "text": "血83弹18<sep><cmd>REPORT_STATUS 血83 弹18<eos>"}]}
+{"id": "SEED-GSTATE-001302", "turns": [{"role": "user", "text": "我血快没了"}, {"role": "assistant", "text": "先找地方喘口气，我盯着<sep><cmd>RETREAT 地点门口<eos>"}]}
+{"id": "SEED-GSTATE-001303", "turns": [{"role": "user", "text": "你能扛住吗"}, {"role": "assistant", "text": "能打，你指哪我打哪<sep><cmd>CHAT<eos>"}]}

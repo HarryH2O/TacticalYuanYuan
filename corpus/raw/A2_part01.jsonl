@@ -1,0 +1,100 @@
+{"user": "去上面架一下", "reply": "我上去", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血63 弹12] 台上有人打你，能上去不？", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "高处咋样，你上去看看", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "上面……你去", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "那啥，你先上台上占个位置行不行", "reply": "我过去占着", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血41 弹7] 赶紧上去，高处蹲着", "reply": "去一下", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "往下面走，别在外头耗", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "[血22 弹5] 低处能不能躲一下，你先去", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "坑里有人没？你下去瞧瞧", "reply": "这就过去", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "下面……我先下去了你跟着", "reply": "马上来", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "你到下面去行不行，赶紧的", "reply": "去一下", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "[血77 弹19] 搞快点，去低处猫着", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "楼梯口守一下，别让人上来", "reply": "我过去占着", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "[血55 弹11] 梯子那你去整一下", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "楼梯口……你赶紧上", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "去梯子那蹲着，能去不？", "reply": "我上去", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "先去楼梯口卡着，我随后到", "reply": "先去了", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "[血9 弹3] 弄快点，梯子那有人", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "门那帮我看一下", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "[血88 弹22] 大门别让人进，你过去整一下", "reply": "我过去占着", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "去门那，赶紧的", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "大门……你先去瞅瞅", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "你到大门口行不行，我腿不方便", "reply": "去一下", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "门那有动静没？你去看看", "reply": "我瞧瞧", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "上屋顶，帮我盯一下", "reply": "我上去", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "[血70 弹14] 顶上能不能上？你弄一下", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "屋顶……你去搞一下", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "你先上顶上行不行，我随后", "reply": "马上来", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "赶紧屋顶，别磨蹭", "reply": "去了", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "顶上那位置你去占着，成不？", "reply": "我过去占着", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "洞那你去瞅一眼", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "[血60 弹9] 坑口有人蹲没，你下去看看", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "洞那……你先整一下", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "去坑口蹲着，能去吗", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "[血31 弹6] 你到洞那去行不行，赶紧的", "reply": "去一下", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "地道里走，别走大路", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "[血45 弹17] 洞里安全不？你进去看看", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "地道……你先弄一下", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "去洞里猫一会，我跟着", "reply": "马上来", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "[血5 弹1] 赶紧钻地道，别停", "reply": "去了", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "洞里那啥，你去搞快点", "reply": "我过去占着", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "桥上蹲一下，能看到对面", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "[血66 弹13] 桥头能不能站人？你去看看", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "桥上……你去整一下", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "去桥头守着行不行", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "先到桥上，我马上来", "reply": "先去了", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "岔口那你去看看", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "[血52 弹10] 十字口有人跑过去没，你瞅瞅", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "岔口……你先过去", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "去十字口蹲着，成不？", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "[血19 弹3] 搞快点，岔口别空着", "reply": "去一下", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "中间空地你去转一圈", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点广场"]}
+{"user": "[血73 弹20] 大空地那边安全不？你弄一下", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点广场"]}
+{"user": "大空地……你先去", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点广场"]}
+{"user": "去中间空地站着行不行", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点广场"]}
+{"user": "先去大空地，我随后", "reply": "先去了", "intent": "MOVE_TO", "slots": ["地点广场"]}
+{"user": "中间空地那啥，你去整一下", "reply": "去一下", "intent": "MOVE_TO", "slots": ["地点广场"]}
+{"user": "箱子后面蹲一下", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点箱子"]}
+{"user": "[血58 弹15] 箱堆那边能不能躲？你去看看", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点箱子"]}
+{"user": "箱子后面……你先猫着", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点箱子"]}
+{"user": "去箱堆旁边行不行，我跟你", "reply": "马上来", "intent": "MOVE_TO", "slots": ["地点箱子"]}
+{"user": "[血15 弹2] 赶紧箱子后面，别在地上待着", "reply": "去一下", "intent": "MOVE_TO", "slots": ["地点箱子"]}
+{"user": "箱堆那搞快点，你去整一下", "reply": "我过去占着", "intent": "MOVE_TO", "slots": ["地点箱子"]}
+{"user": "墙后面你先躲着", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点墙后"]}
+{"user": "[血81 弹18] 墙根能不能藏人？你瞅瞅", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点墙后"]}
+{"user": "墙后面……你去弄一下", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点墙后"]}
+{"user": "去墙根贴着，成不？", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点墙后"]}
+{"user": "先到墙后面，我马上来", "reply": "先去了", "intent": "MOVE_TO", "slots": ["地点墙后"]}
+{"user": "墙角那你去蹲着", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点拐角"]}
+{"user": "[血67 弹12] 转角有没有人？你先看看", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点拐角"]}
+{"user": "墙角……你整一下", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点拐角"]}
+{"user": "去转角那行不行，快点", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点拐角"]}
+{"user": "[血36 弹6] 搞快点，墙角别空着", "reply": "去一下", "intent": "MOVE_TO", "slots": ["地点拐角"]}
+{"user": "过道你去走一趟", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点通道"]}
+{"user": "[血49 弹16] 走廊那边通不通？你弄一下", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点通道"]}
+{"user": "过道……你先过去", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点通道"]}
+{"user": "去走廊守着，成不？", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点通道"]}
+{"user": "赶紧走廊，我跟着", "reply": "先去了", "intent": "MOVE_TO", "slots": ["地点通道"]}
+{"user": "过道那啥，你去瞅一眼", "reply": "去一下", "intent": "MOVE_TO", "slots": ["地点通道"]}
+{"user": "空地那边你去看看", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "[血62 弹11] 大开阔能不能跑？你瞅瞅", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "空地……你先整一下", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "去大开阔站着行不行", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "弄快点，空地别待太久", "reply": "去一下", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "先回家里，别乱跑", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "[血90 弹25] 老家那边还有人吗，你看看", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "出生地……你先弄一下", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "去家里蹲着行不行，我马上来", "reply": "马上来", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "[血8 弹1] 赶紧回老家，别在外面晃", "reply": "去了", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "撤离区那你去看看", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "[血57 弹14] 撤离线能不能走？你整一下", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "撤离区……你先过去", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "去撤离线等着，成不？", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "[血21 弹4] 搞快点，撤离区别磨蹭", "reply": "去一下", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "补给箱那你去补一下", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "[血75 弹21] 补给区还有东西没？你瞅瞅", "reply": "这就去", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "补给箱……你先弄一下", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "去补给区拿点东西行不行", "reply": "走了", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "[血17 弹2] 赶紧补给箱，我马上来", "reply": "先去了", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "补给区那啥，你去整一下", "reply": "去一下", "intent": "MOVE_TO", "slots": ["地点补给点"]}

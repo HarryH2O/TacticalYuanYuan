@@ -1,0 +1,276 @@
+{"id": "DEV-MIX-T-011184", "prompt": "[血33 弹11] 那个，睡着了吗", "expect_intent": "ACK", "expect_slots": []}
+{"id": "DEV-MIX-T-005444", "prompt": "发个声", "expect_intent": "ACK", "expect_slots": []}
+{"id": "DEV-MIX-T-011989", "prompt": "你没睡吧", "expect_intent": "ACK", "expect_slots": []}
+{"id": "DEV-MIX-T-003101", "prompt": "[血41 弹8] 清楚没", "expect_intent": "ACK", "expect_slots": []}
+{"id": "DEV-MIX-T-008728", "prompt": "讲给我听", "expect_intent": "ACK", "expect_slots": []}
+{"id": "DEV-MIX-T-012556", "prompt": "我说，在不在", "expect_intent": "ACK", "expect_slots": []}
+{"id": "DEV-MIX-T-007574", "prompt": "队友听见没", "expect_intent": "ACK", "expect_slots": []}
+{"id": "DEV-MIX-T-002458", "prompt": "[血75 弹15] 喂，说话啊，说真的", "expect_intent": "ACK", "expect_slots": []}
+{"id": "DEV-MIX-T-002947", "prompt": "跟上了没", "expect_intent": "ACK", "expect_slots": []}
+{"id": "DEV-MIX-T-001891", "prompt": "说话啊", "expect_intent": "ACK", "expect_slots": []}
+{"id": "DEV-MIX-T-005338", "prompt": "能听到我说话不", "expect_intent": "ACK", "expect_slots": []}
+{"id": "DEV-MIX-T-002564", "prompt": "听到没", "expect_intent": "ACK", "expect_slots": []}
+{"id": "DEV-MIX-T-007955", "prompt": "枪先停一停", "expect_intent": "CEASE_FIRE", "expect_slots": []}
+{"id": "DEV-MIX-T-010574", "prompt": "停火啊队友", "expect_intent": "CEASE_FIRE", "expect_slots": []}
+{"id": "DEV-MIX-T-008743", "prompt": "[血8 弹10] 都停火别打了呀", "expect_intent": "CEASE_FIRE", "expect_slots": []}
+{"id": "DEV-MIX-T-001671", "prompt": "都别打了我叫停吧", "expect_intent": "CEASE_FIRE", "expect_slots": []}
+{"id": "DEV-MIX-T-002131", "prompt": "[血79 弹26]别开了", "expect_intent": "CEASE_FIRE", "expect_slots": []}
+{"id": "DEV-MIX-T-005487", "prompt": "先停下", "expect_intent": "CEASE_FIRE", "expect_slots": []}
+{"id": "DEV-MIX-T-009157", "prompt": "赶紧停止开火呀呢", "expect_intent": "CEASE_FIRE", "expect_slots": []}
+{"id": "DEV-MIX-T-008322", "prompt": "[血36 弹4]收枪", "expect_intent": "CEASE_FIRE", "expect_slots": []}
+{"id": "DEV-MIX-T-003688", "prompt": "先停火再说", "expect_intent": "CEASE_FIRE", "expect_slots": []}
+{"id": "DEV-MIX-T-003282", "prompt": "[血88 弹3] 停一下别开枪", "expect_intent": "CEASE_FIRE", "expect_slots": []}
+{"id": "DEV-MIX-T-001038", "prompt": "[血25 弹1] 赶紧别打了听见没呀", "expect_intent": "CEASE_FIRE", "expect_slots": []}
+{"id": "DEV-MIX-T-011417", "prompt": "把枪放下别打", "expect_intent": "CEASE_FIRE", "expect_slots": []}
+{"id": "DEV-MIX-T-008387", "prompt": "[血59 弹7] 帮下那个谁", "expect_intent": "CLARIFY", "expect_slots": ["指令"]}
+{"id": "DEV-MIX-T-011270", "prompt": "往高处去", "expect_intent": "CLARIFY", "expect_slots": ["地点"]}
+{"id": "DEV-MIX-T-006595", "prompt": "去一下", "expect_intent": "CLARIFY", "expect_slots": ["地点"]}
+{"id": "DEV-MIX-T-002891", "prompt": "我这边有点问题", "expect_intent": "CLARIFY", "expect_slots": []}
+{"id": "DEV-MIX-T-011587", "prompt": "[血33 弹11] 喂，你说呢", "expect_intent": "CLARIFY", "expect_slots": ["指令"]}
+{"id": "DEV-MIX-T-009932", "prompt": "哪边来着", "expect_intent": "CLARIFY", "expect_slots": ["方位"]}
+{"id": "DEV-MIX-T-011912", "prompt": "压上去吗", "expect_intent": "CLARIFY", "expect_slots": []}
+{"id": "DEV-MIX-T-011971", "prompt": "你过来", "expect_intent": "CLARIFY", "expect_slots": ["地点"]}
+{"id": "DEV-MIX-T-006068", "prompt": "我现在怎么样", "expect_intent": "CLARIFY", "expect_slots": []}
+{"id": "DEV-MIX-T-006409", "prompt": "[血40 弹14] 跟着走", "expect_intent": "CLARIFY", "expect_slots": ["目标"]}
+{"id": "DEV-MIX-T-003603", "prompt": "我情况不太好", "expect_intent": "CLARIFY", "expect_slots": ["指令"]}
+{"id": "DEV-MIX-T-012703", "prompt": "我有点不对劲", "expect_intent": "CLARIFY", "expect_slots": []}
+{"id": "DEV-MIX-T-007098", "prompt": "你先顶着我走", "expect_intent": "COVER_ME", "expect_slots": ["目标我"]}
+{"id": "DEV-MIX-T-007207", "prompt": "我在被打", "expect_intent": "COVER_ME", "expect_slots": ["地点墙后"]}
+{"id": "DEV-MIX-T-009514", "prompt": "挡着先", "expect_intent": "COVER_ME", "expect_slots": ["目标我"]}
+{"id": "DEV-MIX-T-008770", "prompt": "[血88 弹30] 掩护我先上", "expect_intent": "COVER_ME", "expect_slots": ["目标我"]}
+{"id": "DEV-MIX-T-011777", "prompt": "我出去就挨打", "expect_intent": "COVER_ME", "expect_slots": ["地点墙后"]}
+{"id": "DEV-MIX-T-009267", "prompt": "我靠箱子你挡", "expect_intent": "COVER_ME", "expect_slots": ["地点箱子"]}
+{"id": "DEV-MIX-T-011646", "prompt": "帮我挡一把", "expect_intent": "COVER_ME", "expect_slots": ["目标我"]}
+{"id": "DEV-MIX-T-001642", "prompt": "我让人盯上了", "expect_intent": "COVER_ME", "expect_slots": ["地点箱子"]}
+{"id": "DEV-MIX-T-012309", "prompt": "我被人瞄着不敢动", "expect_intent": "COVER_ME", "expect_slots": ["地点墙后"]}
+{"id": "DEV-MIX-T-011073", "prompt": "我这边压力大", "expect_intent": "COVER_ME", "expect_slots": ["地点墙后"]}
+{"id": "DEV-MIX-T-003102", "prompt": "[血18 弹0] 护我一下", "expect_intent": "COVER_ME", "expect_slots": ["目标我"]}
+{"id": "DEV-MIX-T-012287", "prompt": "[血50 弹5] 挡着我退", "expect_intent": "COVER_ME", "expect_slots": ["目标我"]}
+{"id": "DEV-MIX-T-003014", "prompt": "[血91 弹20] 从高台绕下来", "expect_intent": "FLANK", "expect_slots": ["地点高台"]}
+{"id": "DEV-MIX-T-011957", "prompt": "桥下绕过去", "expect_intent": "FLANK", "expect_slots": ["地点桥"]}
+{"id": "DEV-MIX-T-001736", "prompt": "[血6 弹15] 从洞口那边绕啊快", "expect_intent": "FLANK", "expect_slots": []}
+{"id": "DEV-MIX-T-006579", "prompt": "朝东南摸", "expect_intent": "FLANK", "expect_slots": ["方位东南"]}
+{"id": "DEV-MIX-T-006834", "prompt": "[血22 弹2] 一起绕后偷他呀呀", "expect_intent": "FLANK", "expect_slots": []}
+{"id": "DEV-MIX-T-006047", "prompt": "从补给点绕上去", "expect_intent": "FLANK", "expect_slots": []}
+{"id": "DEV-MIX-T-002424", "prompt": "走低地那边摸", "expect_intent": "FLANK", "expect_slots": []}
+{"id": "DEV-MIX-T-009635", "prompt": "从补给点那边绕", "expect_intent": "FLANK", "expect_slots": []}
+{"id": "DEV-MIX-T-005399", "prompt": "洞口外面绕一圈", "expect_intent": "FLANK", "expect_slots": ["地点洞口"]}
+{"id": "DEV-MIX-T-012795", "prompt": "绕过去别出声", "expect_intent": "FLANK", "expect_slots": []}
+{"id": "DEV-MIX-T-003360", "prompt": "[血71 弹12] 从侧面进", "expect_intent": "FLANK", "expect_slots": []}
+{"id": "DEV-MIX-T-005898", "prompt": "从东南边绕过去", "expect_intent": "FLANK", "expect_slots": ["方位东南"]}
+{"id": "DEV-MIX-T-005276", "prompt": "我走慢了你贴上来", "expect_intent": "FOLLOW", "expect_slots": []}
+{"id": "DEV-MIX-T-006438", "prompt": "快走跟上我", "expect_intent": "FOLLOW", "expect_slots": []}
+{"id": "DEV-MIX-T-005594", "prompt": "你跟在我背后", "expect_intent": "FOLLOW", "expect_slots": []}
+{"id": "DEV-MIX-T-004081", "prompt": "我走你前面了", "expect_intent": "FOLLOW", "expect_slots": []}
+{"id": "DEV-MIX-T-012245", "prompt": "[血66 弹21] 往左走，跟着我", "expect_intent": "FOLLOW", "expect_slots": []}
+{"id": "DEV-MIX-T-008693", "prompt": "靠我身后跟着", "expect_intent": "FOLLOW", "expect_slots": []}
+{"id": "DEV-MIX-T-011098", "prompt": "跟我走", "expect_intent": "FOLLOW", "expect_slots": []}
+{"id": "DEV-MIX-T-000559", "prompt": "快跟上队伍", "expect_intent": "FOLLOW", "expect_slots": []}
+{"id": "DEV-MIX-T-003131", "prompt": "跟着别愣着", "expect_intent": "FOLLOW", "expect_slots": []}
+{"id": "DEV-MIX-T-009886", "prompt": "[血18 弹2] 走慢了，快点跟", "expect_intent": "FOLLOW", "expect_slots": []}
+{"id": "DEV-MIX-T-010039", "prompt": "跟我走别落后", "expect_intent": "FOLLOW", "expect_slots": []}
+{"id": "DEV-MIX-T-001942", "prompt": "别走丢跟着我", "expect_intent": "FOLLOW", "expect_slots": []}
+{"id": "DEV-MIX-T-000803", "prompt": "在箱子守着", "expect_intent": "HOLD", "expect_slots": ["地点箱子"]}
+{"id": "DEV-MIX-T-007563", "prompt": "路口蹲着别动啊", "expect_intent": "HOLD", "expect_slots": ["地点路口"]}
+{"id": "DEV-MIX-T-011154", "prompt": "高台那儿守着别动", "expect_intent": "HOLD", "expect_slots": ["地点高台"]}
+{"id": "DEV-MIX-T-010652", "prompt": "隧道别乱走", "expect_intent": "HOLD", "expect_slots": ["地点隧道"]}
+{"id": "DEV-MIX-T-004882", "prompt": "[血70 弹26] 你卡着别动", "expect_intent": "HOLD", "expect_slots": []}
+{"id": "DEV-MIX-T-002022", "prompt": "卡这别挪", "expect_intent": "HOLD", "expect_slots": []}
+{"id": "DEV-MIX-T-002504", "prompt": "站这儿别走", "expect_intent": "HOLD", "expect_slots": []}
+{"id": "DEV-MIX-T-007752", "prompt": "[血6 弹3] 拐角后蹲着别动", "expect_intent": "HOLD", "expect_slots": ["地点拐角"]}
+{"id": "DEV-MIX-T-007191", "prompt": "出生点守家", "expect_intent": "HOLD", "expect_slots": ["地点出生点"]}
+{"id": "DEV-MIX-T-006514", "prompt": "[血48 弹19] 守住门口", "expect_intent": "HOLD", "expect_slots": []}
+{"id": "DEV-MIX-T-010224", "prompt": "在高台蹲着", "expect_intent": "HOLD", "expect_slots": ["地点高台"]}
+{"id": "DEV-MIX-T-011204", "prompt": "在这守着呗", "expect_intent": "HOLD", "expect_slots": []}
+{"id": "DEV-MIX-T-003642", "prompt": "往哪走", "expect_intent": "MOVE_TO", "expect_slots": ["地点通道"]}
+{"id": "DEV-MIX-T-005989", "prompt": "去门那，赶紧的", "expect_intent": "MOVE_TO", "expect_slots": ["地点门口"]}
+{"id": "DEV-MIX-T-011673", "prompt": "[血68 弹13] 去通道里", "expect_intent": "MOVE_TO", "expect_slots": ["地点通道"]}
+{"id": "DEV-MIX-T-006839", "prompt": "去家里拿点东西", "expect_intent": "MOVE_TO", "expect_slots": ["地点出生点"]}
+{"id": "DEV-MIX-T-003180", "prompt": "去补给箱拿点", "expect_intent": "MOVE_TO", "expect_slots": ["地点补给点"]}
+{"id": "DEV-MIX-T-007856", "prompt": "楼梯口守一下，别让人上来", "expect_intent": "MOVE_TO", "expect_slots": ["地点楼梯"]}
+{"id": "DEV-MIX-T-012106", "prompt": "往路口那边挪", "expect_intent": "MOVE_TO", "expect_slots": ["地点路口"]}
+{"id": "DEV-MIX-T-012497", "prompt": "[血73 弹18] 上面走起", "expect_intent": "MOVE_TO", "expect_slots": ["地点高台"]}
+{"id": "DEV-MIX-T-012120", "prompt": "爬到墙后头", "expect_intent": "MOVE_TO", "expect_slots": ["地点墙后"]}
+{"id": "DEV-MIX-T-010658", "prompt": "[血36 弹6] 搞快点，墙角别空着", "expect_intent": "MOVE_TO", "expect_slots": ["地点拐角"]}
+{"id": "DEV-MIX-T-007420", "prompt": "出门以后在门那等", "expect_intent": "MOVE_TO", "expect_slots": ["地点门口"]}
+{"id": "DEV-MIX-T-008009", "prompt": "去台上蹲着", "expect_intent": "MOVE_TO", "expect_slots": ["地点高台"]}
+{"id": "DEV-MIX-T-008246", "prompt": "压到拐角去", "expect_intent": "PUSH", "expect_slots": []}
+{"id": "DEV-MIX-T-009841", "prompt": "冲一波", "expect_intent": "PUSH", "expect_slots": []}
+{"id": "DEV-MIX-T-005709", "prompt": "往桥推", "expect_intent": "PUSH", "expect_slots": ["地点桥"]}
+{"id": "DEV-MIX-T-003383", "prompt": "往西北走别磨蹭", "expect_intent": "PUSH", "expect_slots": []}
+{"id": "DEV-MIX-T-007198", "prompt": "赶紧压过去别回头啊快", "expect_intent": "PUSH", "expect_slots": []}
+{"id": "DEV-MIX-T-012380", "prompt": "快点冲过那个路口呗", "expect_intent": "PUSH", "expect_slots": []}
+{"id": "DEV-MIX-T-012636", "prompt": "一起大伙一起往前呢", "expect_intent": "PUSH", "expect_slots": []}
+{"id": "DEV-MIX-T-000744", "prompt": "大伙直接冲进通道吧", "expect_intent": "PUSH", "expect_slots": []}
+{"id": "DEV-MIX-T-005976", "prompt": "[血9 弹0] 压到通道头去", "expect_intent": "PUSH", "expect_slots": []}
+{"id": "DEV-MIX-T-011817", "prompt": "广场推过去", "expect_intent": "PUSH", "expect_slots": ["地点广场"]}
+{"id": "DEV-MIX-T-009779", "prompt": "先往前慢慢压啦", "expect_intent": "PUSH", "expect_slots": []}
+{"id": "DEV-MIX-T-011450", "prompt": "干他", "expect_intent": "PUSH", "expect_slots": []}
+{"id": "DEV-MIX-T-004213", "prompt": "喂，下水", "expect_intent": "REFUSE", "expect_slots": []}
+{"id": "DEV-MIX-T-003309", "prompt": "那个，敌人坐标多少", "expect_intent": "REFUSE", "expect_slots": []}
+{"id": "DEV-MIX-T-006536", "prompt": "[血91 弹0] 烟给我", "expect_intent": "REFUSE", "expect_slots": []}
+{"id": "DEV-MIX-T-002813", "prompt": "给我挡子弹", "expect_intent": "REFUSE", "expect_slots": []}
+{"id": "DEV-MIX-T-003972", "prompt": "血少不去", "expect_intent": "REFUSE", "expect_slots": []}
+{"id": "DEV-MIX-T-003639", "prompt": "喂，全图扫一遍", "expect_intent": "REFUSE", "expect_slots": []}
+{"id": "DEV-MIX-T-011486", "prompt": "你别管那边了过来", "expect_intent": "REFUSE", "expect_slots": []}
+{"id": "DEV-MIX-T-009930", "prompt": "[血65 弹0] 打一梭子", "expect_intent": "REFUSE", "expect_slots": []}
+{"id": "DEV-MIX-T-012040", "prompt": "从后门绕", "expect_intent": "REFUSE", "expect_slots": []}
+{"id": "DEV-MIX-T-001251", "prompt": "[血88 弹3] 还有闪吗", "expect_intent": "REFUSE", "expect_slots": []}
+{"id": "DEV-MIX-T-012262", "prompt": "[血75 弹15] 爬房顶", "expect_intent": "REFUSE", "expect_slots": []}
+{"id": "DEV-MIX-T-010917", "prompt": "没子弹还上", "expect_intent": "REFUSE", "expect_slots": []}
+{"id": "DEV-MIX-T-005071", "prompt": "[血61 弹12] 都回房顶", "expect_intent": "REGROUP", "expect_slots": ["地点房顶"]}
+{"id": "DEV-MIX-T-005549", "prompt": "一起聚到楼梯口来吧", "expect_intent": "REGROUP", "expect_slots": []}
+{"id": "DEV-MIX-T-012296", "prompt": "往我这儿靠", "expect_intent": "REGROUP", "expect_slots": []}
+{"id": "DEV-MIX-T-009495", "prompt": "都聚到洞口来", "expect_intent": "REGROUP", "expect_slots": []}
+{"id": "DEV-MIX-T-008869", "prompt": "集合了", "expect_intent": "REGROUP", "expect_slots": []}
+{"id": "DEV-MIX-T-004272", "prompt": "都到隧道上来", "expect_intent": "REGROUP", "expect_slots": []}
+{"id": "DEV-MIX-T-006155", "prompt": "[血61 弹17] 我这边集合", "expect_intent": "REGROUP", "expect_slots": []}
+{"id": "DEV-MIX-T-006352", "prompt": "都回通道头聚", "expect_intent": "REGROUP", "expect_slots": []}
+{"id": "DEV-MIX-T-002661", "prompt": "快点都到桥这边来呢", "expect_intent": "REGROUP", "expect_slots": []}
+{"id": "DEV-MIX-T-000521", "prompt": "[血91 弹5] 聚到楼梯口来", "expect_intent": "REGROUP", "expect_slots": []}
+{"id": "DEV-MIX-T-006860", "prompt": "[血60 弹8] 都到门口上来", "expect_intent": "REGROUP", "expect_slots": []}
+{"id": "DEV-MIX-T-010743", "prompt": "[血9 弹8] 都到房顶上来", "expect_intent": "REGROUP", "expect_slots": []}
+{"id": "DEV-MIX-T-009241", "prompt": "给我换弹", "expect_intent": "RELOAD", "expect_slots": []}
+{"id": "DEV-MIX-T-006557", "prompt": "[血20 弹1] 弹夹换下", "expect_intent": "RELOAD", "expect_slots": []}
+{"id": "DEV-MIX-T-011232", "prompt": "打光了我", "expect_intent": "RELOAD", "expect_slots": []}
+{"id": "DEV-MIX-T-004073", "prompt": "弹匣补满", "expect_intent": "RELOAD", "expect_slots": []}
+{"id": "DEV-MIX-T-008886", "prompt": "再装一次弹", "expect_intent": "RELOAD", "expect_slots": []}
+{"id": "DEV-MIX-T-008142", "prompt": "[血60 弹17]弹快空了换", "expect_intent": "RELOAD", "expect_slots": []}
+{"id": "DEV-MIX-T-008859", "prompt": "没弹了", "expect_intent": "RELOAD", "expect_slots": []}
+{"id": "DEV-MIX-T-007554", "prompt": "[血30 弹2]还剩几发", "expect_intent": "RELOAD", "expect_slots": []}
+{"id": "DEV-MIX-T-006129", "prompt": "先换新弹", "expect_intent": "RELOAD", "expect_slots": []}
+{"id": "DEV-MIX-T-001011", "prompt": "[血85 弹27]压个弹", "expect_intent": "RELOAD", "expect_slots": []}
+{"id": "DEV-MIX-T-007465", "prompt": "[血42 弹3] 弹夹空了换下", "expect_intent": "RELOAD", "expect_slots": []}
+{"id": "DEV-MIX-T-001916", "prompt": "装弹", "expect_intent": "RELOAD", "expect_slots": []}
+{"id": "DEV-MIX-T-000317", "prompt": "给我撤离点有人守啊嘛", "expect_intent": "REPORT_ENEMY", "expect_slots": ["方位东南", "数量多", "距离中"]}
+{"id": "DEV-MIX-T-001506", "prompt": "[血66 弹19]箱子旁边有人", "expect_intent": "REPORT_ENEMY", "expect_slots": ["地点箱子", "数量一"]}
+{"id": "DEV-MIX-T-003911", "prompt": "后边有人吗", "expect_intent": "REPORT_ENEMY", "expect_slots": ["方位后", "数量三", "距离远"]}
+{"id": "DEV-MIX-T-003506", "prompt": "[血9 弹2] 隧道那边怎样", "expect_intent": "REPORT_ENEMY", "expect_slots": ["方位前", "数量一", "距离远"]}
+{"id": "DEV-MIX-T-010954", "prompt": "[血9 弹25] 大伙前面有几个啊嘛", "expect_intent": "REPORT_ENEMY", "expect_slots": ["方位前", "数量两", "距离远"]}
+{"id": "DEV-MIX-T-008118", "prompt": "[血6 弹20] 先低地那边几个呀吧", "expect_intent": "REPORT_ENEMY", "expect_slots": ["方位南", "数量一", "距离中"]}
+{"id": "DEV-MIX-T-004548", "prompt": "树林有几个", "expect_intent": "REPORT_ENEMY", "expect_slots": ["方位东南", "数量多", "距离中"]}
+{"id": "DEV-MIX-T-004823", "prompt": "他们几个", "expect_intent": "REPORT_ENEMY", "expect_slots": ["数量两"]}
+{"id": "DEV-MIX-T-010699", "prompt": "南面有人吗", "expect_intent": "REPORT_ENEMY", "expect_slots": ["方位南", "数量两", "距离中"]}
+{"id": "DEV-MIX-T-000707", "prompt": "[血7 弹30] 给我后边还有人呀", "expect_intent": "REPORT_ENEMY", "expect_slots": ["方位后", "数量三", "距离近"]}
+{"id": "DEV-MIX-T-010124", "prompt": "后面有敌人没", "expect_intent": "REPORT_ENEMY", "expect_slots": ["方位后", "数量多", "距离中"]}
+{"id": "DEV-MIX-T-006399", "prompt": "报下位置", "expect_intent": "REPORT_ENEMY", "expect_slots": ["方位西南", "数量两", "距离中"]}
+{"id": "DEV-MIX-T-002100", "prompt": "[血19 弹11] 自己什么情况", "expect_intent": "REPORT_STATUS", "expect_slots": ["血19", "弹11"]}
+{"id": "DEV-MIX-T-012938", "prompt": "[血35 弹4] 自己什么情况", "expect_intent": "REPORT_STATUS", "expect_slots": ["血35", "弹4"]}
+{"id": "DEV-MIX-T-004658", "prompt": "血45弹16", "expect_intent": "REPORT_STATUS", "expect_slots": ["血45", "弹16"]}
+{"id": "DEV-MIX-T-012147", "prompt": "[血52 弹12]什么状态", "expect_intent": "REPORT_STATUS", "expect_slots": ["血52", "弹12"]}
+{"id": "DEV-MIX-T-006289", "prompt": "[血27 弹4]血剩几成", "expect_intent": "REPORT_STATUS", "expect_slots": ["血27", "弹4"]}
+{"id": "DEV-MIX-T-000269", "prompt": "[血33 弹8] 那个血条呢", "expect_intent": "REPORT_STATUS", "expect_slots": ["血46", "弹2"]}
+{"id": "DEV-MIX-T-003280", "prompt": "[血3 弹10] 报下状态", "expect_intent": "REPORT_STATUS", "expect_slots": ["血3", "弹10"]}
+{"id": "DEV-MIX-T-008255", "prompt": "[血60 弹25] 报下状态", "expect_intent": "REPORT_STATUS", "expect_slots": ["血60", "弹25"]}
+{"id": "DEV-MIX-T-011614", "prompt": "[血40 弹11]血剩几成", "expect_intent": "REPORT_STATUS", "expect_slots": ["血40", "弹11"]}
+{"id": "DEV-MIX-T-004455", "prompt": "[血11 弹3] 报下状态", "expect_intent": "REPORT_STATUS", "expect_slots": ["血11", "弹3"]}
+{"id": "DEV-MIX-T-005430", "prompt": "那个还剩几发", "expect_intent": "REPORT_STATUS", "expect_slots": ["血93", "弹1"]}
+{"id": "DEV-MIX-T-001495", "prompt": "[血10 弹2] 报下状态", "expect_intent": "REPORT_STATUS", "expect_slots": ["血10", "弹2"]}
+{"id": "DEV-MIX-T-011840", "prompt": "那边需要支援不", "expect_intent": "REQUEST_SUPPORT", "expect_slots": ["地点箱子"]}
+{"id": "DEV-MIX-T-009002", "prompt": "[血44 弹10] 需要人过去吗", "expect_intent": "REQUEST_SUPPORT", "expect_slots": ["方位西南"]}
+{"id": "DEV-MIX-T-003109", "prompt": "我快被堵死了", "expect_intent": "REQUEST_SUPPORT", "expect_slots": ["地点通道"]}
+{"id": "DEV-MIX-T-010981", "prompt": "[血18 弹2]你找人去了吗", "expect_intent": "REQUEST_SUPPORT", "expect_slots": ["地点楼梯"]}
+{"id": "DEV-MIX-T-012110", "prompt": "[血22 弹3] 这边喊人吗", "expect_intent": "REQUEST_SUPPORT", "expect_slots": ["地点路口"]}
+{"id": "DEV-MIX-T-003573", "prompt": "来搭把手啊", "expect_intent": "REQUEST_SUPPORT", "expect_slots": ["方位左"]}
+{"id": "DEV-MIX-T-000477", "prompt": "[血22 弹3] 那边要支援不", "expect_intent": "REQUEST_SUPPORT", "expect_slots": ["方位西南"]}
+{"id": "DEV-MIX-T-004053", "prompt": "我这边快崩了", "expect_intent": "REQUEST_SUPPORT", "expect_slots": ["地点高台"]}
+{"id": "DEV-MIX-T-004486", "prompt": "路口过来一下", "expect_intent": "REQUEST_SUPPORT", "expect_slots": ["地点路口"]}
+{"id": "DEV-MIX-T-004367", "prompt": "那边要不要人来", "expect_intent": "REQUEST_SUPPORT", "expect_slots": ["方位南"]}
+{"id": "DEV-MIX-T-004612", "prompt": "赶紧来个人", "expect_intent": "REQUEST_SUPPORT", "expect_slots": ["方位左"]}
+{"id": "DEV-MIX-T-007681", "prompt": "谁来帮我", "expect_intent": "REQUEST_SUPPORT", "expect_slots": ["方位前"]}
+{"id": "DEV-MIX-T-012161", "prompt": "扶我一把先", "expect_intent": "RESCUE", "expect_slots": ["目标队友"]}
+{"id": "DEV-MIX-T-008460", "prompt": "我倒了", "expect_intent": "RESCUE", "expect_slots": ["目标队友"]}
+{"id": "DEV-MIX-T-010692", "prompt": "过来拉", "expect_intent": "RESCUE", "expect_slots": ["目标队友"]}
+{"id": "DEV-MIX-T-001574", "prompt": "救命啊", "expect_intent": "RESCUE", "expect_slots": ["目标队友"]}
+{"id": "DEV-MIX-T-006950", "prompt": "我倒这了", "expect_intent": "RESCUE", "expect_slots": ["目标队友"]}
+{"id": "DEV-MIX-T-004396", "prompt": "先去救队友再说", "expect_intent": "RESCUE", "expect_slots": ["目标队友"]}
+{"id": "DEV-MIX-T-011366", "prompt": "扶我一把我起不来", "expect_intent": "RESCUE", "expect_slots": ["目标队友"]}
+{"id": "DEV-MIX-T-004814", "prompt": "先拉我起来", "expect_intent": "RESCUE", "expect_slots": ["目标队友"]}
+{"id": "DEV-MIX-T-005833", "prompt": "起不来救我", "expect_intent": "RESCUE", "expect_slots": ["目标队友"]}
+{"id": "DEV-MIX-T-008787", "prompt": "[血60 弹20] 救我", "expect_intent": "RESCUE", "expect_slots": ["目标队友"]}
+{"id": "DEV-MIX-T-009714", "prompt": "扶我一把", "expect_intent": "RESCUE", "expect_slots": ["目标队友"]}
+{"id": "DEV-MIX-T-010008", "prompt": "快点来救我", "expect_intent": "RESCUE", "expect_slots": ["目标队友"]}
+{"id": "DEV-MIX-T-000970", "prompt": "我没法开火了", "expect_intent": "RETREAT", "expect_slots": ["地点墙后"]}
+{"id": "DEV-MIX-T-005002", "prompt": "先先撤回出生点吧", "expect_intent": "RETREAT", "expect_slots": []}
+{"id": "DEV-MIX-T-008778", "prompt": "你退回去补个血", "expect_intent": "RETREAT", "expect_slots": []}
+{"id": "DEV-MIX-T-009388", "prompt": "我没法开火了", "expect_intent": "RETREAT", "expect_slots": ["地点箱子"]}
+{"id": "DEV-MIX-T-001362", "prompt": "大伙退回去喘口气先", "expect_intent": "RETREAT", "expect_slots": []}
+{"id": "DEV-MIX-T-006173", "prompt": "往回撤到路口下", "expect_intent": "RETREAT", "expect_slots": []}
+{"id": "DEV-MIX-T-004244", "prompt": "先退到桥那边", "expect_intent": "RETREAT", "expect_slots": []}
+{"id": "DEV-MIX-T-011140", "prompt": "绕着走", "expect_intent": "RETREAT", "expect_slots": []}
+{"id": "DEV-MIX-T-012438", "prompt": "我伤着了", "expect_intent": "RETREAT", "expect_slots": ["地点墙后"]}
+{"id": "DEV-MIX-T-000410", "prompt": "我血还剩一点", "expect_intent": "RETREAT", "expect_slots": ["地点通道"]}
+{"id": "DEV-MIX-T-009183", "prompt": "[血6 弹13] 先别打，撤", "expect_intent": "RETREAT", "expect_slots": []}
+{"id": "DEV-MIX-T-004464", "prompt": "[血22 弹12] 退到后面", "expect_intent": "RETREAT", "expect_slots": []}
+{"id": "DEV-MIX-T-007302", "prompt": "去洞口瞅一眼", "expect_intent": "SCOUT", "expect_slots": ["地点洞口"]}
+{"id": "DEV-MIX-T-012955", "prompt": "你去探探路", "expect_intent": "SCOUT", "expect_slots": []}
+{"id": "DEV-MIX-T-005282", "prompt": "去看看那边", "expect_intent": "SCOUT", "expect_slots": []}
+{"id": "DEV-MIX-T-010879", "prompt": "箱子那边摸到喊我", "expect_intent": "SCOUT", "expect_slots": ["地点箱子"]}
+{"id": "DEV-MIX-T-010296", "prompt": "去看看前面", "expect_intent": "SCOUT", "expect_slots": []}
+{"id": "DEV-MIX-T-000271", "prompt": "撤离点探一下", "expect_intent": "SCOUT", "expect_slots": ["地点撤离点"]}
+{"id": "DEV-MIX-T-008268", "prompt": "补给点探一下", "expect_intent": "SCOUT", "expect_slots": ["地点补给点"]}
+{"id": "DEV-MIX-T-001315", "prompt": "[血17 弹13] 高台底下摸过去", "expect_intent": "SCOUT", "expect_slots": ["地点高台"]}
+{"id": "DEV-MIX-T-002775", "prompt": "[血18 弹3] 房顶上去瞅瞅", "expect_intent": "SCOUT", "expect_slots": ["地点房顶"]}
+{"id": "DEV-MIX-T-000446", "prompt": "桥看看去", "expect_intent": "SCOUT", "expect_slots": ["地点桥"]}
+{"id": "DEV-MIX-T-004373", "prompt": "侦察一下", "expect_intent": "SCOUT", "expect_slots": []}
+{"id": "DEV-MIX-T-011065", "prompt": "去桥瞅一眼", "expect_intent": "SCOUT", "expect_slots": ["地点桥"]}
+{"id": "DEV-MIX-T-002025", "prompt": "先压南边", "expect_intent": "SUPPRESS", "expect_slots": ["方位南"]}
+{"id": "DEV-MIX-T-002615", "prompt": "帮我压南面", "expect_intent": "SUPPRESS", "expect_slots": ["方位南"]}
+{"id": "DEV-MIX-T-004408", "prompt": "压住高台", "expect_intent": "SUPPRESS", "expect_slots": ["地点高台"]}
+{"id": "DEV-MIX-T-005707", "prompt": "你盯东边", "expect_intent": "SUPPRESS", "expect_slots": ["方位东"]}
+{"id": "DEV-MIX-T-006778", "prompt": "打他", "expect_intent": "SUPPRESS", "expect_slots": []}
+{"id": "DEV-MIX-T-008326", "prompt": "[血91 弹28]压住对面不要停", "expect_intent": "SUPPRESS", "expect_slots": []}
+{"id": "DEV-MIX-T-005812", "prompt": "[血10 弹3] 盯前方向", "expect_intent": "SUPPRESS", "expect_slots": ["方位前"]}
+{"id": "DEV-MIX-T-005645", "prompt": "压住门口", "expect_intent": "SUPPRESS", "expect_slots": ["地点门口"]}
+{"id": "DEV-MIX-T-008362", "prompt": "[血18 弹30] 先盯西南边", "expect_intent": "SUPPRESS", "expect_slots": ["方位西南"]}
+{"id": "DEV-MIX-T-002482", "prompt": "压住桥", "expect_intent": "SUPPRESS", "expect_slots": ["地点桥"]}
+{"id": "DEV-MIX-T-011453", "prompt": "压住拐角", "expect_intent": "SUPPRESS", "expect_slots": ["地点拐角"]}
+{"id": "DEV-MIX-T-001731", "prompt": "盯东北方向", "expect_intent": "SUPPRESS", "expect_slots": ["方位东北"]}
+{"id": "DEV-MIX-T-001609", "prompt": "大伙上步枪来呀", "expect_intent": "SWITCH_WEAPON", "expect_slots": ["武器步枪"]}
+{"id": "DEV-MIX-T-003997", "prompt": "一起用冲锋枪打吧吧", "expect_intent": "SWITCH_WEAPON", "expect_slots": ["武器冲锋"]}
+{"id": "DEV-MIX-T-001256", "prompt": "[血20 弹10] 给我切成冲锋枪啦啊", "expect_intent": "SWITCH_WEAPON", "expect_slots": ["武器冲锋"]}
+{"id": "DEV-MIX-T-005957", "prompt": "大伙切到冲锋枪来呗", "expect_intent": "SWITCH_WEAPON", "expect_slots": ["武器冲锋"]}
+{"id": "DEV-MIX-T-009916", "prompt": "换狙打", "expect_intent": "SWITCH_WEAPON", "expect_slots": ["武器狙"]}
+{"id": "DEV-MIX-T-011165", "prompt": "切狙", "expect_intent": "SWITCH_WEAPON", "expect_slots": ["武器狙"]}
+{"id": "DEV-MIX-T-012866", "prompt": "你冲锋枪拿出来", "expect_intent": "SWITCH_WEAPON", "expect_slots": ["武器冲锋"]}
+{"id": "DEV-MIX-T-000373", "prompt": "切手枪来呀", "expect_intent": "SWITCH_WEAPON", "expect_slots": ["武器手枪"]}
+{"id": "DEV-MIX-T-003597", "prompt": "一起给我冲锋枪呢呢", "expect_intent": "SWITCH_WEAPON", "expect_slots": ["武器冲锋"]}
+{"id": "DEV-MIX-T-005538", "prompt": "[血7 弹8] 帮我换冲锋", "expect_intent": "SWITCH_WEAPON", "expect_slots": ["武器冲锋"]}
+{"id": "DEV-MIX-T-004403", "prompt": "你用冲锋枪打吧嘛", "expect_intent": "SWITCH_WEAPON", "expect_slots": ["武器冲锋"]}
+{"id": "DEV-MIX-T-012522", "prompt": "切个狙击枪呀啊快", "expect_intent": "SWITCH_WEAPON", "expect_slots": ["武器狙"]}
+{"id": "DEV-MIX-T-012234", "prompt": "给我往楼梯扔闪", "expect_intent": "THROW_FLASH", "expect_slots": ["地点楼梯"]}
+{"id": "DEV-MIX-T-011638", "prompt": "桥丢个闪", "expect_intent": "THROW_FLASH", "expect_slots": ["地点桥"]}
+{"id": "DEV-MIX-T-008923", "prompt": "闪扔在桥", "expect_intent": "THROW_FLASH", "expect_slots": ["地点桥"]}
+{"id": "DEV-MIX-T-011686", "prompt": "通道打个闪", "expect_intent": "THROW_FLASH", "expect_slots": ["地点通道"]}
+{"id": "DEV-MIX-T-004764", "prompt": "房顶丢个闪", "expect_intent": "THROW_FLASH", "expect_slots": ["地点房顶"]}
+{"id": "DEV-MIX-T-007823", "prompt": "帮我往隧道扔闪", "expect_intent": "THROW_FLASH", "expect_slots": ["地点隧道"]}
+{"id": "DEV-MIX-T-004435", "prompt": "闪光", "expect_intent": "THROW_FLASH", "expect_slots": []}
+{"id": "DEV-MIX-T-002711", "prompt": "给我往西南扔闪", "expect_intent": "THROW_FLASH", "expect_slots": ["方位西南"]}
+{"id": "DEV-MIX-T-010557", "prompt": "[血45 弹5]箱子那扔闪", "expect_intent": "THROW_FLASH", "expect_slots": ["地点箱子"]}
+{"id": "DEV-MIX-T-000211", "prompt": "墙后扔闪", "expect_intent": "THROW_FLASH", "expect_slots": ["地点墙后"]}
+{"id": "DEV-MIX-T-007551", "prompt": "墙后给我个闪", "expect_intent": "THROW_FLASH", "expect_slots": ["地点墙后"]}
+{"id": "DEV-MIX-T-005273", "prompt": "前边扔闪", "expect_intent": "THROW_FLASH", "expect_slots": ["方位前"]}
+{"id": "DEV-MIX-T-009035", "prompt": "[血22 弹3] 前边炸一下", "expect_intent": "THROW_FRAG", "expect_slots": ["方位前"]}
+{"id": "DEV-MIX-T-011951", "prompt": "往撤离点扔个雷", "expect_intent": "THROW_FRAG", "expect_slots": ["地点撤离点"]}
+{"id": "DEV-MIX-T-012211", "prompt": "广场炸一下", "expect_intent": "THROW_FRAG", "expect_slots": ["地点广场"]}
+{"id": "DEV-MIX-T-001716", "prompt": "洞口扔个手雷", "expect_intent": "THROW_FRAG", "expect_slots": ["地点洞口"]}
+{"id": "DEV-MIX-T-000644", "prompt": "[血28 弹0] 给我往右扔雷", "expect_intent": "THROW_FRAG", "expect_slots": ["方位右"]}
+{"id": "DEV-MIX-T-004589", "prompt": "[血22 弹2]撤离点丢雷", "expect_intent": "THROW_FRAG", "expect_slots": ["地点撤离点"]}
+{"id": "DEV-MIX-T-008122", "prompt": "丢雷", "expect_intent": "THROW_FRAG", "expect_slots": []}
+{"id": "DEV-MIX-T-010428", "prompt": "给我往路口扔雷", "expect_intent": "THROW_FRAG", "expect_slots": ["地点路口"]}
+{"id": "DEV-MIX-T-009485", "prompt": "往西北扔雷", "expect_intent": "THROW_FRAG", "expect_slots": ["方位西北"]}
+{"id": "DEV-MIX-T-009530", "prompt": "[血28 弹0] 箱子边扔雷", "expect_intent": "THROW_FRAG", "expect_slots": ["地点箱子"]}
+{"id": "DEV-MIX-T-008027", "prompt": "[血22 弹20] 墙后来个雷", "expect_intent": "THROW_FRAG", "expect_slots": ["地点墙后"]}
+{"id": "DEV-MIX-T-012444", "prompt": "往后扔雷", "expect_intent": "THROW_FRAG", "expect_slots": ["方位后"]}
+{"id": "DEV-MIX-T-006066", "prompt": "往东北边扔烟", "expect_intent": "THROW_SMOKE", "expect_slots": ["方位东北"]}
+{"id": "DEV-MIX-T-006964", "prompt": "丢个烟在楼梯", "expect_intent": "THROW_SMOKE", "expect_slots": ["地点楼梯"]}
+{"id": "DEV-MIX-T-005971", "prompt": "烟呢，赶紧丢", "expect_intent": "THROW_SMOKE", "expect_slots": []}
+{"id": "DEV-MIX-T-004303", "prompt": "补给点扔烟", "expect_intent": "THROW_SMOKE", "expect_slots": ["地点补给点"]}
+{"id": "DEV-MIX-T-000969", "prompt": "来根烟", "expect_intent": "THROW_SMOKE", "expect_slots": []}
+{"id": "DEV-MIX-T-001963", "prompt": "往高台扔个烟", "expect_intent": "THROW_SMOKE", "expect_slots": ["地点高台"]}
+{"id": "DEV-MIX-T-009759", "prompt": "给西北边扔烟", "expect_intent": "THROW_SMOKE", "expect_slots": ["方位西北"]}
+{"id": "DEV-MIX-T-008321", "prompt": "[血15 弹0]桥那边丢个烟", "expect_intent": "THROW_SMOKE", "expect_slots": ["地点桥"]}
+{"id": "DEV-MIX-T-006966", "prompt": "给我扔个烟挡着", "expect_intent": "THROW_SMOKE", "expect_slots": []}
+{"id": "DEV-MIX-T-012533", "prompt": "扔个烟", "expect_intent": "THROW_SMOKE", "expect_slots": []}
+{"id": "DEV-MIX-T-007656", "prompt": "往开阔地扔烟", "expect_intent": "THROW_SMOKE", "expect_slots": ["地点开阔地"]}
+{"id": "DEV-MIX-T-002370", "prompt": "往广场封烟", "expect_intent": "THROW_SMOKE", "expect_slots": ["地点广场"]}

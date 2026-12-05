@@ -1,0 +1,4 @@
+hwbench 摘要  2026-12-05 23:25:18
+CPU 逻辑 16 核 / 物理 8 核 / 内存 31.1 GB
+
+cpu      AMD Ryzen 7 9700X 8-Core Proce    13.36 ms/token    74.9 tok/s  意图 37/48  一致 参照

@@ -1,0 +1,100 @@
+{"user": "[血35 弹11]门口有人吗", "reply": "门口一个", "intent": "REPORT_ENEMY", "slots": ["地点门口"]}
+{"user": "高台几个", "reply": "高台有狙", "intent": "REPORT_ENEMY", "slots": ["地点高台"]}
+{"user": "看一眼路口", "reply": "路口有人", "intent": "REPORT_ENEMY", "slots": ["地点路口"]}
+{"user": "[血58 弹9]低地那边啥情况", "reply": "低地露头了", "intent": "REPORT_ENEMY", "slots": ["地点低地"]}
+{"user": "楼梯上有人没", "reply": "楼梯上有动静", "intent": "REPORT_ENEMY", "slots": ["地点楼梯"]}
+{"user": "房顶瞅瞅", "reply": "房顶有人", "intent": "REPORT_ENEMY", "slots": ["地点房顶"]}
+{"user": "[血27 弹4]洞口有没有人", "reply": "洞口有人", "intent": "REPORT_ENEMY", "slots": ["地点洞口"]}
+{"user": "隧道里啥样", "reply": "隧道里有人", "intent": "REPORT_ENEMY", "slots": ["地点隧道"]}
+{"user": "桥上看看", "reply": "桥上一个", "intent": "REPORT_ENEMY", "slots": ["地点桥"]}
+{"user": "[血71 弹19]广场人多不多", "reply": "广场有人绕", "intent": "REPORT_ENEMY", "slots": ["地点广场", "数量多"]}
+{"user": "箱子后面呢", "reply": "箱后一个", "intent": "REPORT_ENEMY", "slots": ["地点箱子"]}
+{"user": "墙后有没有人", "reply": "墙后有人", "intent": "REPORT_ENEMY", "slots": ["地点墙后"]}
+{"user": "[血19 弹2]拐角蹲着没", "reply": "拐角蹲着人", "intent": "REPORT_ENEMY", "slots": ["地点拐角"]}
+{"user": "通道里有动静吗", "reply": "通道有人走", "intent": "REPORT_ENEMY", "slots": ["地点通道"]}
+{"user": "开阔地有人跑吗", "reply": "开阔地有人跑", "intent": "REPORT_ENEMY", "slots": ["地点开阔地"]}
+{"user": "[血44 弹8]出生点那边呢", "reply": "出生点有人", "intent": "REPORT_ENEMY", "slots": ["地点出生点"]}
+{"user": "撤离点有人守吗", "reply": "撤离点有人", "intent": "REPORT_ENEMY", "slots": ["地点撤离点"]}
+{"user": "补给点啥情况", "reply": "补给点俩", "intent": "REPORT_ENEMY", "slots": ["地点补给点"]}
+{"user": "[血62 弹16]门口俩在哪", "reply": "门口俩", "intent": "REPORT_ENEMY", "slots": ["地点门口", "数量两"]}
+{"user": "高台一个在哪", "reply": "高台一个", "intent": "REPORT_ENEMY", "slots": ["地点高台", "数量一"]}
+{"user": "路口三个", "reply": "路口三个", "intent": "REPORT_ENEMY", "slots": ["地点路口", "数量三"]}
+{"user": "[血33 弹6]远处高台有人吗", "reply": "远处高台有人", "intent": "REPORT_ENEMY", "slots": ["地点高台", "距离远"]}
+{"user": "近点门口几个", "reply": "门口近点有人", "intent": "REPORT_ENEMY", "slots": ["地点门口", "距离近"]}
+{"user": "中距离楼梯咋样", "reply": "楼梯中距离有人", "intent": "REPORT_ENEMY", "slots": ["地点楼梯", "距离中"]}
+{"user": "[血50 弹13]低地露头了", "reply": "低地一个", "intent": "REPORT_ENEMY", "slots": ["地点低地"]}
+{"user": "箱子后蹲着谁", "reply": "箱后蹲着俩", "intent": "REPORT_ENEMY", "slots": ["地点箱子"]}
+{"user": "桥上那个蹲下了", "reply": "桥上一个蹲着", "intent": "REPORT_ENEMY", "slots": ["地点桥", "数量一"]}
+{"user": "[血81 弹24]广场有人绕", "reply": "广场有人绕圈", "intent": "REPORT_ENEMY", "slots": ["地点广场"]}
+{"user": "楼梯口卡人了吗", "reply": "楼梯口卡了一个", "intent": "REPORT_ENEMY", "slots": ["地点楼梯"]}
+{"user": "房顶是不是有狙", "reply": "房顶有狙", "intent": "REPORT_ENEMY", "slots": ["地点房顶"]}
+{"user": "[血21 弹3]洞口是不是有动静", "reply": "洞口有动静", "intent": "REPORT_ENEMY", "slots": ["地点洞口"]}
+{"user": "隧道俩人", "reply": "隧道俩", "intent": "REPORT_ENEMY", "slots": ["地点隧道", "数量两"]}
+{"user": "拐角一个", "reply": "拐角一个", "intent": "REPORT_ENEMY", "slots": ["地点拐角", "数量一"]}
+{"user": "[血39 弹7]通道有人走", "reply": "通道一个", "intent": "REPORT_ENEMY", "slots": ["地点通道"]}
+{"user": "开阔地有人跑", "reply": "开阔地一个", "intent": "REPORT_ENEMY", "slots": ["地点开阔地"]}
+{"user": "出生点有人", "reply": "出生点一个", "intent": "REPORT_ENEMY", "slots": ["地点出生点"]}
+{"user": "[血66 弹21]撤离点有人守", "reply": "撤离点有人守", "intent": "REPORT_ENEMY", "slots": ["地点撤离点"]}
+{"user": "补给点俩", "reply": "补给点有人", "intent": "REPORT_ENEMY", "slots": ["地点补给点", "数量两"]}
+{"user": "高台上面有人吗", "reply": "高台上面有人", "intent": "REPORT_ENEMY", "slots": ["地点高台"]}
+{"user": "[血12 弹1]门口几个敌人", "reply": "门口三个", "intent": "REPORT_ENEMY", "slots": ["地点门口"]}
+{"user": "低地一个", "reply": "低地露头了", "intent": "REPORT_ENEMY", "slots": ["地点低地", "数量一"]}
+{"user": "远处桥上有人", "reply": "远处桥上有人", "intent": "REPORT_ENEMY", "slots": ["地点桥", "距离远"]}
+{"user": "[血73 弹17]路口是不是有人过来", "reply": "路口有人往这边走", "intent": "REPORT_ENEMY", "slots": ["地点路口"]}
+{"user": "墙后是不是藏着人", "reply": "墙后藏着人", "intent": "REPORT_ENEMY", "slots": ["地点墙后"]}
+{"user": "箱子三个", "reply": "箱后三个", "intent": "REPORT_ENEMY", "slots": ["地点箱子", "数量三"]}
+{"user": "[血55 弹10]广场一堆人", "reply": "广场一堆人", "intent": "REPORT_ENEMY", "slots": ["地点广场", "数量多"]}
+{"user": "通道远处有人", "reply": "通道远处有人", "intent": "REPORT_ENEMY", "slots": ["地点通道", "距离远"]}
+{"user": "拐角近点有人", "reply": "拐角近点有人", "intent": "REPORT_ENEMY", "slots": ["地点拐角", "距离近"]}
+{"user": "补给点中距离呢", "reply": "补给点中距离有人", "intent": "REPORT_ENEMY", "slots": ["地点补给点", "距离中"]}
+{"user": "开阔地远处有人动", "reply": "开阔地远处有人动", "intent": "REPORT_ENEMY", "slots": ["地点开阔地", "距离远"]}
+{"user": "[血42 弹12]我还能顶吗", "reply": "我还能顶", "intent": "REPORT_STATUS", "slots": ["血42", "弹12"]}
+{"user": "我血63还能打", "reply": "我状态还能打", "intent": "REPORT_STATUS", "slots": ["血63"]}
+{"user": "血17弹3要完了", "reply": "我快没血了", "intent": "REPORT_STATUS", "slots": ["血17", "弹3"]}
+{"user": "血50弹20报一下", "reply": "我剩一半血", "intent": "REPORT_STATUS", "slots": ["血50", "弹20"]}
+{"user": "我血80弹30", "reply": "我血还行", "intent": "REPORT_STATUS", "slots": ["血80", "弹30"]}
+{"user": "血9弹0", "reply": "我弹快空了", "intent": "REPORT_STATUS", "slots": ["血9", "弹0"]}
+{"user": "[血55 弹8]还能打不", "reply": "我还能打", "intent": "REPORT_STATUS", "slots": ["血55", "弹8"]}
+{"user": "我血22挨了一下", "reply": "我挨了一下", "intent": "REPORT_STATUS", "slots": ["血22"]}
+{"user": "血70弹25够用不", "reply": "弹还够", "intent": "REPORT_STATUS", "slots": ["血70", "弹25"]}
+{"user": "[血35 弹5]撑得住吗", "reply": "我撑得住", "intent": "REPORT_STATUS", "slots": ["血35", "弹5"]}
+{"user": "我血44", "reply": "我血不多了", "intent": "REPORT_STATUS", "slots": ["血44"]}
+{"user": "血90弹18", "reply": "我状态还行", "intent": "REPORT_STATUS", "slots": ["血90", "弹18"]}
+{"user": "血12弹1快没了", "reply": "我血快没了", "intent": "REPORT_STATUS", "slots": ["血12", "弹1"]}
+{"user": "[血68 弹0]弹空了", "reply": "我弹快空了", "intent": "REPORT_STATUS", "slots": ["血68", "弹0"]}
+{"user": "我血30", "reply": "我血见底了", "intent": "REPORT_STATUS", "slots": ["血30"]}
+{"user": "血99弹30满状态", "reply": "我状态还能打", "intent": "REPORT_STATUS", "slots": ["血99", "弹30"]}
+{"user": "[血25 弹6]还行吗", "reply": "我还行", "intent": "REPORT_STATUS", "slots": ["血25", "弹6"]}
+{"user": "血8挨了一下", "reply": "我快撑不住了", "intent": "REPORT_STATUS", "slots": ["血8"]}
+{"user": "我血75弹28", "reply": "弹还多一点", "intent": "REPORT_STATUS", "slots": ["血75", "弹28"]}
+{"user": "[血18 弹2]要顶不住了", "reply": "我还能顶", "intent": "REPORT_STATUS", "slots": ["血18", "弹2"]}
+{"user": "血60弹15说说", "reply": "我没事", "intent": "REPORT_STATUS", "slots": ["血60", "弹15"]}
+{"user": "血5弹0", "reply": "我快没血了", "intent": "REPORT_STATUS", "slots": ["血5", "弹0"]}
+{"user": "[血48 弹11]报个状态", "reply": "我还顶得住", "intent": "REPORT_STATUS", "slots": ["血48", "弹11"]}
+{"user": "血36弹9", "reply": "我弹不多了", "intent": "REPORT_STATUS", "slots": ["血36", "弹9"]}
+{"user": "[血82 弹22]状态咋样", "reply": "我状态还能打", "intent": "REPORT_STATUS", "slots": ["血82", "弹22"]}
+{"user": "血15弹4", "reply": "我血快没了", "intent": "REPORT_STATUS", "slots": ["血15", "弹4"]}
+{"user": "我血66", "reply": "我血还行", "intent": "REPORT_STATUS", "slots": ["血66"]}
+{"user": "[血28 弹7]还能顶不", "reply": "我还能顶", "intent": "REPORT_STATUS", "slots": ["血28", "弹7"]}
+{"user": "血45弹16", "reply": "我剩一半血", "intent": "REPORT_STATUS", "slots": ["血45", "弹16"]}
+{"user": "[血7 弹1]完了", "reply": "我挨了一下", "intent": "REPORT_STATUS", "slots": ["血7", "弹1"]}
+{"user": "[血31 弹10]来个人帮下", "reply": "我这边要人", "intent": "REQUEST_SUPPORT", "slots": []}
+{"user": "[血46 弹6]谁来帮下", "reply": "谁来搭把手", "intent": "REQUEST_SUPPORT", "slots": []}
+{"user": "[血52 弹9]高台要人", "reply": "高台要支援", "intent": "REQUEST_SUPPORT", "slots": ["地点高台"]}
+{"user": "[血38 弹5]这边顶不住了", "reply": "这边顶不住", "intent": "REQUEST_SUPPORT", "slots": []}
+{"user": "[血19 弹3]快来人啊", "reply": "快来人", "intent": "REQUEST_SUPPORT", "slots": []}
+{"user": "[血61 弹13]门口来个人", "reply": "过来搭把手", "intent": "REQUEST_SUPPORT", "slots": ["地点门口"]}
+{"user": "[血64 弹14]楼梯帮我一把", "reply": "拉我一把", "intent": "REQUEST_SUPPORT", "slots": ["地点楼梯"]}
+{"user": "[血29 弹5]低地要支援", "reply": "低地要人", "intent": "REQUEST_SUPPORT", "slots": ["地点低地"]}
+{"user": "[血40 弹6]桥上过来", "reply": "快过来", "intent": "REQUEST_SUPPORT", "slots": ["地点桥"]}
+{"user": "广场救一下", "reply": "救一下", "intent": "REQUEST_SUPPORT", "slots": ["地点广场"]}
+{"user": "[血23 弹2]洞口要人", "reply": "洞口要人", "intent": "REQUEST_SUPPORT", "slots": ["地点洞口"]}
+{"user": "谁来搭把手", "reply": "谁来帮下", "intent": "REQUEST_SUPPORT", "slots": []}
+{"user": "[血77 弹20]房顶拉我一把", "reply": "拉我一把", "intent": "REQUEST_SUPPORT", "slots": ["地点房顶"]}
+{"user": "路口过来一下", "reply": "过来一下", "intent": "REQUEST_SUPPORT", "slots": ["地点路口"]}
+{"user": "[血14 弹4]箱子那边顶不住", "reply": "这边顶不住", "intent": "REQUEST_SUPPORT", "slots": ["地点箱子"]}
+{"user": "墙后要人", "reply": "我这边要人", "intent": "REQUEST_SUPPORT", "slots": ["地点墙后"]}
+{"user": "[血58 弹11]拐角帮下", "reply": "帮我一把", "intent": "REQUEST_SUPPORT", "slots": ["地点拐角"]}
+{"user": "帮我顶一下", "reply": "帮我顶一下", "intent": "REQUEST_SUPPORT", "slots": []}
+{"user": "[血9 弹0]撤离点拉我", "reply": "拉我一把", "intent": "REQUEST_SUPPORT", "slots": ["地点撤离点"]}
+{"user": "[血33 弹7]补给点快来", "reply": "快来人", "intent": "REQUEST_SUPPORT", "slots": ["地点补给点"]}

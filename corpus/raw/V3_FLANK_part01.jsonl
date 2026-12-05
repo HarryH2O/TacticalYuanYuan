@@ -1,0 +1,40 @@
+{"user": "[血35 弹30] 从旁边绕过去", "reply": "我绕一圈", "intent": "FLANK", "slots": ["方位右"]}
+{"user": "绕到他后面打", "reply": "我摸过去", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "走墙后头摸过去", "reply": "走侧边了", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "从楼梯绕上去", "reply": "从边上来", "intent": "FLANK", "slots": ["地点楼梯"]}
+{"user": "[血91 弹5] 绕后偷他呀", "reply": "从边上来", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "[血50 弹0] 走通道绕过去", "reply": "绕过去了", "intent": "FLANK", "slots": ["地点通道"]}
+{"user": "从洞口那边绕", "reply": "绕后了", "intent": "FLANK", "slots": ["地点洞口"]}
+{"user": "绕到箱子后头", "reply": "我绕一圈", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "别正面走边上", "reply": "我走边上", "intent": "FLANK", "slots": ["方位南"]}
+{"user": "从桥底下绕过去", "reply": "从边上来", "intent": "FLANK", "slots": ["地点桥"]}
+{"user": "绕去他后边打", "reply": "我绕", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "走低地绕过去", "reply": "我摸过去", "intent": "FLANK", "slots": ["地点低地"]}
+{"user": "[血75 弹5] 从拐角绕一下", "reply": "我走边上", "intent": "FLANK", "slots": ["地点拐角"]}
+{"user": "绕到房顶往下打", "reply": "我从旁边", "intent": "FLANK", "slots": ["地点房顶"]}
+{"user": "[血10 弹3] 从旁边摸过去呗", "reply": "我绕一圈", "intent": "FLANK", "slots": ["方位东"]}
+{"user": "绕到后头偷一下", "reply": "绕过去打", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "从隧道绕到后面", "reply": "我绕一圈", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "走门口那边绕", "reply": "绕后了", "intent": "FLANK", "slots": ["地点门口"]}
+{"user": "绕到墙后打他", "reply": "从侧面走", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "[血20 弹3] 从广场边上绕", "reply": "走侧边了", "intent": "FLANK", "slots": ["地点广场"]}
+{"user": "别硬冲走侧面", "reply": "走侧边了", "intent": "FLANK", "slots": ["方位左"]}
+{"user": "绕到路口那头", "reply": "我绕一圈", "intent": "FLANK", "slots": ["地点路口"]}
+{"user": "[血91 弹20] 从高台绕下来", "reply": "绕过去打", "intent": "FLANK", "slots": ["地点高台"]}
+{"user": "走箱子那边过", "reply": "我走边上", "intent": "FLANK", "slots": ["地点箱子"]}
+{"user": "绕后面打他呗", "reply": "我摸过去", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "从通道口摸过去", "reply": "绕过去打", "intent": "FLANK", "slots": ["地点通道"]}
+{"user": "[血6 弹0] 绕到他侧边打", "reply": "绕过去打", "intent": "FLANK", "slots": ["方位右"]}
+{"user": "走低地那边摸", "reply": "我绕", "intent": "FLANK", "slots": ["地点低地"]}
+{"user": "从桥绕到后面", "reply": "绕过去打", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "绕后偷一波呀", "reply": "从侧面走", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "[血25 弹15] 别正面上去绕一下", "reply": "绕过去打", "intent": "FLANK", "slots": ["方位左"]}
+{"user": "[血12 弹3] 走拐角贴墙过去", "reply": "从侧面走", "intent": "FLANK", "slots": ["地点拐角"]}
+{"user": "从补给点绕过去", "reply": "我绕", "intent": "FLANK", "slots": ["地点补给点"]}
+{"user": "绕到开阔地边上", "reply": "我绕一圈", "intent": "FLANK", "slots": ["地点开阔地"]}
+{"user": "[血35 弹20] 从出生点那边绕", "reply": "绕过去了", "intent": "FLANK", "slots": ["地点出生点"]}
+{"user": "[血12 弹1] 走楼梯绕到背后", "reply": "我走边上", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "绕到拐角打他呀", "reply": "我从旁边", "intent": "FLANK", "slots": ["地点拐角"]}
+{"user": "从旁边悄悄过去", "reply": "绕后了", "intent": "FLANK", "slots": ["方位南"]}
+{"user": "[血18 弹15] 绕到后头打他呢", "reply": "绕过去打", "intent": "FLANK", "slots": ["方位后"]}
+{"user": "[血10 弹5] 走隧道那头绕过去", "reply": "从侧面走", "intent": "FLANK", "slots": ["地点隧道"]}

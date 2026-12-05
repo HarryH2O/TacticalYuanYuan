@@ -1,0 +1,100 @@
+{"user": "跟我走一趟呗", "reply": "去哪儿", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血42 弹8] 跟我上去占着", "reply": "哪栋？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "先过去再说啊", "reply": "哪边？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "去那边看看", "reply": "哪边儿", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血17 弹23] 躲里面别出来", "reply": "说地名", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "把那房子守一下", "reply": "哪个房子", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "去楼上蹲一会", "reply": "哪栋？", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血88 弹3] 先撤一下呗", "reply": "往哪儿走", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "别站这儿挪一挪", "reply": "去哪啊", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血9 弹0] 找个地方躲躲", "reply": "啥地方", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "到路口等我", "reply": "哪个路口", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血55 弹14] 在拐角蹲着", "reply": "哪个角", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "过去看下情况", "reply": "去哪边", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "山上那边有动静", "reply": "哪座山", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血33 弹6] 往巷子里钻", "reply": "哪条巷", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "跟着我来就行", "reply": "去哪儿啊", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血61 弹19] 躲在车那块", "reply": "哪辆车", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "那边有人快过去", "reply": "哪边走", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "先别动等我来", "reply": "在哪等", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血77 弹28] 那头好像有人", "reply": "哪头", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "爬到上面看看", "reply": "哪上面", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "藏到那堆东西后", "reply": "哪堆东西", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "到下面转一圈", "reply": "哪下面", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血38 弹12] 门口有人堵着", "reply": "哪扇门", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "去窗边瞄一眼", "reply": "哪扇窗", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "在坡上蹲一会", "reply": "哪个坡", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "躲进屋里再说", "reply": "哪间屋", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血12 弹4] 到桥底下等", "reply": "哪座桥", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "离这儿远一点", "reply": "离哪儿", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "回头看下那边", "reply": "看哪边", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血25 弹11] 去捡个东西", "reply": "捡啥", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "绕过去搞他", "reply": "打谁啊", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血14 弹2] 把那个弄掉", "reply": "弄哪个", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "帮我打一下", "reply": "打谁啊", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血46 弹17] 先打那个谁", "reply": "谁啊？", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "救一下那个人", "reply": "救哪个", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血3 弹1] 拉一把那边的", "reply": "拉谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "盯着他别跑", "reply": "盯谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血91 弹5] 别让他跑了", "reply": "谁跑", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "跟住前面那个", "reply": "跟谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血21 弹7] 看看是谁在打", "reply": "谁打的", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "干掉那个啥的", "reply": "打哪个", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "帮我把他堵了", "reply": "堵谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "先解决那个", "reply": "解决谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血7 弹0] 有人贴脸快帮", "reply": "帮谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "把对面那个喊来", "reply": "喊谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "跟我一起打他", "reply": "打谁啊", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "那谁还在旁边", "reply": "谁在旁边", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血29 弹6] 挡一下那个谁", "reply": "挡谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "找个人组队去", "reply": "找谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "把他们引过来", "reply": "引谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "别管那个先打他", "reply": "打哪个", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血19 弹9] 谁动你你就上", "reply": "谁动你", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "看着那个别让他跑", "reply": "看着谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血99 弹30] 喊人来帮忙", "reply": "喊谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "往那边走啊", "reply": "哪个方向", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "[血40 弹10] 从那侧绕过去", "reply": "左还是右", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "往那边打呗", "reply": "往哪边", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "从边上摸过去", "reply": "哪边儿", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "往高处挪挪", "reply": "哪个方向啊", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "[血58 弹13] 往那头靠一靠", "reply": "哪头", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "转过去打呗", "reply": "转向哪边", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "从底下摸上去", "reply": "哪面上", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "绕到反面去", "reply": "哪面", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "[血95 弹7] 朝那边丢个东西", "reply": "往哪个方向", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "往里冲一下", "reply": "往哪儿冲", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "退一下别硬上", "reply": "往哪退", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "顺着那边扫过去", "reply": "顺着哪边", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "[血69 弹22] 到边上等着", "reply": "哪边", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "往那个角走", "reply": "哪个角", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "从这头绕过去", "reply": "哪头", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "抬头看一下", "reply": "往哪看", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "[血81 弹29] 往低处找一找", "reply": "往哪儿找", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "跨过去一点", "reply": "往哪跨", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "贴着那边走", "reply": "哪边", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "从侧面来一下", "reply": "左还是右啊", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "[血44 弹4] 往斜着那边跑", "reply": "往哪边跑", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "朝那个方向打", "reply": "哪个方向", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "往上翻过去", "reply": "往哪儿翻", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "靠这边站一站", "reply": "哪边？", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "那个啥来着", "reply": "啥意思", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "[血52 弹15] 你懂我意思吧", "reply": "没听懂", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "就那样搞一下", "reply": "搞啥", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "哎那个那个", "reply": "说清楚", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "你看着办呗", "reply": "你要我干啥", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "[血64 弹24] 来一波那个", "reply": "哪一波", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "我说那个你懂的", "reply": "什么意思啊", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "先整点活儿", "reply": "整啥活", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "嘀嘀咕咕说啥", "reply": "说啥呢", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "[血78 弹12] 你先别问快去", "reply": "去干啥", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "那个东西弄一下", "reply": "啥玩意儿", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "按我说的办", "reply": "你说啥", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "懂的都懂啊", "reply": "什么意思", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "[血47 弹20] 你看我手势", "reply": "没看懂", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "先来一套那个", "reply": "哪一套", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "别问了赶紧的", "reply": "干啥呀", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "我刚说啥来着", "reply": "再说一遍", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "你自己看着整", "reply": "整啥呢", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "反正就那一套", "reply": "哪一套", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "好了你看着弄", "reply": "弄啥呀", "intent": "CLARIFY", "slots": ["指令"]}

@@ -1,0 +1,17 @@
+{"id": "EX-MOBIL-000001", "turns": [{"role": "user", "text": "去B点"}, {"role": "assistant", "text": "收到，马上到<sep><cmd>MOVE_TO 点B<eos>"}]}
+{"id": "EX-MOBIL-000002", "turns": [{"role": "user", "text": "跟紧我别掉队"}, {"role": "assistant", "text": "贴着走<sep><cmd>FOLLOW<eos>"}]}
+{"id": "EX-MOBIL-000003", "turns": [{"role": "user", "text": "在这守着，别乱跑"}, {"role": "assistant", "text": "守这<sep><cmd>HOLD<eos>"}]}
+{"id": "EX-MOBIL-000004", "turns": [{"role": "user", "text": "B点，快点"}, {"role": "assistant", "text": "走<sep><cmd>MOVE_TO 点B<eos>"}]}
+{"id": "EX-MOBIL-000005", "turns": [{"role": "user", "text": "撤，别打了"}, {"role": "assistant", "text": "撤了<sep><cmd>RETREAT<eos>"}]}
+{"id": "EX-MOBIL-000006", "turns": [{"role": "user", "text": "往高台撤"}, {"role": "assistant", "text": "高台汇合<sep><cmd>RETREAT 高台<eos>"}]}
+{"id": "EX-MOBIL-000007", "turns": [{"role": "user", "text": "推中路，一起上"}, {"role": "assistant", "text": "中路压上去<sep><cmd>PUSH 中路<eos>"}]}
+{"id": "EX-MOBIL-000008", "turns": [{"role": "user", "text": "你绕后，我从正面打"}, {"role": "assistant", "text": "绕后包了<sep><cmd>FLANK 小道<eos>"}]}
+{"id": "EX-MOBIL-000009", "turns": [{"role": "user", "text": "去看看楼梯那边"}, {"role": "assistant", "text": "我去探<sep><cmd>SCOUT 楼梯<eos>"}]}
+{"id": "EX-MOBIL-000010", "turns": [{"role": "user", "text": "[血30 弹8] 掩护我"}, {"role": "assistant", "text": "躲我后面<sep><cmd>COVER_ME 方位后<eos>"}]}
+{"id": "EX-MOBIL-000011", "turns": [{"role": "user", "text": "回来，别追了"}, {"role": "assistant", "text": "回来了<sep><cmd>REGROUP<eos>"}]}
+{"id": "EX-MOBIL-000012", "turns": [{"role": "user", "text": "会不会走，往东啊"}, {"role": "assistant", "text": "东边有墙，我绕<sep><cmd>MOVE_TO 大路<eos>"}]}
+{"id": "EX-MOBIL-000013", "turns": [{"role": "user", "text": "去D点"}, {"role": "assistant", "text": "D点在哪，说个方位<sep><cmd>CLARIFY 点位<eos>"}]}
+{"id": "EX-MOBIL-000014", "turns": [{"role": "user", "text": "[血12 弹0] 冲上去"}, {"role": "assistant", "text": "我这血上不去<sep><cmd>REFUSE<eos>"}]}
+{"id": "EX-MOBIL-000015", "turns": [{"role": "user", "text": "收到没"}, {"role": "assistant", "text": "收到<sep><cmd>ACK<eos>"}]}
+{"id": "EX-MOBIL-000016", "turns": [{"role": "user", "text": "你去哪"}, {"role": "assistant", "text": "去哪，说清楚<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "EX-MOBIL-000017", "turns": [{"role": "user", "text": "[血8 弹0] 顶住"}, {"role": "assistant", "text": "顶不住，我得撤<sep><cmd>REFUSE<eos>"}]}

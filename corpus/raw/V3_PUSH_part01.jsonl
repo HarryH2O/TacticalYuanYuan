@@ -1,0 +1,40 @@
+{"user": "[血10 弹30] 往前压一压呗", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "大伙往上冲啊", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "[血60 弹2] 冲到高台上去", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "直接压过去呗", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "跟我往前推呀", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "[血7 弹0] 别停继续往前", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "都给我压上去", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "冲过那个路口", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "快点顶到门口", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "[血5 弹5] 一起压到桥那", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "冲啊大伙跟上", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "冲到箱子后面", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "压到墙后头去", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "大伙往上顶呀", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "[血12 弹20] 往前走别磨蹭", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "直接冲进通道", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "跟我上房顶去", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "都往前涌一涌", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "压到拐角那儿", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "冲过那片开阔地", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "一路往前推呗", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "快点冲上楼梯", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "顶到广场中间", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "大伙一起往前", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "[血5 弹30] 别躲了往上冲", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "[血7 弹25] 冲到低地那边", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "往前贴着墙走", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "压过去别回头", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "跟我冲洞口去", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "别犹豫直接冲", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "先上去再说呗", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "压到补给点去", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "[血60 弹30] 都冲到桥头去", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "往前慢慢压", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "冲进隧道里头", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "顶上去别停下", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "[血42 弹30] 跟我压到低地", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "都往门口挤一挤", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "一口气冲过去", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "往前压别落单", "reply": "往前压", "intent": "PUSH", "slots": []}

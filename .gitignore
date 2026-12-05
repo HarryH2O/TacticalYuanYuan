@@ -1,0 +1,52 @@
+# 编译产物
+java/out/
+*.class
+*.jar
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+
+# 训练中间产物：只保留当前线上的 runs/sft_v16/
+runs/sft_v[1-9]/
+runs/sft_v1[0-5]/
+runs/sft_v16_*/
+# v17 起的新轮次：只保留最终选中的 ckpt，其余（log/samples/中间 epoch）不入库
+runs/sft_v17/best.pt
+runs/sft_v17/step_*.pt
+runs/sft_v17/last.pt
+
+# 历史语料：只保留 corpus/merged/tactical_v17.jsonl
+corpus/merged/tactical_v[1-9].jsonl
+corpus/merged/tactical_v1[0-6].jsonl
+
+# 由 corpus/merged/tactical_v17.jsonl 一条命令重建的中间产物
+# （prep_train.py -> carve_dev.py -> MiniYuanYuan/tools/data.py，见 docs/ARCHITECTURE.md 2.2）
+dataset/
+corpus/merged/*_prepped.jsonl
+corpus/merged/*_train.jsonl
+
+# 训练缓存与临时文件
+*.tmp
+*.log
+_probe/
+.mplcache/
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.idea/
+.vscode/
+*.iml
+
+# 注意：out/ 里要发布的权重与报告必须入库，因此不对 out/ 整体忽略，
+# 只忽略其中的中间文件。
+out/_tmp/
+out/_holdout_view.txt
+out/*.pt
+out/_*_srcs.txt
+
+# 上传说明只留在本地，不入库
+UPLOAD.md

@@ -1,0 +1,18 @@
+== KV 前缀复用一致性（贪心解码，逐 token 比对）==
+第 1轮 复用  0/  9 一致  东北边一个，中<sep><cmd>REPORT_ENEMY 方位东北 数量一 距离中<sep><eos>
+第 2轮 复用 14/ 47 一致  我看着<sep><cmd>REGROUP<sep><eos>
+第 3轮 复用 50/ 68 一致  我压这边<sep><cmd>SUPPRESS 方位东北<sep><eos>
+第 4轮 复用 72/101 一致  我压着<sep><cmd>COVER_ME 目标我<sep><eos>
+第 5轮 复用104/128 一致  撤到后面<sep><cmd>RETREAT<sep><eos>
+第 6轮 复用132/151 一致  撤到后面<sep><cmd>RETREAT<sep><eos>
+第 7轮 复用155/175 一致  我过去<sep><cmd>MOVE_TO 地点路口<sep><eos>
+第 8轮 复用178/202 一致  来烟了<sep><cmd>THROW_SMOKE 方位东<sep><eos>
+第 9轮 复用205/234 一致  封好了<sep><cmd>THROW_SMOKE 方位东南<sep><eos>
+第10轮 复用237/265 一致  我过去<sep><cmd>REGROUP<sep><eos>
+
+不一致轮数 0/10
+参照组前向 token 1612 ｜ 实验组 465 ｜ 省 1147 (71.2%)
+结论：复用与全量重算逐 token 一致，可安全上线
+
+[stderr]
+WARNING: Using incubator modules: jdk.incubator.vector

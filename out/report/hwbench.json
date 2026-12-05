@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-05 23:25:18",
+  "host": "Harry-Windows",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.14.7",
+  "torch": "2.9.1+cpu",
+  "hip": null,
+  "cuda": null,
+  "weights": "github\\runs\\sft_v16\\chosen_ep8.pt",
+  "weights_mb": 75.3,
+  "holdout": "github\\eval\\holdout_v17.jsonl",
+  "cases": 48,
+  "threads": 1,
+  "gen_kw": {
+    "max_new_tokens": 48,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "do_sample": false,
+    "repetition_penalty": 1.1,
+    "no_repeat_ngram_size": 3
+  },
+  "cpu": {
+    "logical_cores": 16,
+    "physical_cores": 8,
+    "total_mem_gb": 31.1,
+    "machine": "AMD64",
+    "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+    "model": "AMD Ryzen 7 9700X 8-Core Processor"
+  },
+  "devices": [
+    {
+      "kind": "cpu",
+      "index": -1,
+      "name": "AMD Ryzen 7 9700X 8-Core Processor",
+      "backend": "torch-cpu",
+      "usable": true,
+      "reason": "",
+      "ms_per_token": 13.36,
+      "tok_per_s": 74.9,
+      "intent_acc": 77.1,
+      "intent_ok": 37,
+      "intent_total": 48,
+      "token_match": "参照",
+      "token_match_n": 0,
+      "tokens": 105,
+      "error": ""
+    }
+  ]
+}

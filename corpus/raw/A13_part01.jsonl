@@ -1,0 +1,100 @@
+{"user": "回来找我", "reply": "我回来了", "intent": "REGROUP", "slots": []}
+{"user": "[血42 弹8] 大家往一起靠", "reply": "这就靠过去", "intent": "REGROUP", "slots": []}
+{"user": "都回来", "reply": "都到齐没", "intent": "REGROUP", "slots": []}
+{"user": "往我这边聚", "reply": "往你那边走", "intent": "REGROUP", "slots": []}
+{"user": "[血19 弹2] 靠过来一点", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "[血34 弹7] 回我身边来", "reply": "汇合了", "intent": "REGROUP", "slots": []}
+{"user": "回来集合", "reply": "我也到", "intent": "REGROUP", "slots": []}
+{"user": "往高台靠", "reply": "我这边到了", "intent": "REGROUP", "slots": ["地点高台"]}
+{"user": "到门口来", "reply": "马上到", "intent": "REGROUP", "slots": ["地点门口"]}
+{"user": "[血61 弹12] 都回房顶", "reply": "跟着你走", "intent": "REGROUP", "slots": ["地点房顶"]}
+{"user": "我在洞口 过来", "reply": "我在你旁边了", "intent": "REGROUP", "slots": ["地点洞口"]}
+{"user": "[血56 弹13] 找我 我在箱子这", "reply": "我靠过去了", "intent": "REGROUP", "slots": ["地点箱子"]}
+{"user": "往路口走", "reply": "往一起凑", "intent": "REGROUP", "slots": ["地点路口"]}
+{"user": "[血15 弹3] 回楼梯来", "reply": "来了来了", "intent": "REGROUP", "slots": ["地点楼梯"]}
+{"user": "都到广场来", "reply": "聚一下", "intent": "REGROUP", "slots": ["地点广场"]}
+{"user": "回墙后", "reply": "等我一下", "intent": "REGROUP", "slots": ["地点墙后"]}
+{"user": "[血77 弹20] 往拐角靠", "reply": "我往回走", "intent": "REGROUP", "slots": ["地点拐角"]}
+{"user": "到通道来", "reply": "集合了", "intent": "REGROUP", "slots": ["地点通道"]}
+{"user": "回低地", "reply": "我到了", "intent": "REGROUP", "slots": ["地点低地"]}
+{"user": "[血9 弹1] 往桥上走", "reply": "凑一块", "intent": "REGROUP", "slots": ["地点桥"]}
+{"user": "回出生点集合", "reply": "靠过来了", "intent": "REGROUP", "slots": ["地点出生点"]}
+{"user": "到撤离点来", "reply": "我就来", "intent": "REGROUP", "slots": ["地点撤离点"]}
+{"user": "[血48 弹0] 回补给点", "reply": "我回来了", "intent": "REGROUP", "slots": ["地点补给点"]}
+{"user": "往开阔地靠", "reply": "这就靠过去", "intent": "REGROUP", "slots": ["地点开阔地"]}
+{"user": "打完就回来", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "[血23 弹9] 别散开 回来", "reply": "往你那边走", "intent": "REGROUP", "slots": []}
+{"user": "靠近我", "reply": "我也到", "intent": "REGROUP", "slots": []}
+{"user": "一起走", "reply": "我这边到了", "intent": "REGROUP", "slots": []}
+{"user": "[血55 弹15] 我在这 快来", "reply": "马上到", "intent": "REGROUP", "slots": []}
+{"user": "都回来别跑远", "reply": "跟着你走", "intent": "REGROUP", "slots": []}
+{"user": "[血35 弹6] 到隧道口来", "reply": "我在你旁边了", "intent": "REGROUP", "slots": ["地点隧道"]}
+{"user": "[血31 弹5] 往你那边靠", "reply": "往一起凑", "intent": "REGROUP", "slots": []}
+{"user": "回门口等我", "reply": "我靠过去了", "intent": "REGROUP", "slots": ["地点门口"]}
+{"user": "[血88 弹26] 都聚过来", "reply": "来了来了", "intent": "REGROUP", "slots": []}
+{"user": "往我身后站", "reply": "聚一下", "intent": "REGROUP", "slots": []}
+{"user": "都回来 我数三下", "reply": "等我一下", "intent": "REGROUP", "slots": []}
+{"user": "[血12 弹2] 先回来再说", "reply": "我往回走", "intent": "REGROUP", "slots": []}
+{"user": "回我这儿", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "往一块凑", "reply": "我到了", "intent": "REGROUP", "slots": []}
+{"user": "[血40 弹11] 到我这来", "reply": "凑一块", "intent": "REGROUP", "slots": []}
+{"user": "别散了 回来", "reply": "靠过来了", "intent": "REGROUP", "slots": []}
+{"user": "往桥那边靠", "reply": "我就来", "intent": "REGROUP", "slots": ["地点桥"]}
+{"user": "[血67 弹18] 快回来", "reply": "都到齐没", "intent": "REGROUP", "slots": []}
+{"user": "都在哪 回来", "reply": "我回来了", "intent": "REGROUP", "slots": []}
+{"user": "[血81 弹24] 往我这走", "reply": "这就靠过去", "intent": "REGROUP", "slots": []}
+{"user": "[血28 弹6] 赶紧回来", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "这里集合", "reply": "往你那边走", "intent": "REGROUP", "slots": []}
+{"user": "跟着我走", "reply": "我也到", "intent": "REGROUP", "slots": []}
+{"user": "[血73 弹22] 回来等我", "reply": "我这边到了", "intent": "REGROUP", "slots": []}
+{"user": "大家都靠过来", "reply": "马上到", "intent": "REGROUP", "slots": []}
+{"user": "往后撤", "reply": "我退了", "intent": "RETREAT", "slots": []}
+{"user": "别恋战 退", "reply": "撤", "intent": "RETREAT", "slots": []}
+{"user": "往回走", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "先撤", "reply": "我跟着撤", "intent": "RETREAT", "slots": []}
+{"user": "[血18 弹3] 撤吧", "reply": "不打了我走", "intent": "RETREAT", "slots": []}
+{"user": "撤到高台去", "reply": "我先撤", "intent": "RETREAT", "slots": ["地点高台"]}
+{"user": "退到门口", "reply": "退到后面", "intent": "RETREAT", "slots": ["地点门口"]}
+{"user": "往房顶撤", "reply": "我掉头了", "intent": "RETREAT", "slots": ["地点房顶"]}
+{"user": "[血44 弹9] 回洞口", "reply": "我往回撤", "intent": "RETREAT", "slots": ["地点洞口"]}
+{"user": "退到箱子后面", "reply": "这波打不了", "intent": "RETREAT", "slots": ["地点箱子"]}
+{"user": "往路口撤", "reply": "顶不住", "intent": "RETREAT", "slots": ["地点路口"]}
+{"user": "[血7 弹0] 我不打了", "reply": "别硬撑", "intent": "RETREAT", "slots": []}
+{"user": "撤到楼梯", "reply": "血不多了先走", "intent": "RETREAT", "slots": ["地点楼梯"]}
+{"user": "往广场退", "reply": "再打就没了", "intent": "RETREAT", "slots": ["地点广场"]}
+{"user": "[血63 弹17] 回墙后", "reply": "我听你的", "intent": "RETREAT", "slots": ["地点墙后"]}
+{"user": "从拐角撤", "reply": "撤了再说", "intent": "RETREAT", "slots": ["地点拐角"]}
+{"user": "走通道退", "reply": "我掩护你先退", "intent": "RETREAT", "slots": ["地点通道"]}
+{"user": "[血29 弹5] 从低地走", "reply": "我断后", "intent": "RETREAT", "slots": ["地点低地"]}
+{"user": "绕着走", "reply": "你走我跟着", "intent": "RETREAT", "slots": []}
+{"user": "[血52 弹11] 回出生点", "reply": "先回出生点", "intent": "RETREAT", "slots": ["地点出生点"]}
+{"user": "撤到撤离点", "reply": "我跟着撤", "intent": "RETREAT", "slots": ["地点撤离点"]}
+{"user": "去那边再说", "reply": "先撤一步", "intent": "RETREAT", "slots": []}
+{"user": "往外退", "reply": "不打了", "intent": "RETREAT", "slots": []}
+{"user": "[血20 弹3] 别打了先走", "reply": "走吧走吧", "intent": "RETREAT", "slots": []}
+{"user": "[血14 弹1] 顶不住了", "reply": "我撤了", "intent": "RETREAT", "slots": []}
+{"user": "往后退几步", "reply": "往后退", "intent": "RETREAT", "slots": []}
+{"user": "我先溜", "reply": "先溜了", "intent": "RETREAT", "slots": []}
+{"user": "[血37 弹8] 不硬撑了", "reply": "我跟上", "intent": "RETREAT", "slots": []}
+{"user": "先退一下", "reply": "我退了", "intent": "RETREAT", "slots": []}
+{"user": "[血70 弹21] 别追了", "reply": "撤", "intent": "RETREAT", "slots": []}
+{"user": "回头走", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "[血25 弹2] 撤到后面", "reply": "我跟着撤", "intent": "RETREAT", "slots": []}
+{"user": "我掩护你先走", "reply": "不打了我走", "intent": "RETREAT", "slots": []}
+{"user": "[血58 弹14] 再打就没了", "reply": "我先撤", "intent": "RETREAT", "slots": []}
+{"user": "血不多了 走", "reply": "退到后面", "intent": "RETREAT", "slots": []}
+{"user": "[血33 弹6] 撤了撤了", "reply": "我掉头了", "intent": "RETREAT", "slots": []}
+{"user": "先别冲了", "reply": "我往回撤", "intent": "RETREAT", "slots": []}
+{"user": "[血46 弹12] 往下退", "reply": "这波打不了", "intent": "RETREAT", "slots": []}
+{"user": "我断后 你先走", "reply": "顶不住", "intent": "RETREAT", "slots": []}
+{"user": "[血80 弹25] 先回补给点补", "reply": "撤到补给点再补", "intent": "RETREAT", "slots": ["地点补给点"]}
+{"user": "这波打不了", "reply": "别硬撑", "intent": "RETREAT", "slots": []}
+{"user": "[血11 弹0] 别恋战", "reply": "血不多了先走", "intent": "RETREAT", "slots": []}
+{"user": "先退再说", "reply": "再打就没了", "intent": "RETREAT", "slots": []}
+{"user": "[血66 弹19] 往回撤", "reply": "我听你的", "intent": "RETREAT", "slots": []}
+{"user": "先撤一步", "reply": "撤了再说", "intent": "RETREAT", "slots": []}
+{"user": "[血39 弹7] 别再往前了", "reply": "我掩护你先退", "intent": "RETREAT", "slots": []}
+{"user": "全退回来", "reply": "我断后", "intent": "RETREAT", "slots": []}
+{"user": "[血22 弹4] 走吧", "reply": "你走我跟着", "intent": "RETREAT", "slots": []}
+{"user": "往里撤", "reply": "先撤一步", "intent": "RETREAT", "slots": []}
+{"user": "[血75 弹23] 先稳一下", "reply": "不打了", "intent": "RETREAT", "slots": []}

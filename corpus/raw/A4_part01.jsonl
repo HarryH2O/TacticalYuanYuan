@@ -1,0 +1,100 @@
+{"user": "[血63 弹12] 去洞那看看", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "坑口有人吗", "reply": "这就走", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "洞口边我先过去了", "reply": "行", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "[血38 弹6] 你先去洞那蹲着", "reply": "知道了", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "能不能去坑口瞅一眼", "reply": "等我", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "给我去洞口边站一下", "reply": "我先去", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "[血71 弹19] 帮我看下洞那", "reply": "我从上面绕", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "那啥，洞那你去一趟", "reply": "那边有点远", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "坑口吧，你过去", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "[血12 弹3] 去一下洞口边", "reply": "我来", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "洞那，快去", "reply": "走咯", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "你要不要去坑口转转", "reply": "我先去看看", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "[血55 弹21] 坑口那边你溜一圈", "reply": "前面有点危险", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "洞口边我看着，你去坑口", "reply": "我摸过去", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "洞那别停太久", "reply": "稍等", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "[血80 弹9] 往洞那走", "reply": "这就过去", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "坑口走起", "reply": "我绕后面", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "你往洞口边靠", "reply": "别急", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "[血29 弹14] 先别管别的，去洞那", "reply": "我跟上", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "洞那有没有人，去看看", "reply": "往那边走", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "去趟坑口呗", "reply": "我看看", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "[血44 弹27] 洞口边我马上到，你先去", "reply": "好嘞", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "坑口需要人", "reply": "来了来了", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "你冲洞那跑", "reply": "我跑过去", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "[血7 弹2] 洞那好像有人，过去看看", "reply": "我直接从这过", "intent": "MOVE_TO", "slots": ["地点洞口"]}
+{"user": "[血91 弹5] 你进地道看看", "reply": "前方有人", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "洞里几个", "reply": "我垫一下", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "隧道里头我先钻了", "reply": "我跳下去", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "[血33 弹11] 你先下地道", "reply": "跟上你", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "能不能钻进洞里", "reply": "我探探路", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "给我进隧道里头", "reply": "走吧", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "[血60 弹18] 帮我探下地道", "reply": "我到了", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "那啥，洞里你先走", "reply": "我从左边", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "地道吧，你往里走", "reply": "别慌", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "[血18 弹4] 进洞里一下", "reply": "我绕过去", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "地道，快点进去", "reply": "就位了", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "要不你钻隧道里头", "reply": "我盯那边", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "[血76 弹22] 洞里你慢慢摸过去", "reply": "我慢慢摸", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "隧道里头我跟着，你先进", "reply": "先等等我", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "地道别冲太猛", "reply": "我冲过去", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "[血50 弹7] 朝地道走", "reply": "我瞄着呢", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "钻地道去", "reply": "马上就来", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "你往隧道里头钻", "reply": "我换个路", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "[血25 弹16] 先别急，下地道", "reply": "我过去了", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "地道那边有动静", "reply": "这路我熟", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "隧道里头得有人", "reply": "我贴墙走", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "[血68 弹29] 洞里空着呢", "reply": "我翻上去", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "我这就钻洞里", "reply": "我蹲着过去", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "地道口别堵着", "reply": "马上来", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "[血9 弹1] 洞里好像有动静，我钻进去", "reply": "我绕前面", "intent": "MOVE_TO", "slots": ["地点隧道"]}
+{"user": "[血22 弹8] 桥头你去瞄一眼", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "过桥了没", "reply": "这就走", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "桥上我站着", "reply": "行", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "[血47 弹15] 你先上桥头", "reply": "知道了", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "能不能过桥看一下", "reply": "等我", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "给我到桥上待着", "reply": "我先去", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "[血83 弹24] 帮我盯下桥头", "reply": "我从上面绕", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "那啥，过桥你去一趟", "reply": "那边有点远", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "桥上吧，你先过", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "[血14 弹6] 去一趟桥头", "reply": "我来", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "桥头，快上", "reply": "走咯", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "要不要上桥头", "reply": "我先去看看", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "[血61 弹20] 桥上你慢慢走", "reply": "前面有点危险", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "过桥我跟着，你先上", "reply": "我摸过去", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "桥头别站太久", "reply": "稍等", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "[血35 弹10] 往桥上走", "reply": "这就过去", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "过桥去", "reply": "我绕后面", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "你往桥头靠", "reply": "别急", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "[血72 弹28] 先别管，上桥", "reply": "我跟上", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "桥上啥情况，去看下", "reply": "往那边走", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "去桥头呗", "reply": "我看看", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "[血19 弹3] 桥上我马上到，你先过", "reply": "好嘞", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "桥头缺个看着的", "reply": "来了来了", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "你直接从桥上过", "reply": "我跑过去", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "[血6 弹11] 桥上好像有人，过去看看", "reply": "我直接从这过", "intent": "MOVE_TO", "slots": ["地点桥"]}
+{"user": "[血54 弹17] 岔口你去瞄着", "reply": "前方有人", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "十字口有人没", "reply": "我垫一下", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "路口那我先到了", "reply": "我跳下去", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "[血40 弹9] 你先去十字口", "reply": "跟上你", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "能不能到岔口看一眼", "reply": "我探探路", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "给我去路口那站着", "reply": "走吧", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "[血77 弹25] 帮我看下岔口", "reply": "我到了", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "那啥，十字口你去一趟", "reply": "我从左边", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "路口那吧，你过去", "reply": "别慌", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "[血23 弹5] 去一下路口那", "reply": "我绕过去", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "岔口，快去", "reply": "就位了", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "你要不要去十字口转转", "reply": "我盯那边", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "[血88 弹13] 岔口你慢慢走", "reply": "我慢慢摸", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "岔口我先绕过去，你跟上", "reply": "先等等我", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "十字口别停太久", "reply": "我冲过去", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "[血31 弹19] 朝岔口走", "reply": "我瞄着呢", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "十字口走一趟", "reply": "马上就来", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "你往十字口靠", "reply": "我换个路", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "[血66 弹7] 先别忙，去岔口", "reply": "我过去了", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "岔口那边有动静", "reply": "这路我熟", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "路口那得有人", "reply": "我贴墙走", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "[血45 弹30] 十字口空着呢", "reply": "我翻上去", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "我这就去岔口", "reply": "我蹲着过去", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "十字口别堵着", "reply": "马上来", "intent": "MOVE_TO", "slots": ["地点路口"]}
+{"user": "[血11 弹2] 路口那好像有人，过去看看", "reply": "我绕前面", "intent": "MOVE_TO", "slots": ["地点路口"]}

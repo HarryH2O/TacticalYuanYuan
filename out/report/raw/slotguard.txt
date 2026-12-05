@@ -1,0 +1,23 @@
+== 槽位依据校验 ==
+  ok   过去瞅一眼                  我过去瞅<sep><cmd>SCOUT 地点房顶           -> []
+  ok   过去瞅一眼                  我过去瞅<sep><cmd>SCOUT                -> []
+  ok   去高台看看                  我上去<sep><cmd>SCOUT 地点高台            -> [地点高台]
+  ok   去高台看看                  我上去<sep><cmd>SCOUT 地点隧道            -> []
+  ok   原地待着                   我蹲这<sep><cmd>HOLD 地点高台             -> []
+  ok   守通道                    守通道<sep><cmd>HOLD 地点通道             -> [地点通道]
+  ok   打他们                    压上了<sep><cmd>SUPPRESS 方位西          -> []
+  ok   打西边                    压上了<sep><cmd>SUPPRESS 方位西          -> [方位西]
+  ok   扔个烟                    扔了<sep><cmd>THROW_SMOKE 方位南        -> []
+  ok   前面有人                   一个在走<sep><cmd>REPORT_ENEMY 数量一     -> []
+  ok   前面三个                   三个在走<sep><cmd>REPORT_ENEMY 数量三     -> [数量三]
+  ok   换狙                     换好了<sep><cmd>SWITCH_WEAPON 武器狙     -> [武器狙]
+  ok   换把枪                    换好了<sep><cmd>SWITCH_WEAPON 武器狙     -> []
+  ok   [血37 弹12] 撤            往后走<sep><cmd>RETREAT 地点低地          -> []
+  ok   [血37 弹12] 去补给点         去了<sep><cmd>MOVE_TO 地点补给点          -> [地点补给点]
+  ok   [血12 弹3] 自己什么情况        血12弹3<sep><cmd>REPORT_STATUS 血12 弹3 -> [血12,弹3]
+  ok                          压上了<sep><cmd>SUPPRESS 方位西          -> [方位西]
+
+通过 17 ｜ 失败 0
+
+[stderr]
+WARNING: Using incubator modules: jdk.incubator.vector

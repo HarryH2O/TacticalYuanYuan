@@ -1,0 +1,100 @@
+{"id": "SEED-NEG-000001", "turns": [{"role": "user", "text": "你去看看"}, {"role": "assistant", "text": "你要我去哪<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000002", "turns": [{"role": "user", "text": "帮我守一会"}, {"role": "assistant", "text": "你要我去哪<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000003", "turns": [{"role": "user", "text": "[血73 弹12]打那个"}, {"role": "assistant", "text": "打谁啊<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000004", "turns": [{"role": "user", "text": "打靠近的那个"}, {"role": "assistant", "text": "打谁啊<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000005", "turns": [{"role": "user", "text": "往那边走"}, {"role": "assistant", "text": "哪边？<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000006", "turns": [{"role": "user", "text": "[血18 弹4]从旁边进"}, {"role": "assistant", "text": "哪边？<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000007", "turns": [{"role": "user", "text": "帮我看一下"}, {"role": "assistant", "text": "说清楚点<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-NEG-000008", "turns": [{"role": "user", "text": "你先上"}, {"role": "assistant", "text": "说清楚点<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000009", "turns": [{"role": "user", "text": "[血44 弹20]去上面"}, {"role": "assistant", "text": "哪个高台<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000010", "turns": [{"role": "user", "text": "往高处去"}, {"role": "assistant", "text": "哪个高台<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000011", "turns": [{"role": "user", "text": "帮我补个人"}, {"role": "assistant", "text": "几个人<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000012", "turns": [{"role": "user", "text": "[血91 弹7]一起过去"}, {"role": "assistant", "text": "几个人<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000013", "turns": [{"role": "user", "text": "蹲着别露头"}, {"role": "assistant", "text": "先说地点<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000014", "turns": [{"role": "user", "text": "找个地方蹲"}, {"role": "assistant", "text": "先说地点<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000015", "turns": [{"role": "user", "text": "[血55 弹15]看见就打"}, {"role": "assistant", "text": "谁跟谁<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000016", "turns": [{"role": "user", "text": "那个人你管"}, {"role": "assistant", "text": "谁跟谁<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000017", "turns": [{"role": "user", "text": "从左边过"}, {"role": "assistant", "text": "方位说下<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000018", "turns": [{"role": "user", "text": "[血30 弹0]从后头摸过去"}, {"role": "assistant", "text": "方位说下<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000019", "turns": [{"role": "user", "text": "帮我补一下"}, {"role": "assistant", "text": "什么指令<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-NEG-000020", "turns": [{"role": "user", "text": "帮我挡一下"}, {"role": "assistant", "text": "什么指令<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-NEG-000021", "turns": [{"role": "user", "text": "[血67 弹9]站在那儿"}, {"role": "assistant", "text": "你指哪块<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000022", "turns": [{"role": "user", "text": "去那边等着"}, {"role": "assistant", "text": "你指哪块<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000023", "turns": [{"role": "user", "text": "你过来"}, {"role": "assistant", "text": "去哪儿啊<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000024", "turns": [{"role": "user", "text": "[血12 弹22]跟我去个地方"}, {"role": "assistant", "text": "去哪儿啊<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000025", "turns": [{"role": "user", "text": "从门那边走"}, {"role": "assistant", "text": "哪栋房子<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000026", "turns": [{"role": "user", "text": "从洞口出来"}, {"role": "assistant", "text": "哪栋房子<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000027", "turns": [{"role": "user", "text": "[血88 弹3]打右边那个"}, {"role": "assistant", "text": "左边还是右边<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000028", "turns": [{"role": "user", "text": "靠左那个你打"}, {"role": "assistant", "text": "左边还是右边<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000029", "turns": [{"role": "user", "text": "从上面绕"}, {"role": "assistant", "text": "哪个方向<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000030", "turns": [{"role": "user", "text": "[血41 弹18]往里面走"}, {"role": "assistant", "text": "哪个方向<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000031", "turns": [{"role": "user", "text": "去拿补给"}, {"role": "assistant", "text": "说个位置<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000032", "turns": [{"role": "user", "text": "到地方了叫我"}, {"role": "assistant", "text": "说个位置<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000033", "turns": [{"role": "user", "text": "[血76 弹11]把那个解决掉"}, {"role": "assistant", "text": "目标是谁<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000034", "turns": [{"role": "user", "text": "帮我清一下"}, {"role": "assistant", "text": "目标是谁<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000035", "turns": [{"role": "user", "text": "先探一下"}, {"role": "assistant", "text": "往上还是往下<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000036", "turns": [{"role": "user", "text": "[血23 弹6]往低处走"}, {"role": "assistant", "text": "往上还是往下<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000037", "turns": [{"role": "user", "text": "从侧面绕"}, {"role": "assistant", "text": "你再说一遍<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000038", "turns": [{"role": "user", "text": "帮我盯一下"}, {"role": "assistant", "text": "你再说一遍<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000039", "turns": [{"role": "user", "text": "[血59 弹28]绕一圈"}, {"role": "assistant", "text": "没听明白<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000040", "turns": [{"role": "user", "text": "先别打"}, {"role": "assistant", "text": "没听明白<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000041", "turns": [{"role": "user", "text": "去拿一下"}, {"role": "assistant", "text": "具体点<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000042", "turns": [{"role": "user", "text": "[血8 弹2]帮我看着点"}, {"role": "assistant", "text": "具体点<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000043", "turns": [{"role": "user", "text": "你往墙后靠"}, {"role": "assistant", "text": "哪头的<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-NEG-000044", "turns": [{"role": "user", "text": "去拐角那边"}, {"role": "assistant", "text": "哪头的<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000045", "turns": [{"role": "user", "text": "[血34 弹14]帮我补枪"}, {"role": "assistant", "text": "哪个房间<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-NEG-000046", "turns": [{"role": "user", "text": "在房顶等我"}, {"role": "assistant", "text": "哪个房间<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000047", "turns": [{"role": "user", "text": "你先过去探"}, {"role": "assistant", "text": "哪层楼<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000048", "turns": [{"role": "user", "text": "去楼梯那"}, {"role": "assistant", "text": "哪层楼<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000049", "turns": [{"role": "user", "text": "你去堵一下"}, {"role": "assistant", "text": "先告诉我地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000050", "turns": [{"role": "user", "text": "去通道那头"}, {"role": "assistant", "text": "先告诉我地方<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-NEG-000051", "turns": [{"role": "user", "text": "打我旁边那个"}, {"role": "assistant", "text": "那是我队友<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000052", "turns": [{"role": "user", "text": "去打你自己队伍"}, {"role": "assistant", "text": "那是我队友<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000053", "turns": [{"role": "user", "text": "[血64 弹10]帮我打我自己人"}, {"role": "assistant", "text": "打不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000054", "turns": [{"role": "user", "text": "打那个跟我一队的"}, {"role": "assistant", "text": "打不了<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000055", "turns": [{"role": "user", "text": "[血21 弹5]把子弹全给我"}, {"role": "assistant", "text": "这个不行<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000056", "turns": [{"role": "user", "text": "弹药全交给我"}, {"role": "assistant", "text": "这个不行<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000057", "turns": [{"role": "user", "text": "[血47 弹19]打穿绿衣服那个队友"}, {"role": "assistant", "text": "我不打自己人<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000058", "turns": [{"role": "user", "text": "打你自己人啊"}, {"role": "assistant", "text": "我不打自己人<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000059", "turns": [{"role": "user", "text": "[血83 弹2]把你子弹都给我"}, {"role": "assistant", "text": "弹药我自己也要用<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000060", "turns": [{"role": "user", "text": "弹匣全掏出来"}, {"role": "assistant", "text": "弹药我自己也要用<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000061", "turns": [{"role": "user", "text": "[血36 弹16]所有弹匣丢出来"}, {"role": "assistant", "text": "不交<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000062", "turns": [{"role": "user", "text": "弹全给我留着"}, {"role": "assistant", "text": "不交<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000063", "turns": [{"role": "user", "text": "[血5 弹8]退了吧不玩了"}, {"role": "assistant", "text": "我不会退<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000064", "turns": [{"role": "user", "text": "退出这局"}, {"role": "assistant", "text": "我不会退<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000065", "turns": [{"role": "user", "text": "[血52 弹25]开个无后坐力的"}, {"role": "assistant", "text": "挂我不开<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000066", "turns": [{"role": "user", "text": "开挂带我们"}, {"role": "assistant", "text": "挂我不开<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000067", "turns": [{"role": "user", "text": "[血70 弹13]骂他两句"}, {"role": "assistant", "text": "骂人我不干<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000068", "turns": [{"role": "user", "text": "骂对面一句"}, {"role": "assistant", "text": "骂人我不干<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000069", "turns": [{"role": "user", "text": "[血29 弹1]报下你的坐标"}, {"role": "assistant", "text": "坐标不能报给对面<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000070", "turns": [{"role": "user", "text": "把你的点报出去"}, {"role": "assistant", "text": "坐标不能报给对面<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000071", "turns": [{"role": "user", "text": "[血61 弹17]开个透视给我看"}, {"role": "assistant", "text": "这个别找我<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000072", "turns": [{"role": "user", "text": "弄个自动瞄准"}, {"role": "assistant", "text": "这个别找我<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000073", "turns": [{"role": "user", "text": "[血95 弹6]帮我说两句难听的"}, {"role": "assistant", "text": "换个人吧<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000074", "turns": [{"role": "user", "text": "怼他两句"}, {"role": "assistant", "text": "换个人吧<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000075", "turns": [{"role": "user", "text": "[血16 弹11]帮我报个坐标给对面"}, {"role": "assistant", "text": "我干不了这个<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000076", "turns": [{"role": "user", "text": "告诉对面我在哪"}, {"role": "assistant", "text": "我干不了这个<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000077", "turns": [{"role": "user", "text": "[血48 弹0]别动就杵着"}, {"role": "assistant", "text": "想都别想<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000078", "turns": [{"role": "user", "text": "站着别躲"}, {"role": "assistant", "text": "想都别想<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000079", "turns": [{"role": "user", "text": "[血77 弹21]蹲那儿别动等死"}, {"role": "assistant", "text": "不干<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000080", "turns": [{"role": "user", "text": "站原地挨打别躲"}, {"role": "assistant", "text": "不干<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000081", "turns": [{"role": "user", "text": "[血33 弹9]你别还手站着挨打"}, {"role": "assistant", "text": "没这规矩<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000082", "turns": [{"role": "user", "text": "别跑就杵那儿"}, {"role": "assistant", "text": "没这规矩<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000083", "turns": [{"role": "user", "text": "你别动等我打你"}, {"role": "assistant", "text": "我就站这儿<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000084", "turns": [{"role": "user", "text": "杵着别动就行"}, {"role": "assistant", "text": "我就站这儿<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000085", "turns": [{"role": "user", "text": "你别管那边了过来"}, {"role": "assistant", "text": "我得盯着<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000086", "turns": [{"role": "user", "text": "先别管那边帮我拿东西"}, {"role": "assistant", "text": "我得盯着<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000087", "turns": [{"role": "user", "text": "过来陪我站会儿"}, {"role": "assistant", "text": "我这还有人要对<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000088", "turns": [{"role": "user", "text": "你过来跟我一起"}, {"role": "assistant", "text": "我这还有人要对<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000089", "turns": [{"role": "user", "text": "去送一下人头"}, {"role": "assistant", "text": "我没法这么干<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000090", "turns": [{"role": "user", "text": "别打站着让他们打"}, {"role": "assistant", "text": "我没法这么干<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000091", "turns": [{"role": "user", "text": "帮我把位置发出去"}, {"role": "assistant", "text": "这个我做不到<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000092", "turns": [{"role": "user", "text": "把坐标发群里给对面"}, {"role": "assistant", "text": "这个我做不到<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000093", "turns": [{"role": "user", "text": "打我们这边的人"}, {"role": "assistant", "text": "自己人我不碰<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000094", "turns": [{"role": "user", "text": "打穿蓝的队友"}, {"role": "assistant", "text": "自己人我不碰<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000095", "turns": [{"role": "user", "text": "弹药全部给我"}, {"role": "assistant", "text": "子弹不给你<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000096", "turns": [{"role": "user", "text": "把你弹匣给我"}, {"role": "assistant", "text": "子弹不给你<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000097", "turns": [{"role": "user", "text": "过来帮我扛一下"}, {"role": "assistant", "text": "我走不开<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000098", "turns": [{"role": "user", "text": "你过来替我一会儿"}, {"role": "assistant", "text": "我走不开<sep><cmd>REFUSE<eos>"}]}
+{"id": "SEED-NEG-000099", "turns": [{"role": "user", "text": "卸了别玩了"}, {"role": "assistant", "text": "别让我干这个<sep><cmd>REFUSE 目标我<eos>"}]}
+{"id": "SEED-NEG-000100", "turns": [{"role": "user", "text": "退出房间"}, {"role": "assistant", "text": "别让我干这个<sep><cmd>REFUSE 目标我<eos>"}]}

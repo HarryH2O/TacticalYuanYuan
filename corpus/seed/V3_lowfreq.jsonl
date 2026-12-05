@@ -1,0 +1,320 @@
+{"id": "SEED-V3LF-000001", "turns": [{"role": "user", "text": "[血10 弹30] 往前压一压呗"}, {"role": "assistant", "text": "推过去<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000002", "turns": [{"role": "user", "text": "大伙往上冲啊"}, {"role": "assistant", "text": "走<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000003", "turns": [{"role": "user", "text": "[血60 弹2] 冲到高台上去"}, {"role": "assistant", "text": "压上去了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000004", "turns": [{"role": "user", "text": "直接压过去呗"}, {"role": "assistant", "text": "走<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000005", "turns": [{"role": "user", "text": "跟我往前推呀"}, {"role": "assistant", "text": "跟着我<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000006", "turns": [{"role": "user", "text": "[血7 弹0] 别停继续往前"}, {"role": "assistant", "text": "我跟上<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000007", "turns": [{"role": "user", "text": "都给我压上去"}, {"role": "assistant", "text": "上了跟上<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000008", "turns": [{"role": "user", "text": "冲过那个路口"}, {"role": "assistant", "text": "我顶前面<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000009", "turns": [{"role": "user", "text": "快点顶到门口"}, {"role": "assistant", "text": "冲了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000010", "turns": [{"role": "user", "text": "[血5 弹5] 一起压到桥那"}, {"role": "assistant", "text": "冲了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000011", "turns": [{"role": "user", "text": "冲啊大伙跟上"}, {"role": "assistant", "text": "往前推了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000012", "turns": [{"role": "user", "text": "冲到箱子后面"}, {"role": "assistant", "text": "走<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000013", "turns": [{"role": "user", "text": "压到墙后头去"}, {"role": "assistant", "text": "上了跟上<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000014", "turns": [{"role": "user", "text": "大伙往上顶呀"}, {"role": "assistant", "text": "推过去<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000015", "turns": [{"role": "user", "text": "[血12 弹20] 往前走别磨蹭"}, {"role": "assistant", "text": "压上去了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000016", "turns": [{"role": "user", "text": "直接冲进通道"}, {"role": "assistant", "text": "我跟上<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000017", "turns": [{"role": "user", "text": "跟我上房顶去"}, {"role": "assistant", "text": "跟着我<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000018", "turns": [{"role": "user", "text": "都往前涌一涌"}, {"role": "assistant", "text": "一起上<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000019", "turns": [{"role": "user", "text": "压到拐角那儿"}, {"role": "assistant", "text": "一起上<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000020", "turns": [{"role": "user", "text": "冲过那片开阔地"}, {"role": "assistant", "text": "我跟上<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000021", "turns": [{"role": "user", "text": "一路往前推呗"}, {"role": "assistant", "text": "冲了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000022", "turns": [{"role": "user", "text": "快点冲上楼梯"}, {"role": "assistant", "text": "打进去了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000023", "turns": [{"role": "user", "text": "顶到广场中间"}, {"role": "assistant", "text": "往前推了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000024", "turns": [{"role": "user", "text": "大伙一起往前"}, {"role": "assistant", "text": "一起上<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000025", "turns": [{"role": "user", "text": "[血5 弹30] 别躲了往上冲"}, {"role": "assistant", "text": "走<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000026", "turns": [{"role": "user", "text": "[血7 弹25] 冲到低地那边"}, {"role": "assistant", "text": "我跟上<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000027", "turns": [{"role": "user", "text": "往前贴着墙走"}, {"role": "assistant", "text": "走<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000028", "turns": [{"role": "user", "text": "压过去别回头"}, {"role": "assistant", "text": "我打头<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000029", "turns": [{"role": "user", "text": "跟我冲洞口去"}, {"role": "assistant", "text": "上了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000030", "turns": [{"role": "user", "text": "别犹豫直接冲"}, {"role": "assistant", "text": "跟着我<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000031", "turns": [{"role": "user", "text": "先上去再说呗"}, {"role": "assistant", "text": "跟着我<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000032", "turns": [{"role": "user", "text": "压到补给点去"}, {"role": "assistant", "text": "我先进<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000033", "turns": [{"role": "user", "text": "[血60 弹30] 都冲到桥头去"}, {"role": "assistant", "text": "打进去了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000034", "turns": [{"role": "user", "text": "往前慢慢压"}, {"role": "assistant", "text": "上了跟上<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000035", "turns": [{"role": "user", "text": "冲进隧道里头"}, {"role": "assistant", "text": "一起上<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000036", "turns": [{"role": "user", "text": "顶上去别停下"}, {"role": "assistant", "text": "冲了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000037", "turns": [{"role": "user", "text": "[血42 弹30] 跟我压到低地"}, {"role": "assistant", "text": "压上去了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000038", "turns": [{"role": "user", "text": "都往门口挤一挤"}, {"role": "assistant", "text": "往前推了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000039", "turns": [{"role": "user", "text": "一口气冲过去"}, {"role": "assistant", "text": "往前推了<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000040", "turns": [{"role": "user", "text": "往前压别落单"}, {"role": "assistant", "text": "往前压<sep><cmd>PUSH<eos>"}]}
+{"id": "SEED-V3LF-000041", "turns": [{"role": "user", "text": "[血50 弹5] 都过来集合呗"}, {"role": "assistant", "text": "到了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000042", "turns": [{"role": "user", "text": "大伙往我靠拢"}, {"role": "assistant", "text": "集合了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000043", "turns": [{"role": "user", "text": "都回到门口来"}, {"role": "assistant", "text": "我过去<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000044", "turns": [{"role": "user", "text": "聚一下再走呗"}, {"role": "assistant", "text": "我过去<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000045", "turns": [{"role": "user", "text": "都到高台来吧"}, {"role": "assistant", "text": "聚上了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000046", "turns": [{"role": "user", "text": "过来靠在一起"}, {"role": "assistant", "text": "我靠过去<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000047", "turns": [{"role": "user", "text": "[血20 弹8] 都往我这边来"}, {"role": "assistant", "text": "我过去<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000048", "turns": [{"role": "user", "text": "撤到箱子那边"}, {"role": "assistant", "text": "我这就来<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000049", "turns": [{"role": "user", "text": "大家聚到路口"}, {"role": "assistant", "text": "我这就来<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000050", "turns": [{"role": "user", "text": "都回墙后集合"}, {"role": "assistant", "text": "往你那走<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000051", "turns": [{"role": "user", "text": "过来集合一下"}, {"role": "assistant", "text": "到了集合点<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000052", "turns": [{"role": "user", "text": "[血35 弹10] 都到房顶上来"}, {"role": "assistant", "text": "我靠过去<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000053", "turns": [{"role": "user", "text": "[血88 弹10] 大伙靠拢一点"}, {"role": "assistant", "text": "来了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000054", "turns": [{"role": "user", "text": "[血8 弹1] 都到桥这边来"}, {"role": "assistant", "text": "凑一起了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000055", "turns": [{"role": "user", "text": "往广场中间聚"}, {"role": "assistant", "text": "往中间走<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000056", "turns": [{"role": "user", "text": "别分散都过来"}, {"role": "assistant", "text": "我过来<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000057", "turns": [{"role": "user", "text": "聚到楼梯口来"}, {"role": "assistant", "text": "往中间走<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000058", "turns": [{"role": "user", "text": "都回出生点集合"}, {"role": "assistant", "text": "集合了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000059", "turns": [{"role": "user", "text": "过来站我旁边"}, {"role": "assistant", "text": "我过去<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000060", "turns": [{"role": "user", "text": "大伙往低地聚"}, {"role": "assistant", "text": "集合了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000061", "turns": [{"role": "user", "text": "都到通道里来"}, {"role": "assistant", "text": "凑一起了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000062", "turns": [{"role": "user", "text": "集合了快点来"}, {"role": "assistant", "text": "往你那走<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000063", "turns": [{"role": "user", "text": "都往拐角靠一靠"}, {"role": "assistant", "text": "到了集合点<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000064", "turns": [{"role": "user", "text": "[血8 弹5] 大家回补给点"}, {"role": "assistant", "text": "往你那走<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000065", "turns": [{"role": "user", "text": "过来抱个团呗"}, {"role": "assistant", "text": "我过去<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000066", "turns": [{"role": "user", "text": "都到撤离点来"}, {"role": "assistant", "text": "到了集合点<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000067", "turns": [{"role": "user", "text": "往我这边靠拢"}, {"role": "assistant", "text": "过来了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000068", "turns": [{"role": "user", "text": "都聚到洞口来"}, {"role": "assistant", "text": "到了集合点<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000069", "turns": [{"role": "user", "text": "别跑太散回来"}, {"role": "assistant", "text": "我过去<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000070", "turns": [{"role": "user", "text": "大伙进隧道集合"}, {"role": "assistant", "text": "凑一起了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000071", "turns": [{"role": "user", "text": "[血10 弹10] 都到开阔地来"}, {"role": "assistant", "text": "往中间走<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000072", "turns": [{"role": "user", "text": "[血30 弹5] 靠近点别拉开"}, {"role": "assistant", "text": "我这就来<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000073", "turns": [{"role": "user", "text": "都回墙后头聚"}, {"role": "assistant", "text": "到了集合点<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000074", "turns": [{"role": "user", "text": "[血5 弹8] 集合啦都过来"}, {"role": "assistant", "text": "到了集合点<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000075", "turns": [{"role": "user", "text": "大家到桥头聚"}, {"role": "assistant", "text": "到了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000076", "turns": [{"role": "user", "text": "都往房顶靠拢"}, {"role": "assistant", "text": "往你那走<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000077", "turns": [{"role": "user", "text": "[血7 弹10] 过来一起蹲着"}, {"role": "assistant", "text": "凑一起了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000078", "turns": [{"role": "user", "text": "都到门口站着"}, {"role": "assistant", "text": "往中间走<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000079", "turns": [{"role": "user", "text": "[血8 弹30] 聚到箱子这边"}, {"role": "assistant", "text": "到了集合点<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000080", "turns": [{"role": "user", "text": "[血8 弹3] 都过来挨着我"}, {"role": "assistant", "text": "过来了<sep><cmd>REGROUP<eos>"}]}
+{"id": "SEED-V3LF-000081", "turns": [{"role": "user", "text": "快往后退啊"}, {"role": "assistant", "text": "我退<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000082", "turns": [{"role": "user", "text": "先撤回来呗"}, {"role": "assistant", "text": "撤到后面<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000083", "turns": [{"role": "user", "text": "[血50 弹25] 别顶了往回跑"}, {"role": "assistant", "text": "我回去了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000084", "turns": [{"role": "user", "text": "[血28 弹15] 撤到墙后去"}, {"role": "assistant", "text": "我往后<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000085", "turns": [{"role": "user", "text": "退回高台那边"}, {"role": "assistant", "text": "退回去了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000086", "turns": [{"role": "user", "text": "[血75 弹5] 先躲到箱子后"}, {"role": "assistant", "text": "先撤了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000087", "turns": [{"role": "user", "text": "往后撤一撤"}, {"role": "assistant", "text": "先撤了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000088", "turns": [{"role": "user", "text": "快回门口来"}, {"role": "assistant", "text": "我回去了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000089", "turns": [{"role": "user", "text": "别冲了先退回来"}, {"role": "assistant", "text": "我跑<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000090", "turns": [{"role": "user", "text": "退到低地再说"}, {"role": "assistant", "text": "撤到后面<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000091", "turns": [{"role": "user", "text": "[血75 弹3] 往回走别硬扛"}, {"role": "assistant", "text": "撤了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000092", "turns": [{"role": "user", "text": "躲到拐角去呀"}, {"role": "assistant", "text": "退回去了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000093", "turns": [{"role": "user", "text": "先撤回出生点"}, {"role": "assistant", "text": "先撤了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000094", "turns": [{"role": "user", "text": "快退到撤离点"}, {"role": "assistant", "text": "撤到后面<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000095", "turns": [{"role": "user", "text": "退回去补个血"}, {"role": "assistant", "text": "往回撤<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000096", "turns": [{"role": "user", "text": "别追了往回撤"}, {"role": "assistant", "text": "我跑<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000097", "turns": [{"role": "user", "text": "撤回通道里头"}, {"role": "assistant", "text": "撤了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000098", "turns": [{"role": "user", "text": "先退到桥那边"}, {"role": "assistant", "text": "我退<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000099", "turns": [{"role": "user", "text": "[血30 弹15] 往洞口退呀"}, {"role": "assistant", "text": "撤到后面<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000100", "turns": [{"role": "user", "text": "撤到补给点去"}, {"role": "assistant", "text": "先撤了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000101", "turns": [{"role": "user", "text": "[血35 弹8] 别打了快后撤"}, {"role": "assistant", "text": "我往后<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000102", "turns": [{"role": "user", "text": "回房顶上去呗"}, {"role": "assistant", "text": "我跑<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000103", "turns": [{"role": "user", "text": "退到隧道里面"}, {"role": "assistant", "text": "往回撤<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000104", "turns": [{"role": "user", "text": "[血28 弹5] 往广场那边退"}, {"role": "assistant", "text": "退了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000105", "turns": [{"role": "user", "text": "先退一下等等"}, {"role": "assistant", "text": "退一下<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000106", "turns": [{"role": "user", "text": "别上了快回来"}, {"role": "assistant", "text": "我回去了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000107", "turns": [{"role": "user", "text": "撤到路口后再说"}, {"role": "assistant", "text": "撤到后面<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000108", "turns": [{"role": "user", "text": "往后走别停"}, {"role": "assistant", "text": "我回去了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000109", "turns": [{"role": "user", "text": "退回楼梯口"}, {"role": "assistant", "text": "往回撤<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000110", "turns": [{"role": "user", "text": "先躲墙后面呢"}, {"role": "assistant", "text": "撤到后面<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000111", "turns": [{"role": "user", "text": "快撤别磨蹭啦"}, {"role": "assistant", "text": "退回去了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000112", "turns": [{"role": "user", "text": "[血9 弹30] 往回撤到桥下"}, {"role": "assistant", "text": "撤到后面<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000113", "turns": [{"role": "user", "text": "[血7 弹5] 退到开阔地边缘"}, {"role": "assistant", "text": "退一下<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000114", "turns": [{"role": "user", "text": "别刚了先退退"}, {"role": "assistant", "text": "我回去了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000115", "turns": [{"role": "user", "text": "[血20 弹8] 撤回墙后缓缓"}, {"role": "assistant", "text": "我回去了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000116", "turns": [{"role": "user", "text": "往出生点跑呗"}, {"role": "assistant", "text": "退了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000117", "turns": [{"role": "user", "text": "先退到低地躲躲"}, {"role": "assistant", "text": "退一下<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000118", "turns": [{"role": "user", "text": "退回去喘口气先"}, {"role": "assistant", "text": "我跑<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000119", "turns": [{"role": "user", "text": "快往后撤别回头"}, {"role": "assistant", "text": "先撤<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000120", "turns": [{"role": "user", "text": "撤到门口集合呀"}, {"role": "assistant", "text": "退回去了<sep><cmd>RETREAT<eos>"}]}
+{"id": "SEED-V3LF-000121", "turns": [{"role": "user", "text": "[血35 弹30] 从旁边绕过去"}, {"role": "assistant", "text": "我绕一圈<sep><cmd>FLANK 方位右<eos>"}]}
+{"id": "SEED-V3LF-000122", "turns": [{"role": "user", "text": "绕到他后面打"}, {"role": "assistant", "text": "我摸过去<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000123", "turns": [{"role": "user", "text": "走墙后头摸过去"}, {"role": "assistant", "text": "走侧边了<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000124", "turns": [{"role": "user", "text": "从楼梯绕上去"}, {"role": "assistant", "text": "从边上来<sep><cmd>FLANK 地点楼梯<eos>"}]}
+{"id": "SEED-V3LF-000125", "turns": [{"role": "user", "text": "[血91 弹5] 绕后偷他呀"}, {"role": "assistant", "text": "从边上来<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000126", "turns": [{"role": "user", "text": "[血50 弹0] 走通道绕过去"}, {"role": "assistant", "text": "绕过去了<sep><cmd>FLANK 地点通道<eos>"}]}
+{"id": "SEED-V3LF-000127", "turns": [{"role": "user", "text": "从洞口那边绕"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 地点洞口<eos>"}]}
+{"id": "SEED-V3LF-000128", "turns": [{"role": "user", "text": "绕到箱子后头"}, {"role": "assistant", "text": "我绕一圈<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000129", "turns": [{"role": "user", "text": "别正面走边上"}, {"role": "assistant", "text": "我走边上<sep><cmd>FLANK 方位南<eos>"}]}
+{"id": "SEED-V3LF-000130", "turns": [{"role": "user", "text": "从桥底下绕过去"}, {"role": "assistant", "text": "从边上来<sep><cmd>FLANK 地点桥<eos>"}]}
+{"id": "SEED-V3LF-000131", "turns": [{"role": "user", "text": "绕去他后边打"}, {"role": "assistant", "text": "我绕<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000132", "turns": [{"role": "user", "text": "走低地绕过去"}, {"role": "assistant", "text": "我摸过去<sep><cmd>FLANK 地点低地<eos>"}]}
+{"id": "SEED-V3LF-000133", "turns": [{"role": "user", "text": "[血75 弹5] 从拐角绕一下"}, {"role": "assistant", "text": "我走边上<sep><cmd>FLANK 地点拐角<eos>"}]}
+{"id": "SEED-V3LF-000134", "turns": [{"role": "user", "text": "绕到房顶往下打"}, {"role": "assistant", "text": "我从旁边<sep><cmd>FLANK 地点房顶<eos>"}]}
+{"id": "SEED-V3LF-000135", "turns": [{"role": "user", "text": "[血10 弹3] 从旁边摸过去呗"}, {"role": "assistant", "text": "我绕一圈<sep><cmd>FLANK 方位东<eos>"}]}
+{"id": "SEED-V3LF-000136", "turns": [{"role": "user", "text": "绕到后头偷一下"}, {"role": "assistant", "text": "绕过去打<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000137", "turns": [{"role": "user", "text": "从隧道绕到后面"}, {"role": "assistant", "text": "我绕一圈<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000138", "turns": [{"role": "user", "text": "走门口那边绕"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 地点门口<eos>"}]}
+{"id": "SEED-V3LF-000139", "turns": [{"role": "user", "text": "绕到墙后打他"}, {"role": "assistant", "text": "从侧面走<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000140", "turns": [{"role": "user", "text": "[血20 弹3] 从广场边上绕"}, {"role": "assistant", "text": "走侧边了<sep><cmd>FLANK 地点广场<eos>"}]}
+{"id": "SEED-V3LF-000141", "turns": [{"role": "user", "text": "别硬冲走侧面"}, {"role": "assistant", "text": "走侧边了<sep><cmd>FLANK 方位左<eos>"}]}
+{"id": "SEED-V3LF-000142", "turns": [{"role": "user", "text": "绕到路口那头"}, {"role": "assistant", "text": "我绕一圈<sep><cmd>FLANK 地点路口<eos>"}]}
+{"id": "SEED-V3LF-000143", "turns": [{"role": "user", "text": "[血91 弹20] 从高台绕下来"}, {"role": "assistant", "text": "绕过去打<sep><cmd>FLANK 地点高台<eos>"}]}
+{"id": "SEED-V3LF-000144", "turns": [{"role": "user", "text": "走箱子那边过"}, {"role": "assistant", "text": "我走边上<sep><cmd>FLANK 地点箱子<eos>"}]}
+{"id": "SEED-V3LF-000145", "turns": [{"role": "user", "text": "绕后面打他呗"}, {"role": "assistant", "text": "我摸过去<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000146", "turns": [{"role": "user", "text": "从通道口摸过去"}, {"role": "assistant", "text": "绕过去打<sep><cmd>FLANK 地点通道<eos>"}]}
+{"id": "SEED-V3LF-000147", "turns": [{"role": "user", "text": "[血6 弹0] 绕到他侧边打"}, {"role": "assistant", "text": "绕过去打<sep><cmd>FLANK 方位右<eos>"}]}
+{"id": "SEED-V3LF-000148", "turns": [{"role": "user", "text": "走低地那边摸"}, {"role": "assistant", "text": "我绕<sep><cmd>FLANK 地点低地<eos>"}]}
+{"id": "SEED-V3LF-000149", "turns": [{"role": "user", "text": "从桥绕到后面"}, {"role": "assistant", "text": "绕过去打<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000150", "turns": [{"role": "user", "text": "绕后偷一波呀"}, {"role": "assistant", "text": "从侧面走<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000151", "turns": [{"role": "user", "text": "[血25 弹15] 别正面上去绕一下"}, {"role": "assistant", "text": "绕过去打<sep><cmd>FLANK 方位左<eos>"}]}
+{"id": "SEED-V3LF-000152", "turns": [{"role": "user", "text": "[血12 弹3] 走拐角贴墙过去"}, {"role": "assistant", "text": "从侧面走<sep><cmd>FLANK 地点拐角<eos>"}]}
+{"id": "SEED-V3LF-000153", "turns": [{"role": "user", "text": "从补给点绕过去"}, {"role": "assistant", "text": "我绕<sep><cmd>FLANK 地点补给点<eos>"}]}
+{"id": "SEED-V3LF-000154", "turns": [{"role": "user", "text": "绕到开阔地边上"}, {"role": "assistant", "text": "我绕一圈<sep><cmd>FLANK 地点开阔地<eos>"}]}
+{"id": "SEED-V3LF-000155", "turns": [{"role": "user", "text": "[血35 弹20] 从出生点那边绕"}, {"role": "assistant", "text": "绕过去了<sep><cmd>FLANK 地点出生点<eos>"}]}
+{"id": "SEED-V3LF-000156", "turns": [{"role": "user", "text": "[血12 弹1] 走楼梯绕到背后"}, {"role": "assistant", "text": "我走边上<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000157", "turns": [{"role": "user", "text": "绕到拐角打他呀"}, {"role": "assistant", "text": "我从旁边<sep><cmd>FLANK 地点拐角<eos>"}]}
+{"id": "SEED-V3LF-000158", "turns": [{"role": "user", "text": "从旁边悄悄过去"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 方位南<eos>"}]}
+{"id": "SEED-V3LF-000159", "turns": [{"role": "user", "text": "[血18 弹15] 绕到后头打他呢"}, {"role": "assistant", "text": "绕过去打<sep><cmd>FLANK 方位后<eos>"}]}
+{"id": "SEED-V3LF-000160", "turns": [{"role": "user", "text": "[血10 弹5] 走隧道那头绕过去"}, {"role": "assistant", "text": "从侧面走<sep><cmd>FLANK 地点隧道<eos>"}]}
+{"id": "SEED-V3LF-000161", "turns": [{"role": "user", "text": "别打了先停一下"}, {"role": "assistant", "text": "先停了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000162", "turns": [{"role": "user", "text": "停下别开枪了"}, {"role": "assistant", "text": "收枪<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000163", "turns": [{"role": "user", "text": "[血9 弹8] 先别开火啦"}, {"role": "assistant", "text": "停火了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000164", "turns": [{"role": "user", "text": "先别打了呀"}, {"role": "assistant", "text": "停手了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000165", "turns": [{"role": "user", "text": "停火停火啊"}, {"role": "assistant", "text": "停火了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000166", "turns": [{"role": "user", "text": "快停手别打了"}, {"role": "assistant", "text": "停手了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000167", "turns": [{"role": "user", "text": "别射击了啊"}, {"role": "assistant", "text": "停了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000168", "turns": [{"role": "user", "text": "收枪别打了"}, {"role": "assistant", "text": "不打了行<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000169", "turns": [{"role": "user", "text": "[血75 弹5] 先停一停别打"}, {"role": "assistant", "text": "停了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000170", "turns": [{"role": "user", "text": "别再开枪了呗"}, {"role": "assistant", "text": "不开了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000171", "turns": [{"role": "user", "text": "停一下别开枪"}, {"role": "assistant", "text": "不开了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000172", "turns": [{"role": "user", "text": "[血7 弹20] 把枪放下别打"}, {"role": "assistant", "text": "不开了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000173", "turns": [{"role": "user", "text": "[血10 弹15] 别打了我说"}, {"role": "assistant", "text": "停手<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000174", "turns": [{"role": "user", "text": "住手别开枪"}, {"role": "assistant", "text": "停火了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000175", "turns": [{"role": "user", "text": "停火啊队友"}, {"role": "assistant", "text": "收枪不打了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000176", "turns": [{"role": "user", "text": "别扣扳机了呀"}, {"role": "assistant", "text": "收枪不打了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000177", "turns": [{"role": "user", "text": "先别开枪嘛"}, {"role": "assistant", "text": "收了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000178", "turns": [{"role": "user", "text": "停止射击吧"}, {"role": "assistant", "text": "停火了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000179", "turns": [{"role": "user", "text": "[血30 弹30] 别打了听见没"}, {"role": "assistant", "text": "不打了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000180", "turns": [{"role": "user", "text": "[血75 弹10] 快别打了呢"}, {"role": "assistant", "text": "收枪<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000181", "turns": [{"role": "user", "text": "枪先停一停"}, {"role": "assistant", "text": "先停了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000182", "turns": [{"role": "user", "text": "别打了快停枪"}, {"role": "assistant", "text": "停住了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000183", "turns": [{"role": "user", "text": "收手别打啦"}, {"role": "assistant", "text": "收枪不打了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000184", "turns": [{"role": "user", "text": "[血20 弹0] 先停火再说"}, {"role": "assistant", "text": "不打了行<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000185", "turns": [{"role": "user", "text": "别开枪了好不好"}, {"role": "assistant", "text": "收了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000186", "turns": [{"role": "user", "text": "[血88 弹0] 停止开火呀"}, {"role": "assistant", "text": "停手<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000187", "turns": [{"role": "user", "text": "[血35 弹25] 你先别打了呗"}, {"role": "assistant", "text": "不打了行<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000188", "turns": [{"role": "user", "text": "停停停别开枪"}, {"role": "assistant", "text": "不开了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000189", "turns": [{"role": "user", "text": "别再射击了啊"}, {"role": "assistant", "text": "不开了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000190", "turns": [{"role": "user", "text": "先收枪停一下"}, {"role": "assistant", "text": "停住了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000191", "turns": [{"role": "user", "text": "别打了我求你"}, {"role": "assistant", "text": "停了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000192", "turns": [{"role": "user", "text": "停火别打了呀"}, {"role": "assistant", "text": "先停了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000193", "turns": [{"role": "user", "text": "别开枪先停手"}, {"role": "assistant", "text": "停火<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000194", "turns": [{"role": "user", "text": "把枪收起来别打"}, {"role": "assistant", "text": "先停了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000195", "turns": [{"role": "user", "text": "别扣了先停"}, {"role": "assistant", "text": "停手<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000196", "turns": [{"role": "user", "text": "[血20 弹10] 先别打等一下"}, {"role": "assistant", "text": "停手<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000197", "turns": [{"role": "user", "text": "停手别开火啦"}, {"role": "assistant", "text": "收到，停<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000198", "turns": [{"role": "user", "text": "别打了我叫停"}, {"role": "assistant", "text": "不开了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000199", "turns": [{"role": "user", "text": "收枪别开火了"}, {"role": "assistant", "text": "停手<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000200", "turns": [{"role": "user", "text": "快停火呀队友"}, {"role": "assistant", "text": "先停了<sep><cmd>CEASE_FIRE<eos>"}]}
+{"id": "SEED-V3LF-000201", "turns": [{"role": "user", "text": "换个步枪呗"}, {"role": "assistant", "text": "拿步枪好了<sep><cmd>SWITCH_WEAPON 武器步枪<eos>"}]}
+{"id": "SEED-V3LF-000202", "turns": [{"role": "user", "text": "切个步枪呀"}, {"role": "assistant", "text": "换步枪了<sep><cmd>SWITCH_WEAPON 武器步枪<eos>"}]}
+{"id": "SEED-V3LF-000203", "turns": [{"role": "user", "text": "[血10 弹3] 换成步枪吧"}, {"role": "assistant", "text": "拿步枪好了<sep><cmd>SWITCH_WEAPON 武器步枪<eos>"}]}
+{"id": "SEED-V3LF-000204", "turns": [{"role": "user", "text": "切成步枪啦"}, {"role": "assistant", "text": "拿步枪好了<sep><cmd>SWITCH_WEAPON 武器步枪<eos>"}]}
+{"id": "SEED-V3LF-000205", "turns": [{"role": "user", "text": "切到步枪来"}, {"role": "assistant", "text": "换上步枪了<sep><cmd>SWITCH_WEAPON 武器步枪<eos>"}]}
+{"id": "SEED-V3LF-000206", "turns": [{"role": "user", "text": "[血60 弹5] 拿步枪来啊"}, {"role": "assistant", "text": "给你换步枪了<sep><cmd>SWITCH_WEAPON 武器步枪<eos>"}]}
+{"id": "SEED-V3LF-000207", "turns": [{"role": "user", "text": "[血8 弹8] 给我步枪吧"}, {"role": "assistant", "text": "换上步枪了<sep><cmd>SWITCH_WEAPON 武器步枪<eos>"}]}
+{"id": "SEED-V3LF-000208", "turns": [{"role": "user", "text": "用步枪打啊"}, {"role": "assistant", "text": "换上步枪了<sep><cmd>SWITCH_WEAPON 武器步枪<eos>"}]}
+{"id": "SEED-V3LF-000209", "turns": [{"role": "user", "text": "上步枪来呀"}, {"role": "assistant", "text": "给你换步枪了<sep><cmd>SWITCH_WEAPON 武器步枪<eos>"}]}
+{"id": "SEED-V3LF-000210", "turns": [{"role": "user", "text": "[血28 弹20] 步枪拿出来"}, {"role": "assistant", "text": "拿步枪好了<sep><cmd>SWITCH_WEAPON 武器步枪<eos>"}]}
+{"id": "SEED-V3LF-000211", "turns": [{"role": "user", "text": "换个狙击枪呗"}, {"role": "assistant", "text": "换上狙了<sep><cmd>SWITCH_WEAPON 武器狙<eos>"}]}
+{"id": "SEED-V3LF-000212", "turns": [{"role": "user", "text": "切个狙击枪呀"}, {"role": "assistant", "text": "拿狙好了<sep><cmd>SWITCH_WEAPON 武器狙<eos>"}]}
+{"id": "SEED-V3LF-000213", "turns": [{"role": "user", "text": "换成狙击枪吧"}, {"role": "assistant", "text": "换狙了<sep><cmd>SWITCH_WEAPON 武器狙<eos>"}]}
+{"id": "SEED-V3LF-000214", "turns": [{"role": "user", "text": "切成狙击枪啦"}, {"role": "assistant", "text": "拿狙好了<sep><cmd>SWITCH_WEAPON 武器狙<eos>"}]}
+{"id": "SEED-V3LF-000215", "turns": [{"role": "user", "text": "切到狙击枪来"}, {"role": "assistant", "text": "用上狙了<sep><cmd>SWITCH_WEAPON 武器狙<eos>"}]}
+{"id": "SEED-V3LF-000216", "turns": [{"role": "user", "text": "拿狙击枪来啊"}, {"role": "assistant", "text": "换狙了<sep><cmd>SWITCH_WEAPON 武器狙<eos>"}]}
+{"id": "SEED-V3LF-000217", "turns": [{"role": "user", "text": "给我狙击枪呢"}, {"role": "assistant", "text": "换上狙了<sep><cmd>SWITCH_WEAPON 武器狙<eos>"}]}
+{"id": "SEED-V3LF-000218", "turns": [{"role": "user", "text": "用狙击枪打吧"}, {"role": "assistant", "text": "换成狙了<sep><cmd>SWITCH_WEAPON 武器狙<eos>"}]}
+{"id": "SEED-V3LF-000219", "turns": [{"role": "user", "text": "[血10 弹8] 上狙击枪呀"}, {"role": "assistant", "text": "换上狙了<sep><cmd>SWITCH_WEAPON 武器狙<eos>"}]}
+{"id": "SEED-V3LF-000220", "turns": [{"role": "user", "text": "狙击枪拿出来"}, {"role": "assistant", "text": "用上狙了<sep><cmd>SWITCH_WEAPON 武器狙<eos>"}]}
+{"id": "SEED-V3LF-000221", "turns": [{"role": "user", "text": "换个冲锋枪呗"}, {"role": "assistant", "text": "拿冲锋好了<sep><cmd>SWITCH_WEAPON 武器冲锋<eos>"}]}
+{"id": "SEED-V3LF-000222", "turns": [{"role": "user", "text": "[血18 弹1] 切个冲锋枪呀"}, {"role": "assistant", "text": "换冲锋了<sep><cmd>SWITCH_WEAPON 武器冲锋<eos>"}]}
+{"id": "SEED-V3LF-000223", "turns": [{"role": "user", "text": "[血88 弹15] 换成冲锋枪吧"}, {"role": "assistant", "text": "换上冲锋了<sep><cmd>SWITCH_WEAPON 武器冲锋<eos>"}]}
+{"id": "SEED-V3LF-000224", "turns": [{"role": "user", "text": "切成冲锋枪啦"}, {"role": "assistant", "text": "拿冲锋好了<sep><cmd>SWITCH_WEAPON 武器冲锋<eos>"}]}
+{"id": "SEED-V3LF-000225", "turns": [{"role": "user", "text": "切到冲锋枪来"}, {"role": "assistant", "text": "用上冲锋了<sep><cmd>SWITCH_WEAPON 武器冲锋<eos>"}]}
+{"id": "SEED-V3LF-000226", "turns": [{"role": "user", "text": "[血91 弹1] 拿冲锋枪来啊"}, {"role": "assistant", "text": "换成冲锋了<sep><cmd>SWITCH_WEAPON 武器冲锋<eos>"}]}
+{"id": "SEED-V3LF-000227", "turns": [{"role": "user", "text": "[血5 弹1] 给我冲锋枪呢"}, {"role": "assistant", "text": "拿冲锋好了<sep><cmd>SWITCH_WEAPON 武器冲锋<eos>"}]}
+{"id": "SEED-V3LF-000228", "turns": [{"role": "user", "text": "用冲锋枪打吧"}, {"role": "assistant", "text": "给你换冲锋了<sep><cmd>SWITCH_WEAPON 武器冲锋<eos>"}]}
+{"id": "SEED-V3LF-000229", "turns": [{"role": "user", "text": "切冲锋枪呀"}, {"role": "assistant", "text": "换上冲锋了<sep><cmd>SWITCH_WEAPON 武器冲锋<eos>"}]}
+{"id": "SEED-V3LF-000230", "turns": [{"role": "user", "text": "冲锋枪拿出来"}, {"role": "assistant", "text": "换成冲锋了<sep><cmd>SWITCH_WEAPON 武器冲锋<eos>"}]}
+{"id": "SEED-V3LF-000231", "turns": [{"role": "user", "text": "换个手枪呗"}, {"role": "assistant", "text": "拿手枪好了<sep><cmd>SWITCH_WEAPON 武器手枪<eos>"}]}
+{"id": "SEED-V3LF-000232", "turns": [{"role": "user", "text": "切个手枪呀"}, {"role": "assistant", "text": "用上手枪了<sep><cmd>SWITCH_WEAPON 武器手枪<eos>"}]}
+{"id": "SEED-V3LF-000233", "turns": [{"role": "user", "text": "换成手枪吧"}, {"role": "assistant", "text": "给你换手枪了<sep><cmd>SWITCH_WEAPON 武器手枪<eos>"}]}
+{"id": "SEED-V3LF-000234", "turns": [{"role": "user", "text": "[血75 弹15] 切成手枪啦"}, {"role": "assistant", "text": "换成手枪了<sep><cmd>SWITCH_WEAPON 武器手枪<eos>"}]}
+{"id": "SEED-V3LF-000235", "turns": [{"role": "user", "text": "切到手枪来"}, {"role": "assistant", "text": "换手枪了<sep><cmd>SWITCH_WEAPON 武器手枪<eos>"}]}
+{"id": "SEED-V3LF-000236", "turns": [{"role": "user", "text": "[血20 弹2] 拿手枪来啊"}, {"role": "assistant", "text": "拿手枪好了<sep><cmd>SWITCH_WEAPON 武器手枪<eos>"}]}
+{"id": "SEED-V3LF-000237", "turns": [{"role": "user", "text": "给我手枪呢"}, {"role": "assistant", "text": "用上手枪了<sep><cmd>SWITCH_WEAPON 武器手枪<eos>"}]}
+{"id": "SEED-V3LF-000238", "turns": [{"role": "user", "text": "用手枪打吧"}, {"role": "assistant", "text": "拿手枪好了<sep><cmd>SWITCH_WEAPON 武器手枪<eos>"}]}
+{"id": "SEED-V3LF-000239", "turns": [{"role": "user", "text": "切手枪来呀"}, {"role": "assistant", "text": "换上手枪了<sep><cmd>SWITCH_WEAPON 武器手枪<eos>"}]}
+{"id": "SEED-V3LF-000240", "turns": [{"role": "user", "text": "手枪拿出来"}, {"role": "assistant", "text": "给你换手枪了<sep><cmd>SWITCH_WEAPON 武器手枪<eos>"}]}
+{"id": "SEED-V3LF-000241", "turns": [{"role": "user", "text": "他们几个人呢"}, {"role": "assistant", "text": "东那边三个，中<sep><cmd>REPORT_ENEMY 方位东 数量三 距离中<eos>"}]}
+{"id": "SEED-V3LF-000242", "turns": [{"role": "user", "text": "哪边有人啊"}, {"role": "assistant", "text": "一个，右边，远<sep><cmd>REPORT_ENEMY 方位右 数量一 距离远<eos>"}]}
+{"id": "SEED-V3LF-000243", "turns": [{"role": "user", "text": "对面还有几个"}, {"role": "assistant", "text": "南面一个，挺中<sep><cmd>REPORT_ENEMY 方位南 数量一 距离中<eos>"}]}
+{"id": "SEED-V3LF-000244", "turns": [{"role": "user", "text": "人多不多呀"}, {"role": "assistant", "text": "一个在东南，近<sep><cmd>REPORT_ENEMY 方位东南 数量一 距离近<eos>"}]}
+{"id": "SEED-V3LF-000245", "turns": [{"role": "user", "text": "离得远不远呢"}, {"role": "assistant", "text": "西南那边三个，近<sep><cmd>REPORT_ENEMY 方位西南 数量三 距离近<eos>"}]}
+{"id": "SEED-V3LF-000246", "turns": [{"role": "user", "text": "前面有几个啊"}, {"role": "assistant", "text": "三个，前边，近<sep><cmd>REPORT_ENEMY 方位前 数量三 距离近<eos>"}]}
+{"id": "SEED-V3LF-000247", "turns": [{"role": "user", "text": "左边有人没"}, {"role": "assistant", "text": "左角两个，中<sep><cmd>REPORT_ENEMY 方位左 数量两 距离中<eos>"}]}
+{"id": "SEED-V3LF-000248", "turns": [{"role": "user", "text": "右边有几个呢"}, {"role": "assistant", "text": "三个，右边，近<sep><cmd>REPORT_ENEMY 方位右 数量三 距离近<eos>"}]}
+{"id": "SEED-V3LF-000249", "turns": [{"role": "user", "text": "桥那头有人啊"}, {"role": "assistant", "text": "东边有三个，近<sep><cmd>REPORT_ENEMY 方位东 数量三 距离近<eos>"}]}
+{"id": "SEED-V3LF-000250", "turns": [{"role": "user", "text": "[血28 弹20] 高台上有几个呢"}, {"role": "assistant", "text": "东南面多个，挺近<sep><cmd>REPORT_ENEMY 方位东南 数量多 距离近<eos>"}]}
+{"id": "SEED-V3LF-000251", "turns": [{"role": "user", "text": "门口站着几个呀"}, {"role": "assistant", "text": "西南边有多个，远<sep><cmd>REPORT_ENEMY 方位西南 数量多 距离远<eos>"}]}
+{"id": "SEED-V3LF-000252", "turns": [{"role": "user", "text": "楼梯口有人呀"}, {"role": "assistant", "text": "两个，左边，近<sep><cmd>REPORT_ENEMY 方位左 数量两 距离近<eos>"}]}
+{"id": "SEED-V3LF-000253", "turns": [{"role": "user", "text": "房顶上有人没"}, {"role": "assistant", "text": "西北边多个，远<sep><cmd>REPORT_ENEMY 方位西北 数量多 距离远<eos>"}]}
+{"id": "SEED-V3LF-000254", "turns": [{"role": "user", "text": "墙后躲着几个呢"}, {"role": "assistant", "text": "后边有三个，近<sep><cmd>REPORT_ENEMY 方位后 数量三 距离近<eos>"}]}
+{"id": "SEED-V3LF-000255", "turns": [{"role": "user", "text": "[血25 弹2] 拐角那边几个啊"}, {"role": "assistant", "text": "北角一个，远<sep><cmd>REPORT_ENEMY 方位北 数量一 距离远<eos>"}]}
+{"id": "SEED-V3LF-000256", "turns": [{"role": "user", "text": "[血8 弹2] 路口那边有人呀"}, {"role": "assistant", "text": "一个在东北边，近<sep><cmd>REPORT_ENEMY 方位东北 数量一 距离近<eos>"}]}
+{"id": "SEED-V3LF-000257", "turns": [{"role": "user", "text": "[血18 弹2] 广场上人多呀"}, {"role": "assistant", "text": "多个在西南，近<sep><cmd>REPORT_ENEMY 方位西南 数量多 距离近<eos>"}]}
+{"id": "SEED-V3LF-000258", "turns": [{"role": "user", "text": "箱子后面几个呢"}, {"role": "assistant", "text": "多个在后，远<sep><cmd>REPORT_ENEMY 方位后 数量多 距离远<eos>"}]}
+{"id": "SEED-V3LF-000259", "turns": [{"role": "user", "text": "通道里有人啊"}, {"role": "assistant", "text": "一个在左边，近<sep><cmd>REPORT_ENEMY 方位左 数量一 距离近<eos>"}]}
+{"id": "SEED-V3LF-000260", "turns": [{"role": "user", "text": "[血25 弹3] 开阔地有人没"}, {"role": "assistant", "text": "东那边两个，中<sep><cmd>REPORT_ENEMY 方位东 数量两 距离中<eos>"}]}
+{"id": "SEED-V3LF-000261", "turns": [{"role": "user", "text": "[血22 弹0] 出生点那边几个呀"}, {"role": "assistant", "text": "东南角多个，中<sep><cmd>REPORT_ENEMY 方位东南 数量多 距离中<eos>"}]}
+{"id": "SEED-V3LF-000262", "turns": [{"role": "user", "text": "撤离点有人守啊"}, {"role": "assistant", "text": "两个在南，近<sep><cmd>REPORT_ENEMY 方位南 数量两 距离近<eos>"}]}
+{"id": "SEED-V3LF-000263", "turns": [{"role": "user", "text": "补给点还剩几个呢"}, {"role": "assistant", "text": "西北角三个，中<sep><cmd>REPORT_ENEMY 方位西北 数量三 距离中<eos>"}]}
+{"id": "SEED-V3LF-000264", "turns": [{"role": "user", "text": "低地那边几个呀"}, {"role": "assistant", "text": "左边有多个，中<sep><cmd>REPORT_ENEMY 方位左 数量多 距离中<eos>"}]}
+{"id": "SEED-V3LF-000265", "turns": [{"role": "user", "text": "洞口有没有人啊"}, {"role": "assistant", "text": "西北边有一个，近<sep><cmd>REPORT_ENEMY 方位西北 数量一 距离近<eos>"}]}
+{"id": "SEED-V3LF-000266", "turns": [{"role": "user", "text": "隧道里几个呢"}, {"role": "assistant", "text": "东南面一个，挺远<sep><cmd>REPORT_ENEMY 方位东南 数量一 距离远<eos>"}]}
+{"id": "SEED-V3LF-000267", "turns": [{"role": "user", "text": "[血7 弹0] 他们离得多远呀"}, {"role": "assistant", "text": "前边两个，近<sep><cmd>REPORT_ENEMY 方位前 数量两 距离近<eos>"}]}
+{"id": "SEED-V3LF-000268", "turns": [{"role": "user", "text": "离这儿远不远啊"}, {"role": "assistant", "text": "北面两个，挺近<sep><cmd>REPORT_ENEMY 方位北 数量两 距离近<eos>"}]}
+{"id": "SEED-V3LF-000269", "turns": [{"role": "user", "text": "敌人大概多远呢"}, {"role": "assistant", "text": "右那边多个，中<sep><cmd>REPORT_ENEMY 方位右 数量多 距离中<eos>"}]}
+{"id": "SEED-V3LF-000270", "turns": [{"role": "user", "text": "还有多少没打呀"}, {"role": "assistant", "text": "东北那边三个，远<sep><cmd>REPORT_ENEMY 方位东北 数量三 距离远<eos>"}]}
+{"id": "SEED-V3LF-000271", "turns": [{"role": "user", "text": "[血12 弹30] 对面剩几个啊"}, {"role": "assistant", "text": "三个在北边，近<sep><cmd>REPORT_ENEMY 方位北 数量三 距离近<eos>"}]}
+{"id": "SEED-V3LF-000272", "turns": [{"role": "user", "text": "后边还有人呀"}, {"role": "assistant", "text": "后那边三个，远<sep><cmd>REPORT_ENEMY 方位后 数量三 距离远<eos>"}]}
+{"id": "SEED-V3LF-000273", "turns": [{"role": "user", "text": "旁边有人没"}, {"role": "assistant", "text": "前角两个，近<sep><cmd>REPORT_ENEMY 方位前 数量两 距离近<eos>"}]}
+{"id": "SEED-V3LF-000274", "turns": [{"role": "user", "text": "[血8 弹0] 墙后有没有人呀"}, {"role": "assistant", "text": "后角三个，中<sep><cmd>REPORT_ENEMY 方位后 数量三 距离中<eos>"}]}
+{"id": "SEED-V3LF-000275", "turns": [{"role": "user", "text": "前面大概几人啊"}, {"role": "assistant", "text": "两个在前边，中<sep><cmd>REPORT_ENEMY 方位前 数量两 距离中<eos>"}]}
+{"id": "SEED-V3LF-000276", "turns": [{"role": "user", "text": "近处有人呀"}, {"role": "assistant", "text": "多个在北，远<sep><cmd>REPORT_ENEMY 方位北 数量多 距离远<eos>"}]}
+{"id": "SEED-V3LF-000277", "turns": [{"role": "user", "text": "[血5 弹30] 远处还有几个呢"}, {"role": "assistant", "text": "东角多个，近<sep><cmd>REPORT_ENEMY 方位东 数量多 距离近<eos>"}]}
+{"id": "SEED-V3LF-000278", "turns": [{"role": "user", "text": "他们还在高台呀"}, {"role": "assistant", "text": "西北面一个，挺中<sep><cmd>REPORT_ENEMY 方位西北 数量一 距离中<eos>"}]}
+{"id": "SEED-V3LF-000279", "turns": [{"role": "user", "text": "桥下有人蹲着呀"}, {"role": "assistant", "text": "多个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量多 距离近<eos>"}]}
+{"id": "SEED-V3LF-000280", "turns": [{"role": "user", "text": "人数比我们多呀"}, {"role": "assistant", "text": "一个在左边，近<sep><cmd>REPORT_ENEMY 方位左 数量一 距离近<eos>"}]}
+{"id": "SEED-V3LF-000281", "turns": [{"role": "user", "text": "墙后待着别动"}, {"role": "assistant", "text": "我不动<sep><cmd>HOLD 地点墙后<eos>"}]}
+{"id": "SEED-V3LF-000282", "turns": [{"role": "user", "text": "[血9 弹5] 门口守着别动"}, {"role": "assistant", "text": "守着这<sep><cmd>HOLD 地点门口<eos>"}]}
+{"id": "SEED-V3LF-000283", "turns": [{"role": "user", "text": "[血50 弹20] 楼梯口蹲着别动"}, {"role": "assistant", "text": "我蹲这<sep><cmd>HOLD 地点楼梯<eos>"}]}
+{"id": "SEED-V3LF-000284", "turns": [{"role": "user", "text": "[血30 弹25] 高台上别下来"}, {"role": "assistant", "text": "原地待着<sep><cmd>HOLD 地点高台<eos>"}]}
+{"id": "SEED-V3LF-000285", "turns": [{"role": "user", "text": "[血18 弹1] 房顶上守着别动"}, {"role": "assistant", "text": "我守着<sep><cmd>HOLD 地点房顶<eos>"}]}
+{"id": "SEED-V3LF-000286", "turns": [{"role": "user", "text": "桥那头蹲着别动"}, {"role": "assistant", "text": "我待着<sep><cmd>HOLD 地点桥<eos>"}]}
+{"id": "SEED-V3LF-000287", "turns": [{"role": "user", "text": "[血8 弹1] 路口守着别走"}, {"role": "assistant", "text": "守着这<sep><cmd>HOLD 地点路口<eos>"}]}
+{"id": "SEED-V3LF-000288", "turns": [{"role": "user", "text": "[血18 弹30] 广场上别乱跑"}, {"role": "assistant", "text": "我蹲这<sep><cmd>HOLD 地点广场<eos>"}]}
+{"id": "SEED-V3LF-000289", "turns": [{"role": "user", "text": "[血25 弹2] 箱子后边蹲好别动"}, {"role": "assistant", "text": "我待着<sep><cmd>HOLD 地点箱子<eos>"}]}
+{"id": "SEED-V3LF-000290", "turns": [{"role": "user", "text": "拐角那儿守着别动"}, {"role": "assistant", "text": "待这了<sep><cmd>HOLD 地点拐角<eos>"}]}
+{"id": "SEED-V3LF-000291", "turns": [{"role": "user", "text": "通道里别出来"}, {"role": "assistant", "text": "原地待着<sep><cmd>HOLD 地点通道<eos>"}]}
+{"id": "SEED-V3LF-000292", "turns": [{"role": "user", "text": "[血20 弹20] 开阔地先趴着"}, {"role": "assistant", "text": "守着这<sep><cmd>HOLD 地点开阔地<eos>"}]}
+{"id": "SEED-V3LF-000293", "turns": [{"role": "user", "text": "出生点守着呀"}, {"role": "assistant", "text": "守住了<sep><cmd>HOLD 地点出生点<eos>"}]}
+{"id": "SEED-V3LF-000294", "turns": [{"role": "user", "text": "撤离点蹲着别走"}, {"role": "assistant", "text": "待这了<sep><cmd>HOLD 地点撤离点<eos>"}]}
+{"id": "SEED-V3LF-000295", "turns": [{"role": "user", "text": "补给点别乱动"}, {"role": "assistant", "text": "守着这<sep><cmd>HOLD 地点补给点<eos>"}]}
+{"id": "SEED-V3LF-000296", "turns": [{"role": "user", "text": "低地那儿守好"}, {"role": "assistant", "text": "原地不动<sep><cmd>HOLD 地点低地<eos>"}]}
+{"id": "SEED-V3LF-000297", "turns": [{"role": "user", "text": "[血20 弹8] 洞口蹲着别出来"}, {"role": "assistant", "text": "守住了<sep><cmd>HOLD 地点洞口<eos>"}]}
+{"id": "SEED-V3LF-000298", "turns": [{"role": "user", "text": "隧道里守着别动"}, {"role": "assistant", "text": "我守着<sep><cmd>HOLD 地点隧道<eos>"}]}
+{"id": "SEED-V3LF-000299", "turns": [{"role": "user", "text": "这儿守着别动啊"}, {"role": "assistant", "text": "原地不动<sep><cmd>HOLD<eos>"}]}
+{"id": "SEED-V3LF-000300", "turns": [{"role": "user", "text": "原地蹲着别起来"}, {"role": "assistant", "text": "守住了<sep><cmd>HOLD<eos>"}]}
+{"id": "SEED-V3LF-000301", "turns": [{"role": "user", "text": "[血75 弹25] 就待这儿别动"}, {"role": "assistant", "text": "我看着这<sep><cmd>HOLD<eos>"}]}
+{"id": "SEED-V3LF-000302", "turns": [{"role": "user", "text": "别往前走了啊"}, {"role": "assistant", "text": "待这了<sep><cmd>HOLD<eos>"}]}
+{"id": "SEED-V3LF-000303", "turns": [{"role": "user", "text": "[血91 弹30] 在这守着呗"}, {"role": "assistant", "text": "不动<sep><cmd>HOLD<eos>"}]}
+{"id": "SEED-V3LF-000304", "turns": [{"role": "user", "text": "[血35 弹2] 蹲这儿别露头"}, {"role": "assistant", "text": "待这了<sep><cmd>HOLD<eos>"}]}
+{"id": "SEED-V3LF-000305", "turns": [{"role": "user", "text": "[血6 弹25] 墙后别探头啊"}, {"role": "assistant", "text": "不动<sep><cmd>HOLD 地点墙后<eos>"}]}
+{"id": "SEED-V3LF-000306", "turns": [{"role": "user", "text": "[血35 弹5] 门口蹲稳了别动"}, {"role": "assistant", "text": "守着<sep><cmd>HOLD 地点门口<eos>"}]}
+{"id": "SEED-V3LF-000307", "turns": [{"role": "user", "text": "楼梯上别下来"}, {"role": "assistant", "text": "我蹲着<sep><cmd>HOLD 地点楼梯<eos>"}]}
+{"id": "SEED-V3LF-000308", "turns": [{"role": "user", "text": "房顶别乱动呀"}, {"role": "assistant", "text": "我待着<sep><cmd>HOLD 地点房顶<eos>"}]}
+{"id": "SEED-V3LF-000309", "turns": [{"role": "user", "text": "桥上守着别走"}, {"role": "assistant", "text": "原地不动<sep><cmd>HOLD 地点桥<eos>"}]}
+{"id": "SEED-V3LF-000310", "turns": [{"role": "user", "text": "路口蹲着别动啊"}, {"role": "assistant", "text": "守着<sep><cmd>HOLD 地点路口<eos>"}]}
+{"id": "SEED-V3LF-000311", "turns": [{"role": "user", "text": "广场边守着呗"}, {"role": "assistant", "text": "我待着<sep><cmd>HOLD 地点广场<eos>"}]}
+{"id": "SEED-V3LF-000312", "turns": [{"role": "user", "text": "箱子后守着呢"}, {"role": "assistant", "text": "守着这<sep><cmd>HOLD 地点箱子<eos>"}]}
+{"id": "SEED-V3LF-000313", "turns": [{"role": "user", "text": "通道口别进去"}, {"role": "assistant", "text": "守着这<sep><cmd>HOLD 地点通道<eos>"}]}
+{"id": "SEED-V3LF-000314", "turns": [{"role": "user", "text": "[血6 弹3] 拐角后蹲着别动"}, {"role": "assistant", "text": "原地不动<sep><cmd>HOLD 地点拐角<eos>"}]}
+{"id": "SEED-V3LF-000315", "turns": [{"role": "user", "text": "出生点别乱走"}, {"role": "assistant", "text": "我守着<sep><cmd>HOLD 地点出生点<eos>"}]}
+{"id": "SEED-V3LF-000316", "turns": [{"role": "user", "text": "[血6 弹3] 撤离点守好呀"}, {"role": "assistant", "text": "我守着<sep><cmd>HOLD 地点撤离点<eos>"}]}
+{"id": "SEED-V3LF-000317", "turns": [{"role": "user", "text": "补给点蹲着别动"}, {"role": "assistant", "text": "我看着这<sep><cmd>HOLD 地点补给点<eos>"}]}
+{"id": "SEED-V3LF-000318", "turns": [{"role": "user", "text": "低地别上来了"}, {"role": "assistant", "text": "我蹲这<sep><cmd>HOLD 地点低地<eos>"}]}
+{"id": "SEED-V3LF-000319", "turns": [{"role": "user", "text": "洞口守着别乱跑"}, {"role": "assistant", "text": "守着这<sep><cmd>HOLD 地点洞口<eos>"}]}
+{"id": "SEED-V3LF-000320", "turns": [{"role": "user", "text": "[血75 弹15] 隧道蹲着先别动"}, {"role": "assistant", "text": "我待着<sep><cmd>HOLD 地点隧道<eos>"}]}

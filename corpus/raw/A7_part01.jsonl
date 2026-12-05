@@ -1,0 +1,100 @@
+{"user": "跟我走", "reply": "我跟着", "intent": "FOLLOW", "slots": []}
+{"user": "[血63 弹12] 你跟着我", "reply": "嗯，走", "intent": "FOLLOW", "slots": []}
+{"user": "别走散了", "reply": "跟上了", "intent": "FOLLOW", "slots": []}
+{"user": "我走哪你跟哪", "reply": "好嘞", "intent": "FOLLOW", "slots": []}
+{"user": "[血41 弹7] 跟紧点", "reply": "走咯", "intent": "FOLLOW", "slots": []}
+{"user": "跟在我后面", "reply": "来嘞", "intent": "FOLLOW", "slots": []}
+{"user": "[血88 弹23] 一起走", "reply": "跟上你", "intent": "FOLLOW", "slots": []}
+{"user": "你在我后头", "reply": "在你后头", "intent": "FOLLOW", "slots": []}
+{"user": "别掉队", "reply": "我贴着你", "intent": "FOLLOW", "slots": []}
+{"user": "[血22 弹3] 我往前你跟着", "reply": "走起", "intent": "FOLLOW", "slots": []}
+{"user": "往前走了，跟上", "reply": "好，走", "intent": "FOLLOW", "slots": []}
+{"user": "[血57 弹19] 我动了，你贴过来", "reply": "跟着呢", "intent": "FOLLOW", "slots": []}
+{"user": "跟着我别停", "reply": "我来了", "intent": "FOLLOW", "slots": []}
+{"user": "我往这边走", "reply": "这就走", "intent": "FOLLOW", "slots": []}
+{"user": "[血9 弹14] 你走我后面", "reply": "走吧", "intent": "FOLLOW", "slots": []}
+{"user": "别落太远", "reply": "我靠过来", "intent": "FOLLOW", "slots": []}
+{"user": "快点跟上我", "reply": "后面跟着", "intent": "FOLLOW", "slots": []}
+{"user": "[血73 弹28] 我绕这边，你跟着", "reply": "一起走呗", "intent": "FOLLOW", "slots": []}
+{"user": "咱俩一起走", "reply": "我跟紧", "intent": "FOLLOW", "slots": []}
+{"user": "[血35 弹5] 走，别回头", "reply": "往哪走", "intent": "FOLLOW", "slots": []}
+{"user": "我过去了，跟上", "reply": "来了来了", "intent": "FOLLOW", "slots": []}
+{"user": "你贴着我走", "reply": "我贴过去", "intent": "FOLLOW", "slots": []}
+{"user": "[血66 弹21] 往左走，跟着我", "reply": "走走走", "intent": "FOLLOW", "slots": []}
+{"user": "我加速了，别掉", "reply": "我跟着走", "intent": "FOLLOW", "slots": []}
+{"user": "跟着我影子走", "reply": "嗯呢", "intent": "FOLLOW", "slots": []}
+{"user": "[血18 弹2] 走慢了，快点跟", "reply": "快走快走", "intent": "FOLLOW", "slots": []}
+{"user": "你走我身后", "reply": "跟上", "intent": "FOLLOW", "slots": []}
+{"user": "[血91 弹16] 我这要走", "reply": "我贴着", "intent": "FOLLOW", "slots": []}
+{"user": "跟上来，别磨蹭", "reply": "走咯走咯", "intent": "FOLLOW", "slots": []}
+{"user": "我走前面", "reply": "在你身后", "intent": "FOLLOW", "slots": []}
+{"user": "[血44 弹9] 别站住，走", "reply": "我跟着你", "intent": "FOLLOW", "slots": []}
+{"user": "我闪了，跟上", "reply": "这就跟上", "intent": "FOLLOW", "slots": []}
+{"user": "一步一跟着", "reply": "我跟你后头", "intent": "FOLLOW", "slots": []}
+{"user": "[血77 弹25] 走直线，跟紧", "reply": "走呗", "intent": "FOLLOW", "slots": []}
+{"user": "过来跟着我", "reply": "嗯，跟着", "intent": "FOLLOW", "slots": []}
+{"user": "[血30 弹11] 我在前你在后", "reply": "我挪过去", "intent": "FOLLOW", "slots": []}
+{"user": "别离我太远", "reply": "后面我顶着", "intent": "FOLLOW", "slots": []}
+{"user": "我转身了，跟上", "reply": "走喽", "intent": "FOLLOW", "slots": []}
+{"user": "[血52 弹6] 咱往那边走", "reply": "我追你", "intent": "FOLLOW", "slots": []}
+{"user": "走快点，我等你", "reply": "我跟着", "intent": "FOLLOW", "slots": []}
+{"user": "你跟我不跟", "reply": "嗯，走", "intent": "FOLLOW", "slots": []}
+{"user": "[血14 弹20] 我起步了，跟着", "reply": "跟上了", "intent": "FOLLOW", "slots": []}
+{"user": "贴着我背后走", "reply": "好嘞", "intent": "FOLLOW", "slots": []}
+{"user": "跟着别愣着", "reply": "走咯", "intent": "FOLLOW", "slots": []}
+{"user": "[血69 弹4] 我往右，你跟上", "reply": "来嘞", "intent": "FOLLOW", "slots": []}
+{"user": "走一步跟一步", "reply": "跟上你", "intent": "FOLLOW", "slots": []}
+{"user": "我走你前面了", "reply": "在你后头", "intent": "FOLLOW", "slots": []}
+{"user": "[血26 弹17] 别被落下", "reply": "我贴着你", "intent": "FOLLOW", "slots": []}
+{"user": "过来，一起走", "reply": "走起", "intent": "FOLLOW", "slots": []}
+{"user": "跟着我走就行", "reply": "好，走", "intent": "FOLLOW", "slots": []}
+{"user": "[血55 弹10] 就在这守着", "reply": "我留这", "intent": "HOLD", "slots": []}
+{"user": "别动", "reply": "不动", "intent": "HOLD", "slots": []}
+{"user": "原地待着", "reply": "守着", "intent": "HOLD", "slots": []}
+{"user": "[血37 弹22] 守住这个口子", "reply": "守着口子", "intent": "HOLD", "slots": []}
+{"user": "你留下", "reply": "我不走", "intent": "HOLD", "slots": []}
+{"user": "[血82 弹1] 在这等", "reply": "我在这等", "intent": "HOLD", "slots": []}
+{"user": "别跟着我", "reply": "我不跟", "intent": "HOLD", "slots": []}
+{"user": "你蹲这", "reply": "我就蹲这", "intent": "HOLD", "slots": []}
+{"user": "[血12 弹8] 卡住这", "reply": "卡住了", "intent": "HOLD", "slots": []}
+{"user": "我先走，你留这", "reply": "留着呢", "intent": "HOLD", "slots": []}
+{"user": "[血64 弹27] 别挪窝", "reply": "原地不动", "intent": "HOLD", "slots": []}
+{"user": "你守这边", "reply": "我守着呢", "intent": "HOLD", "slots": []}
+{"user": "站这儿别走", "reply": "在这待着", "intent": "HOLD", "slots": []}
+{"user": "[血29 弹15] 这块交给你", "reply": "我盯着", "intent": "HOLD", "slots": []}
+{"user": "我走了你别动", "reply": "不动弹", "intent": "HOLD", "slots": []}
+{"user": "你待着别跟", "reply": "我不跟", "intent": "HOLD", "slots": []}
+{"user": "[血95 弹6] 在这别出声", "reply": "不出声", "intent": "HOLD", "slots": []}
+{"user": "蹲着别起来", "reply": "我蹲着", "intent": "HOLD", "slots": []}
+{"user": "[血48 弹19] 守住门口", "reply": "我守门口", "intent": "HOLD", "slots": []}
+{"user": "你在这盯着", "reply": "我看着呢", "intent": "HOLD", "slots": []}
+{"user": "别过来，守着", "reply": "我守这", "intent": "HOLD", "slots": []}
+{"user": "[血7 弹3] 就待这儿", "reply": "我待这儿", "intent": "HOLD", "slots": []}
+{"user": "我出去，你看着", "reply": "我看着", "intent": "HOLD", "slots": []}
+{"user": "这位置别让", "reply": "稳着呢", "intent": "HOLD", "slots": []}
+{"user": "[血61 弹24] 你卡门口", "reply": "我卡这", "intent": "HOLD", "slots": []}
+{"user": "守着别睡", "reply": "嗯，不动", "intent": "HOLD", "slots": []}
+{"user": "[血33 弹13] 留着看后面", "reply": "留这等着", "intent": "HOLD", "slots": []}
+{"user": "别跟上来", "reply": "我不跟", "intent": "HOLD", "slots": []}
+{"user": "你守着路口", "reply": "我就守这儿", "intent": "HOLD", "slots": []}
+{"user": "[血86 弹9] 我回头你守着", "reply": "好的", "intent": "HOLD", "slots": []}
+{"user": "你别动弹", "reply": "不动了", "intent": "HOLD", "slots": []}
+{"user": "站住别走", "reply": "站着呢", "intent": "HOLD", "slots": []}
+{"user": "[血20 弹29] 在这蹲着", "reply": "我蹲好了", "intent": "HOLD", "slots": []}
+{"user": "这块你看着", "reply": "我看着呢", "intent": "HOLD", "slots": []}
+{"user": "[血72 弹5] 我走你守", "reply": "我留着", "intent": "HOLD", "slots": []}
+{"user": "别乱跑，待着", "reply": "我待着", "intent": "HOLD", "slots": []}
+{"user": "守住这个角", "reply": "我就这了", "intent": "HOLD", "slots": []}
+{"user": "[血40 弹18] 你留着别走", "reply": "留着呢", "intent": "HOLD", "slots": []}
+{"user": "我走开你别动", "reply": "不动", "intent": "HOLD", "slots": []}
+{"user": "盯着这儿", "reply": "我盯着", "intent": "HOLD", "slots": []}
+{"user": "[血58 弹11] 别离开这里", "reply": "我在这等", "intent": "HOLD", "slots": []}
+{"user": "你守着别跟", "reply": "守着", "intent": "HOLD", "slots": []}
+{"user": "在这守到我来", "reply": "留这等着", "intent": "HOLD", "slots": []}
+{"user": "[血16 弹26] 原地别动", "reply": "原地不动", "intent": "HOLD", "slots": []}
+{"user": "你守后头", "reply": "我守这", "intent": "HOLD", "slots": []}
+{"user": "卡着别松", "reply": "卡住了", "intent": "HOLD", "slots": []}
+{"user": "我就走，你留", "reply": "我留这", "intent": "HOLD", "slots": []}
+{"user": "别移动", "reply": "不动弹", "intent": "HOLD", "slots": []}
+{"user": "这口子你守", "reply": "守着口子", "intent": "HOLD", "slots": []}
+{"user": "待着，我去去就回", "reply": "我待这儿", "intent": "HOLD", "slots": []}

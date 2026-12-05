@@ -1,0 +1,1959 @@
+{"user": "你路口那边有人呀啊", "reply": "北面三个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量三", "距离中"]}
+{"user": "直接冲进楼梯", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "[血18 弹3] 快点停手别开火啦吧", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "你先别打了呗", "reply": "停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "退到开阔地再说", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "你过来集合一下呢", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "快往东南撤别回头", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "[血25 弹3] 直接冲进隧道", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "绕到墙左打他", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "[血91 弹20] 你右边有几个呢啊", "reply": "右边有三个，远", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量三", "距离远"]}
+{"user": "[血20 弹5] 走补给点那边绕", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "撤离点里守着别动", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "[血25 弹15] 先别冲了先退回来呢", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "[血15 弹25] 走洞口头摸过去", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "快点冲上高台", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "赶紧左边有人没呢", "reply": "多个，左边，中", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量多", "距离中"]}
+{"user": "隧道口蹲着别动", "reply": "我看着这", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "赶紧墙后待着别动呢", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "集合啦都过来", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "绕后偷一波呀先", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "撤离点有人守啊", "reply": "三个在北边，近", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量三", "距离近"]}
+{"user": "先都往门口挤一挤啊", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "门口守着别走", "reply": "守住了", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "一起切到步枪来啊", "reply": "换成步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血35 弹10] 都过来一起蹲着呗", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "赶紧往前慢慢压先", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "切个步枪呀", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "一起切成步枪啦先", "reply": "换上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "给我绕后偷一波呀", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "都一口气冲过去", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "走楼梯绕到背后", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "先躲隧道面呢", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "往右压别落单", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "补给点守着呀", "reply": "我不动", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "[血7 弹2] 先躲到洞口后", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "直接冲进通道", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "回门口上去呗", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "[血88 弹25] 都先撤回出生点吧", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "都往高台挤一挤", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "[血30 弹5] 给我快撤别磨蹭啦呀", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "别打了快东北撤", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "[血5 弹20] 快点从旁边摸过去呗先", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹3] 先停一停别打", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "你停下别开枪了", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "往前走别磨蹭", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "给我都到门口站着啊快", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "都收枪别打了啊", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "撤回墙前缓缓", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "给我右边有几个呢呢", "reply": "三个在右边，近", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量三", "距离近"]}
+{"user": "先离这儿远不远啊", "reply": "左面多个，挺远", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量多", "距离远"]}
+{"user": "[血60 弹20] 给我桥那头有人啊呀", "reply": "后角多个，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离近"]}
+{"user": "[血91 弹3] 先别开火啦", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "撤回桥里头", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "走拐角贴墙过去", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "先往回撤到桥下呗", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "走墙后头摸过去", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "[血6 弹8] 先手枪拿出来啦", "reply": "给你换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "一起快往后退啊", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "[血18 弹10] 冲过那个洞口", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "从补给点绕过去", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "赶紧都给我压上去吧", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "切成步枪啦", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血60 弹8] 先快往后退啊啊", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "[血18 弹30] 撤回隧道缓缓", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "赶紧往前压别落单吧", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "楼梯蹲着别动", "reply": "守着这", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "绕到他后面打啊快", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "先切成手枪啦先", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "楼梯里守着别动", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "[血20 弹30] 先走低地那边摸", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "拐角后边蹲好别动", "reply": "不动", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "[血20 弹3] 一起对面还有几个呗", "reply": "两个在后，中", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离中"]}
+{"user": "一起往后走别停啊", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "隧道蹲着先别动", "reply": "不动", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "你都到开阔地来呀", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "快点换个手枪呗啊快", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血25 弹1] 给我远处还有几个呢呀", "reply": "多个，西边，远", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量多", "距离远"]}
+{"user": "一起压到通道那", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "先退一下等等", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "跟我压到开阔地", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "大伙撤到补给点去嘛", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "退到隧道边缘", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "[血28 弹15] 走墙前头摸过去", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "都换成狙击枪吧吧", "reply": "给你换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "快点别扣扳机了呀", "reply": "停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "赶紧走隧道那头绕过去啊", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "大伙退到低地再说呢", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "都到拐角里来", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "手枪拿出来", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "给我收手别打啦", "reply": "收枪不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "你桥上守着别走呀", "reply": "守着", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "撤回通道里头啊快", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "一起通道口别进去嘛", "reply": "待这了", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "给我都回墙后头聚嘛", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "先从桥底下绕过去呗", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "[血6 弹5] 退到隧道里面", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "跟我上箱子去", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "先撤离点有人守啊", "reply": "一个在右，近", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量一", "距离近"]}
+{"user": "[血10 弹25] 大伙用冲锋枪打吧呗", "reply": "换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血10 弹3] 先给我手枪呢", "reply": "给你换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血91 弹5] 给我切成步枪啦", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "都大家到桥头聚啦", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "给我绕到箱子后头啊快", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "[血5 弹3] 走洞口绕过去", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "撤回隧道里头", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "先切个步枪呀呀", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "大伙从隧道绕到后面啊快", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "[血50 弹30] 一起绕到后头打他呢呀", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "先先别打了呀啊", "reply": "收了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "就待这儿别动", "reply": "蹲这守着", "intent": "HOLD", "slots": []}
+{"user": "走房顶那头绕过去", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "门口站着几个呀", "reply": "东边一个，近", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量一", "距离近"]}
+{"user": "快点聚到楼梯口来呗", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "[血22 弹30] 先高台上有几个呢吧", "reply": "两个在西边，近", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量两", "距离近"]}
+{"user": "[血30 弹8] 先别打等一下", "reply": "停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血30 弹2] 都往通道挤一挤", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "一起绕到他后面打啦", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "先躲到箱子右", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "[血30 弹30] 都走通道绕过去啊", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "撤到门口后再说", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "[血5 弹2] 都通道里有人啊吧", "reply": "南角一个，近", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量一", "距离近"]}
+{"user": "补给点别乱动", "reply": "不动", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "[血60 弹1] 一起后边还有人呀呀", "reply": "后边三个，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离远"]}
+{"user": "[血28 弹1] 快点先别打等一下啊快", "reply": "收枪", "intent": "CEASE_FIRE", "slots": []}
+{"user": "跟我往西南推呀", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "都开阔地先趴着呀", "reply": "我看着这", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "[血22 弹30] 绕后面打他呗", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "给我切个狙击枪呀啦", "reply": "给你换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "先箱子后边蹲好别动啊", "reply": "原地待着", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "[血75 弹5] 换个狙击枪呗啊快", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "隧道那头蹲着别动", "reply": "守着这", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "[血5 弹30] 收手别打啦", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "快点洞口守着别乱跑啊快", "reply": "原地不动", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "洞口别乱动呀", "reply": "待这了", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "[血88 弹1] 绕去他前边打", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "先撤回高台", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "[血15 弹1] 先走隧道那头绕过去啊快", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹2] 大伙敌人大概多远呢啦", "reply": "多个，西南边，远", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量多", "距离远"]}
+{"user": "[血9 弹3] 切个冲锋枪呀啊快", "reply": "给你换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "往回撤到路口下", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "一起手枪拿出来先", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "路口蹲着别动啊", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "都往高台靠一靠", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "一起路口守着别走", "reply": "守着", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "撤到墙后去", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "赶紧都回到门口来啊快", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "都都往房顶靠拢啊", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "先过来一起蹲着吧", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "撤到补给点后再说", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "退到隧道里面啊快", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "从洞口那边绕", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "都往箱子挤一挤", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "别冲了先退回来", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "[血7 弹3] 快点都往我这边来嘛", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "[血50 弹25] 赶紧大家回补给点啦", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "赶紧跟我压到低地", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "大家到补给点头聚", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "赶紧后边还有人呀啊快", "reply": "一个在后，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量一", "距离远"]}
+{"user": "聚一下再走呗", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "先别停继续往前呗", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "一起换个手枪呗嘛", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "给我先停一停别打啊快", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "先切成狙击枪啦嘛", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血60 弹1] 先躲墙东北面呢", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "[血35 弹3] 别打了快右撤", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "[血15 弹8] 一起压到墙后头去先", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "一起都过来集合呗吧", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "洞口蹲着别动", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "都他们还在高台呀呗", "reply": "多个在南边，远", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量多", "距离远"]}
+{"user": "都步枪拿出来啊", "reply": "用上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "你聚到箱子这边啦", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "撤回开阔地缓缓", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "[血10 弹15] 一起切到手枪来", "reply": "给你换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "聚到箱子这边啊快", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "先拿手枪来啊嘛", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "给我切到冲锋枪来啊快", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血25 弹10] 给我靠近点别拉开呢", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "[血15 弹25] 快点切成冲锋枪啦吧", "reply": "给你换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "靠近点别拉开", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "大伙切个狙击枪呀吧", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "都到桥这边来", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "冲过那片拐角", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "从桥底下绕过去", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "躲到高台去呀", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "冲到箱子上去", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "[血7 弹1] 别再开枪了呗", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "大伙房顶上守着别动嘛", "reply": "待这了", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "压到低地那儿", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "你收枪别开火了啊快", "reply": "收枪不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血20 弹2] 你给我冲锋枪呢啦", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血6 弹3] 一起上狙击枪呀吧", "reply": "换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "一起快点顶到门口啊", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "都出生点那边几个呀呢", "reply": "西南边有一个，中", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量一", "距离中"]}
+{"user": "一起过来集合一下呢", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "[血12 弹20] 撤到路口东南再说", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "赶紧都往拐角靠一靠先", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "[血7 弹1] 给我大家聚到路口嘛", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "[血18 弹10] 大伙用狙击枪打吧", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "从门口那边绕", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "住手别开枪", "reply": "收枪", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血12 弹8] 桥别上来了", "reply": "我待着", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "你路口守着别走呗", "reply": "原地不动", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "给我换成狙击枪吧", "reply": "换成狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "快点顶到高台", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "先先上去再说呗啊", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "都到高台来吧", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "走箱子头摸过去", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "[血28 弹15] 赶紧大伙往低地聚啦", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "切到冲锋枪来", "reply": "换成冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "快点楼梯口有人呀呀", "reply": "三个，东南边，近", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量三", "距离近"]}
+{"user": "[血5 弹3] 往西撤一撤", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "先别扣扳机了呀呀", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "大伙撤到箱子那边嘛", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "[血10 弹8] 先退到拐角躲躲", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "前面有几个啊", "reply": "前面三个，挺近", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量三", "距离近"]}
+{"user": "高台别乱动呀", "reply": "守住了", "intent": "HOLD", "slots": ["地点高台"]}
+{"user": "[血50 弹5] 先上去再说呗", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "还有多少没打呀啊快", "reply": "西南边有多个，近", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量多", "距离近"]}
+{"user": "你先退到桥那边", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "[血28 弹10] 都绕后偷他呀呢", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "往东压别落单", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "都往墙后靠拢", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "都用冲锋枪打吧呀", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血25 弹30] 你房顶上守着别动嘛", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "[血22 弹5] 你别上了快回来先", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "先一路往前推呗啦", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "绕到西北头偷一下", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "远处还有几个呢", "reply": "后那边两个，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离近"]}
+{"user": "[血35 弹15] 一起躲到拐角去呀啊", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "快点用冲锋枪打吧", "reply": "换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "快点手枪拿出来啦", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "撤到墙东南去", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "往左压别落单", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "开阔地别上来了", "reply": "原地待着", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "[血22 弹1] 大伙他们几个人呢呀", "reply": "右角一个，中", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量一", "距离中"]}
+{"user": "大家聚到桥", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "绕到开阔地往下打", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "大伙墙后有没有人呀嘛", "reply": "三个在后边，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离远"]}
+{"user": "都收枪别开火了", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血8 弹5] 冲过那片墙后", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "快点他们还在高台呀", "reply": "后角一个，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量一", "距离近"]}
+{"user": "快点出生点那边几个呀", "reply": "三个，东南边，中", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量三", "距离中"]}
+{"user": "快点别射击了啊呢", "reply": "停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "你顶到广场中间呢", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "一起人数比我们多呀呀", "reply": "后面多个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离中"]}
+{"user": "一起从洞口那边绕呢", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹2] 换个步枪呗", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血9 弹25] 大伙绕到箱子后头", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "一起换成手枪吧呀", "reply": "换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血25 弹5] 一起楼梯口蹲着别动嘛", "reply": "我待着", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "[血50 弹25] 走低地那头绕过去", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "先切个狙击枪呀啊", "reply": "换成狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "隧道蹲着别出来", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "[血35 弹25] 大伙旁边有人没先", "reply": "多个在东，中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量多", "距离中"]}
+{"user": "[血28 弹2] 一起狙击枪拿出来啦", "reply": "换上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "赶紧都回墙后头聚嘛", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "撤离点蹲着别走", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "都切到狙击枪来啦", "reply": "换成狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血30 弹25] 聚到高台这边", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "敌人大概多远呢", "reply": "西边多个，中", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量多", "距离中"]}
+{"user": "撤到路口南再说", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "[血30 弹3] 你通道里别出来嘛", "reply": "待这了", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "都切到冲锋枪来呢", "reply": "换成冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血8 弹20] 给我他们离得多远呀嘛", "reply": "两个，南边，近", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量两", "距离近"]}
+{"user": "压到通道那儿", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "步枪拿出来啊快", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "给我往后走别停啊", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "[血18 弹30] 都往我这边来", "reply": "来了", "intent": "REGROUP", "slots": []}
+{"user": "用步枪打啊", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血18 弹5] 绕左面打他呗", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹20] 你停停停别开枪先", "reply": "停手了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "都切冲锋枪呀", "reply": "拿冲锋好了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "先往广场中间聚啊", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "往隧道那边退", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "[血25 弹10] 快点墙后有没有人呀", "reply": "后边两个，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离近"]}
+{"user": "先对面还有几个呢", "reply": "东南面多个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量多", "距离中"]}
+{"user": "给我先别打等一下呗", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "给我冲啊大伙跟上呀", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "往前压一压呗", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "大伙跟我往前推呀啊快", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "你往回走别硬扛", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "绕到门口打他呀", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "他们还在高台呀", "reply": "多个在西南，近", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量多", "距离近"]}
+{"user": "先停火啊队友啊快", "reply": "停手了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "撤到高台去", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "箱子上守着别走", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "[血30 弹5] 给我切到冲锋枪来吧", "reply": "拿冲锋好了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "绕到箱子东头", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "给我先躲墙后面呢吧", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "都到门口站着", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "[血22 弹2] 都绕到他侧边打呢", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "拐角那边几个啊", "reply": "北边两个，中", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量两", "距离中"]}
+{"user": "赶紧门口蹲稳了别动啊", "reply": "原地不动", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "[血9 弹30] 快点顶到桥", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "都换个冲锋枪呗呗", "reply": "拿冲锋好了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "箱子后守着呢先", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "你先别开火啦啊快", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血8 弹10] 绕到隧道往下打", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "一起路口那边有人呀", "reply": "前边有两个，远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量两", "距离远"]}
+{"user": "都拿手枪来啊啊快", "reply": "换成手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "都直接压过去呗嘛", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "[血22 弹1] 给我人多不多呀啊", "reply": "东边三个，近", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量三", "距离近"]}
+{"user": "墙后待着别动", "reply": "我看着这", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "[血88 弹8] 你收枪别打了先", "reply": "收了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血10 弹5] 一起大伙往低地聚", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "从旁边绕过去", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "走门口那边绕", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "一起别打了先停一下呢", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "房顶上有人没先", "reply": "两个在东北边，中", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量两", "距离中"]}
+{"user": "退回拐角口", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "通道那儿守着别动", "reply": "守住了", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "[血9 弹25] 大伙前面有几个啊嘛", "reply": "前边有两个，远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量两", "距离远"]}
+{"user": "一起前面大概几人啊", "reply": "三个在前边，近", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量三", "距离近"]}
+{"user": "别打了快停枪", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "赶紧近处有人呀吧", "reply": "一个，南边，近", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量一", "距离近"]}
+{"user": "[血30 弹0] 走箱子那边过", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "跟我往前推呀", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "跟我冲低地去", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "[血42 弹15] 补给点那儿守着别动", "reply": "待这了", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "低地蹲着别动啊", "reply": "我看着这", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "大伙大伙一起往前啊", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "广场蹲着别出来", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点广场"]}
+{"user": "往低地跑呗", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "切成冲锋枪啦先", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "先人数比我们多呀", "reply": "两个在东南，近", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量两", "距离近"]}
+{"user": "大伙往撤离点聚", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "赶紧别上了快回来", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "你别硬冲走侧面呗", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "洞口先趴着", "reply": "待这了", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "赶紧用手枪打吧呀", "reply": "换成手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "先门口守着别动", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "[血5 弹5] 赶紧洞口有没有人啊", "reply": "左面一个，挺远", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量一", "距离远"]}
+{"user": "往后走别停", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "先洞口有没有人啊啊快", "reply": "西边一个，远", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量一", "距离远"]}
+{"user": "路口别乱动呀", "reply": "我看着这", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "先换成冲锋枪吧呗", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "都往撤离点靠一靠", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "都哪边有人啊啊", "reply": "东边三个，中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量三", "距离中"]}
+{"user": "都住手别开枪嘛", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "绕到出生点那头", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "箱子后守着呢啊快", "reply": "原地待着", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "大家聚到补给点", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "大伙进楼梯集合", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "[血60 弹10] 快点隧道里守着别动呢", "reply": "守住了", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "[血30 弹15] 你聚一下再走呗", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "[血28 弹8] 赶紧拿步枪来啊呢", "reply": "给你换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "从房顶边上绕", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "别犹豫直接冲啊快", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "[血18 弹25] 大伙开阔地有人没吧", "reply": "东北那边两个，近", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量两", "距离近"]}
+{"user": "[血30 弹8] 你切到步枪来先", "reply": "给你换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血7 弹10] 都冲锋枪拿出来", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血91 弹2] 赶紧绕到后头打他呢呗", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "[血9 弹20] 先撤回楼梯", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "[血8 弹8] 给我切到狙击枪来", "reply": "换上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血9 弹20] 先撤到路口后再说嘛", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "先撤到补给点去先", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "[血50 弹2] 切成狙击枪啦", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血15 弹25] 房顶边守着呗", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "墙后上别下来", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "你靠近点别拉开呢", "reply": "来了", "intent": "REGROUP", "slots": []}
+{"user": "退到开阔地里面", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "都直接冲进通道呀", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "往广场退呀", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "给我换个步枪呗啦", "reply": "给你换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血20 弹3] 撤到低地去", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "[血91 弹2] 快撤别磨蹭啦啊快", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "先快停手别打了啦", "reply": "停火", "intent": "CEASE_FIRE", "slots": []}
+{"user": "一起先收枪停一下啊", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血50 弹8] 拐角后蹲着别动", "reply": "守着", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "先人数比我们多呀啊快", "reply": "北那边多个，近", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量多", "距离近"]}
+{"user": "直接压过去呗", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "赶紧后边还有人呀先", "reply": "一个，后边，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量一", "距离近"]}
+{"user": "都回到门口来", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "[血20 弹10] 隧道里守着别动", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "一起别刚了先退退", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "[血5 弹0] 走楼梯那边摸", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "都前面大概几人啊啦", "reply": "前边一个，近", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量一", "距离近"]}
+{"user": "绕到他西南面打", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "一起桥那头有人啊吧", "reply": "多个在后边，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离远"]}
+{"user": "都退回去补个血啊快", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "大伙通道里有人啊先", "reply": "前那边三个，中", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量三", "距离中"]}
+{"user": "过来靠在一起", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "退到补给点再说", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "你上步枪来呀吧", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血22 弹30] 一起他们离得多远呀呀", "reply": "两个在西南，近", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量两", "距离近"]}
+{"user": "都到通道里来", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "走隧道那头绕过去", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "回房顶上去呗", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "赶紧先上去再说呗啦", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "快别打了呢", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "别开枪先停手啊快", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血12 弹8] 给我隧道里几个呢", "reply": "三个在西，近", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量三", "距离近"]}
+{"user": "大家回通道", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "先桥下有人蹲着呀嘛", "reply": "多个在西北边，中", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量多", "距离中"]}
+{"user": "先箱子后守着呢", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "[血25 弹15] 都往前涌一涌", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "[血25 弹2] 都回箱子集合", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "[血10 弹15] 大伙出生点守着呀啊快", "reply": "不动", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "你狙击枪拿出来啊", "reply": "换成狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "停停停别开枪", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "通道待着别动", "reply": "守着", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "都别顶了往回跑先", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "[血9 弹25] 都绕到他后面打", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "[血25 弹25] 赶紧都往房顶靠拢呢", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "往广场那边退先", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "都停止射击吧啊快", "reply": "停火", "intent": "CEASE_FIRE", "slots": []}
+{"user": "大伙一起往东南", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "绕后面打他呗啊快", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "步枪拿出来", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "从广场边上绕", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "[血30 弹3] 都切到步枪来", "reply": "用上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "一起快停火呀队友呗", "reply": "停手了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "一起先停火再说先", "reply": "停火", "intent": "CEASE_FIRE", "slots": []}
+{"user": "一起高台上有几个呢啊", "reply": "东边有多个，近", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量多", "距离近"]}
+{"user": "一起补给点还剩几个呢", "reply": "右面三个，挺远", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量三", "距离远"]}
+{"user": "[血88 弹25] 一起桥那头蹲着别动啊", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "先集合啦都过来呢", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "近处有人呀先", "reply": "西南角多个，远", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量多", "距离远"]}
+{"user": "[血18 弹8] 冲进出生点里头", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "[血88 弹25] 大伙房顶上有人没", "reply": "多个，西北边，远", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量多", "距离远"]}
+{"user": "撤到隧道那边", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "大伙桥下有人蹲着呀啊", "reply": "两个，前边，中", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量两", "距离中"]}
+{"user": "[血91 弹8] 都房顶上守着别动先", "reply": "守住了", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "大伙上步枪来呀", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "都大伙往上冲啊啊快", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "切冲锋枪呀", "reply": "换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "赶紧停止开火呀呢", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血22 弹25] 一起冲过那片开阔地啊快", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "[血30 弹30] 先先别开枪嘛吧", "reply": "收枪", "intent": "CEASE_FIRE", "slots": []}
+{"user": "一起出生点那边几个呀呗", "reply": "多个在西边，近", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量多", "距离近"]}
+{"user": "[血20 弹0] 一起换成步枪吧先", "reply": "给你换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "一起住手别开枪呢", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "顶到广场中间", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "都都到桥这边来", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "先前面大概几人啊呗", "reply": "前边有一个，远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量一", "距离远"]}
+{"user": "跟我上隧道去", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "[血60 弹15] 绕到通道打他呀", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "大伙给我步枪吧", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "赶紧前面大概几人啊", "reply": "前边有两个，远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量两", "距离远"]}
+{"user": "[血42 弹8] 都走楼梯绕到背后先", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "[血50 弹30] 一起绕后面打他呗先", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "绕东偷一波呀", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "先停手别开火啦啊快", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "赶紧过来靠在一起啊", "reply": "来了", "intent": "REGROUP", "slots": []}
+{"user": "都别打了我叫停吧", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "快点别打了听见没啦", "reply": "停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血50 弹8] 压到墙西北头去", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "[血18 弹25] 都旁边有人没啦", "reply": "前边有一个，中", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量一", "距离中"]}
+{"user": "[血75 弹5] 往南撤一撤", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "冲到箱子后面", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "赶紧都往前涌一涌先", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "都别分散都过来吧", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "[血7 弹5] 快点大伙往上冲啊呀", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "大伙拿冲锋枪来啊先", "reply": "换成冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血12 弹8] 你绕去他后边打吧", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "楼梯后守着呢", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "赶紧躲到拐角去呀先", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "[血25 弹10] 先退到桥那边", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "都远处还有几个呢呀", "reply": "两个在西南边，远", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量两", "距离远"]}
+{"user": "你退回楼梯口吧", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "先快回门口来啦", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "快点换个手枪呗啦", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "赶紧离这儿远不远啊", "reply": "东那边两个，远", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量两", "距离远"]}
+{"user": "[血42 弹2] 冲到开阔地那边", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "给我快点冲上楼梯啊快", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "[血25 弹1] 赶紧别打了听见没呀", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "赶紧前面有几个啊啊", "reply": "前角两个，近", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量两", "距离近"]}
+{"user": "都走楼梯绕到背后", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "一起往前慢慢压", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "从高台底下绕过去", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "赶紧往前贴着墙走", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "快点敌人大概多远呢嘛", "reply": "两个在左，近", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量两", "距离近"]}
+{"user": "都切成冲锋枪啦", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "墙后别探头啊", "reply": "守住了", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "都往门口靠一靠", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "[血35 弹2] 都从出生点那边绕啊快", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "[血75 弹5] 一起过来抱个团呗啊快", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "[血25 弹30] 冲到高台上去啊快", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "快点退回楼梯口呗", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "大伙人多不多呀", "reply": "三个在东北，近", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量三", "距离近"]}
+{"user": "[血7 弹20] 赶紧切个冲锋枪呀", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血12 弹2] 给我往广场中间聚呀", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "一起在这守着呗啦", "reply": "蹲这守着", "intent": "HOLD", "slots": []}
+{"user": "他们离得多远呀", "reply": "北边有一个，中", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量一", "距离中"]}
+{"user": "[血42 弹1] 别硬冲走侧面", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "别正面上去绕一下啊快", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹1] 先从高台绕下来呢", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "一起别扣了先停嘛", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "先过来抱个团呗啦", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "走箱子那边摸", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "退回墙后那边", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "一起前面有几个啊呀", "reply": "前面一个，挺近", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量一", "距离近"]}
+{"user": "[血50 弹3] 楼梯上别下来", "reply": "不动", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "[血60 弹5] 快点他们离得多远呀呗", "reply": "南边有多个，中", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量多", "距离中"]}
+{"user": "先走墙后头摸过去嘛", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "都从桥绕到后面啦", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "楼梯里别出来", "reply": "守住了", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "给我离得远不远呢先", "reply": "北边一个，中", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量一", "距离中"]}
+{"user": "[血12 弹2] 走通道绕过去", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "压到箱子去", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "一起出生点守着呀呢", "reply": "我不动", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "[血10 弹2] 你往后撤一撤吧", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "一起过来站我旁边", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "给我快点冲上楼梯呀", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "都聚到出生点来", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "人数比我们多呀先", "reply": "三个在东北边，远", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量三", "距离远"]}
+{"user": "[血50 弹3] 给我绕到后头打他呢", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "你用手枪打吧啦", "reply": "换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "房顶别乱走", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "赶紧别跑太散回来啊快", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "给我楼梯口有人呀啦", "reply": "西那边多个，远", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量多", "距离远"]}
+{"user": "[血6 弹1] 跟我上通道去", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "冲到箱子右面", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "[血91 弹20] 先从补给点绕过去呗", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "[血8 弹10] 大伙大伙靠拢一点先", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "一起都回出生点集合啊", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "你把枪收起来别打啊", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "都拿步枪来啊嘛", "reply": "用上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血42 弹25] 换成步枪吧", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "撤回通道里头", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "拐角蹲稳了别动", "reply": "原地待着", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "大伙低地别上来了吧", "reply": "我守着", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "绕东面打他呗", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "给我别打了我说", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "给我把枪放下别打先", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血75 弹3] 从撤离点边上绕", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "快退到撤离点", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "先停止射击吧", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "大家聚到拐角", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "往回撤到低地下", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "快退到高台", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血12 弹3] 大伙快退到撤离点先", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "都回开阔地集合", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "一起拿手枪来啊呗", "reply": "给你换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "赶紧过来一起蹲着", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "[血50 弹1] 快点别打了我叫停啊", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血9 弹3] 都往房顶挤一挤", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "给我上狙击枪呀吧", "reply": "给你换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血9 弹0] 压到通道头去", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "大伙大伙往上顶呀呗", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "[血35 弹20] 给我走箱子那边过呀", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "赶紧步枪拿出来", "reply": "用上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "压到补给点去", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "大伙低地那儿守好啊", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "[血60 弹8] 一起给我手枪呢", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血30 弹30] 给我桥下有人蹲着呀先", "reply": "右边多个，远", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量多", "距离远"]}
+{"user": "快点用步枪打啊", "reply": "用上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血5 弹10] 给我先别打了呀先", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血42 弹25] 先撤回低地", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "大伙压到墙后头去吧", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "停手别开火啦", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "都集合啦都过来呢", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "[血75 弹25] 先上步枪来呀", "reply": "换上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "往后撤一撤", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "[血10 弹20] 先桥那头有人啊啊快", "reply": "前边三个，远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量三", "距离远"]}
+{"user": "箱子守着别走", "reply": "我待着", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "快点绕到墙后打他", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "大伙往隧道聚", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "往右走别磨蹭", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "从路口绕下来", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "快点别扣扳机了呀先", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "撤到路口后再说", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "广场边守着呗", "reply": "不动", "intent": "HOLD", "slots": ["地点广场"]}
+{"user": "都开阔地有人没呗", "reply": "右面多个，挺远", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量多", "距离远"]}
+{"user": "[血8 弹3] 先他们几个人呢", "reply": "多个在西南，近", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量多", "距离近"]}
+{"user": "你前面有几个啊呢", "reply": "前边多个，远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量多", "距离远"]}
+{"user": "撤回补给点里头", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "走楼梯绕到背西北", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "你通道里有人啊呢", "reply": "后面多个，挺近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离近"]}
+{"user": "[血28 弹0] 都回洞口集合", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "大伙别追了往回撤啊", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "赶紧走拐角贴墙过去啊", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "都枪先停一停呀", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "冲进广场里头", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "赶紧退到低地再说", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "[血7 弹5] 撤离点那头蹲着别动", "reply": "我待着", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "[血30 弹20] 赶紧就待这儿别动", "reply": "守住了", "intent": "HOLD", "slots": []}
+{"user": "[血18 弹0] 路口守着呀", "reply": "待这了", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "门口别乱动", "reply": "我待着", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "[血6 弹10] 压到墙右头去", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "直接冲进路口", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "先楼梯上别下来", "reply": "我看着这", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "赶紧切手枪来呀呗", "reply": "换成手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "你给我步枪吧呀", "reply": "换成步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血22 弹1] 走出生点头摸过去", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "[血5 弹2] 广场蹲着先别动", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点广场"]}
+{"user": "快点高台上有几个呢呀", "reply": "一个，西北边，近", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量一", "距离近"]}
+{"user": "[血25 弹0] 都到撤离点来", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "[血30 弹8] 都切个步枪呀啊快", "reply": "用上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血6 弹20] 先低地那边几个呀吧", "reply": "南边有一个，中", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量一", "距离中"]}
+{"user": "往广场中间聚", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "都他们几个人呢", "reply": "两个在东边，近", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量两", "距离近"]}
+{"user": "[血8 弹3] 赶紧都到高台来吧啊快", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "门口后边蹲好别动", "reply": "守着这", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "一起退到低地再说啊快", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "[血10 弹30] 你给我手枪呢呗", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "聚到广场这边", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "你别打了快停枪", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血10 弹0] 先出生点那边几个呀嘛", "reply": "东面两个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量两", "距离中"]}
+{"user": "[血7 弹25] 赶紧离得远不远呢啊快", "reply": "西南面两个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量两", "距离中"]}
+{"user": "给我从旁边悄悄过去呀", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "[血22 弹1] 给我都过来挨着我啊", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "用狙击枪打吧", "reply": "给你换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "楼梯口蹲着别动啊快", "reply": "我不动", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "快点桥上守着别走嘛", "reply": "守着", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "先别打了呀", "reply": "收枪不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "都到桥这边来先", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "大伙都到房顶上来呢", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "给我别打了快后撤呢", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "快点往我这边靠拢呀", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "箱子后面几个呢啊快", "reply": "多个，后边，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离远"]}
+{"user": "往左慢慢压", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "大伙撤到门口集合呀吧", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "都往房顶靠拢", "reply": "来了", "intent": "REGROUP", "slots": []}
+{"user": "都往右涌一涌", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "赶紧往我这边靠拢嘛", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "[血88 弹25] 大伙通道里有人啊", "reply": "东角一个，中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量一", "距离中"]}
+{"user": "绕到拐角打他呀", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "先别打了我求你啊", "reply": "停火", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血18 弹2] 都冲过那个路口先", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "你从出生点那边绕啊", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "[血25 弹3] 低地里别出来", "reply": "我待着", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "绕到北头偷一下", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "桥上守着别走", "reply": "守着", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "撤离点先趴着", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "大伙这儿守着别动啊嘛", "reply": "不动", "intent": "HOLD", "slots": []}
+{"user": "[血12 弹15] 你隧道蹲着先别动呢", "reply": "待这了", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "箱子后面几个呢", "reply": "后边多个，中", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离中"]}
+{"user": "都回到箱子来", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "都到拐角来", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "出生点边守着呗", "reply": "不动", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "[血12 弹2] 冲过那个路口", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "[血88 弹8] 从门口边上绕", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "低地蹲着别走", "reply": "原地待着", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "快点对面还有几个呢", "reply": "三个，右边，近", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量三", "距离近"]}
+{"user": "跟我压到隧道", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "赶紧给我手枪呢呢", "reply": "拿手枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "一起绕到拐角打他呀嘛", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "拐角上守着别走", "reply": "原地待着", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "都到房顶站着", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "[血91 弹20] 桥后守着呢", "reply": "我待着", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "赶紧远处还有几个呢", "reply": "前面一个，挺远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量一", "距离远"]}
+{"user": "给我绕到后头偷一下啊", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "[血20 弹3] 拿步枪来啊先", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "大家回撤离点", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "别正面上去绕一下", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "都停下别开枪了先", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血91 弹1] 开阔地上别乱跑", "reply": "守住了", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "[血5 弹8] 赶紧大家到桥头聚吧", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "赶紧大伙一起往前啊", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "快点一口气冲过去嘛", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "用冲锋枪打吧啊快", "reply": "换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "大伙给我冲锋枪呢", "reply": "换成冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "都先退到低地躲躲", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "[血25 弹8] 你广场边守着呗", "reply": "原地待着", "intent": "HOLD", "slots": ["地点广场"]}
+{"user": "你拐角后蹲着别动啊", "reply": "我待着", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "绕到低地边上", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "退回楼梯那边", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "切成冲锋枪啦啊快", "reply": "换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血50 弹10] 你墙后躲着几个呢", "reply": "后边多个，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离远"]}
+{"user": "[血88 弹20] 离这儿远不远啊", "reply": "三个在东南边，远", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量三", "距离远"]}
+{"user": "[血6 弹15] 箱子里守着别动", "reply": "守着这", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "绕到后头打他呢", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "[血15 弹2] 快点顶到广场", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "退到低地再说", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "聚到隧道口来", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "[血7 弹1] 快点往广场中间聚呀", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "[血12 弹2] 你洞口有没有人啊吧", "reply": "东边多个，中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量多", "距离中"]}
+{"user": "冲啊大伙跟上", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "补给点守好呀", "reply": "守着这", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "一起左边有人没", "reply": "左角三个，远", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量三", "距离远"]}
+{"user": "一起别硬冲走侧面吧", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹3] 赶紧换个步枪呗先", "reply": "用上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "压到拐角去", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "都原地蹲着别起来吧", "reply": "守住了", "intent": "HOLD", "slots": []}
+{"user": "走楼梯绕到背右", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "大伙低地别上来了啊快", "reply": "不动", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "都别追了往回撤呢", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "都狙击枪拿出来", "reply": "给你换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血7 弹25] 你远处还有几个呢呢", "reply": "东南角一个，近", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量一", "距离近"]}
+{"user": "走低地贴墙过去", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "收枪别打了", "reply": "停手了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血88 弹2] 赶紧回房顶上去呗", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "[血91 弹5] 聚到楼梯口来", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "赶紧退回高台那边呗", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "[血20 弹20] 走撤离点绕过去", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "路口后边蹲好别动", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "[血75 弹10] 大家到楼梯头聚", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "[血50 弹0] 都回墙后集合", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "从开阔地绕上去", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "快点冲过那个路口呗", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "都聚到隧道来", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "[血42 弹0] 快点路口蹲着别动啊", "reply": "守着这", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "[血9 弹0] 跟我上高台去", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "你拿狙击枪来啊呀", "reply": "换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血22 弹30] 都隧道里几个呢", "reply": "后边两个，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离近"]}
+{"user": "都上步枪来呀呢", "reply": "用上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "先退到广场躲躲", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "门口蹲着别出来", "reply": "原地不动", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "先切成狙击枪啦啊快", "reply": "给你换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血10 弹20] 从箱子绕下来", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "先冲锋枪拿出来啊", "reply": "换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "给我狙击枪呢", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "顶上去别停下先", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "赶紧别再开枪了呗", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "都回到桥来", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "[血35 弹20] 大伙切个冲锋枪呀啦", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "给我拿冲锋枪来啊", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "别分散都过来", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "冲到开阔地后面", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "从墙后绕上去", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "快点绕到开阔地边上啊", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "快点后边还有人呀嘛", "reply": "多个在后，中", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离中"]}
+{"user": "[血42 弹25] 冲过那片开阔地", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "往洞口退呀", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "快退到房顶", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "门口先趴着", "reply": "守着", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "[血7 弹20] 一路往东推呗", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "走低地绕过去", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "顶到楼梯中间", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "赶紧切到冲锋枪来呗", "reply": "换成冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "大伙过来站我旁边啦", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "快点从旁边悄悄过去吧", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "近处有人呀", "reply": "左面多个，挺近", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量多", "距离近"]}
+{"user": "[血42 弹3] 撤到门口集合呀", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "快回门口来", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "别射击了啊", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血20 弹20] 一口气冲过去", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "都一路往前推呗嘛", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "[血5 弹30] 从墙后绕过去", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "先退到桥躲躲", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "往西北走别磨蹭", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "他们几个人呢先", "reply": "西北边一个，中", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量一", "距离中"]}
+{"user": "都到通道里来先", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "一路往后推呗", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "冲过那个撤离点", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "[血75 弹5] 都给我冲锋枪呢嘛", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血75 弹15] 快往东北退啊", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "先哪边有人啊呀", "reply": "左角三个，中", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量三", "距离中"]}
+{"user": "一起大伙靠拢一点啦", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "[血5 弹2] 赶紧这儿守着别动啊呢", "reply": "原地不动", "intent": "HOLD", "slots": []}
+{"user": "大伙切个步枪呀吧", "reply": "换成步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "一起冲进隧道里头", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "通道里有人啊", "reply": "三个，东边，近", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量三", "距离近"]}
+{"user": "赶紧都往门口挤一挤呗", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "[血88 弹15] 你对面还有几个啊", "reply": "西北边有三个，远", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量三", "距离远"]}
+{"user": "[血9 弹10] 赶紧补给点蹲着别动", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "赶紧聚到箱子这边", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "快点撤回墙后缓缓呀", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血30 弹8] 出生点那边几个呀先", "reply": "一个在西南，中", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量一", "距离中"]}
+{"user": "[血15 弹0] 往出生点中间聚", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "大伙上狙击枪呀呀", "reply": "换成狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "快点先退到桥那边吧", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "楼梯口蹲着别动", "reply": "守着", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "[血5 弹3] 给我冲到低地那边呗", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "换成手枪吧先", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "快点冲到低地那边", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "[血7 弹8] 房顶上有人没", "reply": "东北边有一个，近", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量一", "距离近"]}
+{"user": "[血12 弹0] 给我把枪放下别打呀", "reply": "收了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "给我跟我往前推呀", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "你都往房顶靠拢啦", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "大伙别刚了先退退吧", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "从开阔地底下绕过去", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "冲到撤离点上去", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "往我这边靠拢先", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "[血22 弹2] 一起绕后偷他呀呀", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "跟我冲洞口去", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "快点顶到墙后", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "给我都往拐角靠一靠嘛", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "一起换个狙击枪呗啊快", "reply": "换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血50 弹0] 都回路口集合", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "直接冲进补给点", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "房顶别上来了", "reply": "我守着", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "出生点里别出来", "reply": "守着这", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "从撤离点绕到后面", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "[血60 弹0] 一起门口站着几个呀呀", "reply": "南边有一个，中", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量一", "距离中"]}
+{"user": "[血35 弹10] 绕到房顶打他", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "[血88 弹5] 都别打了我求你呢", "reply": "收枪", "intent": "CEASE_FIRE", "slots": []}
+{"user": "赶紧桥下有人蹲着呀啊快", "reply": "东北边多个，远", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量多", "距离远"]}
+{"user": "[血60 弹8] 给我快点顶到门口", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "旁边有人没", "reply": "后边一个，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量一", "距离远"]}
+{"user": "[血75 弹8] 从桥绕过去", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "别开枪先停手", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "一起别上了快回来啊", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "先从通道口摸过去", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "[血22 弹10] 先往前压别落单啊", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "大伙哪边有人啊", "reply": "西北那边两个，中", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量两", "距离中"]}
+{"user": "你哪边有人啊啊", "reply": "东边两个，远", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量两", "距离远"]}
+{"user": "撤回墙东北缓缓", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "都他们离得多远呀", "reply": "东边三个，近", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量三", "距离近"]}
+{"user": "往东北压一压呗", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "高台蹲着别走", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点高台"]}
+{"user": "停火别打了呀", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "赶紧都回出生点集合吧", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "别停继续往南", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "[血7 弹0] 给我过来站我旁边啊", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "[血35 弹3] 压到墙东北头去", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "[血12 弹1] 退到高台边缘", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "先拐角那儿守着别动先", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "给我补给点还剩几个呢", "reply": "西南角三个，近", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量三", "距离近"]}
+{"user": "[血15 弹3] 都别跑太散回来先", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "从高台绕下来", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "用冲锋枪打吧", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血30 弹1] 你绕到房顶往下打吧", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "你还有多少没打呀嘛", "reply": "两个在后边，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离近"]}
+{"user": "拐角守着别乱跑", "reply": "原地不动", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "[血30 弹8] 大伙从桥绕到后面呗", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "绕后偷他呀", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "[血20 弹10] 给我换成手枪吧", "reply": "换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血28 弹3] 你切成冲锋枪啦", "reply": "给你换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "一起大家到桥头聚呢", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "[血28 弹25] 给我隧道里守着别动呀", "reply": "我守着", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "都切个冲锋枪呀呗", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "都拐角那儿守着别动啦", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "一起绕到后头偷一下先", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "快点切到冲锋枪来", "reply": "拿冲锋好了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "给我停火别打了呀", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "大伙进隧道集合先", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "绕到后头偷一下", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "大家回拐角", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "[血75 弹0] 聚到箱子这边", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "路口那边有人呀", "reply": "南那边一个，远", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量一", "距离远"]}
+{"user": "[血9 弹25] 赶紧换成手枪吧", "reply": "换成手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "大伙一起往左", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "赶紧退到隧道里面啦", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "[血25 弹25] 大伙从补给点绕过去", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "[血6 弹20] 先躲到出生点后", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "高台上别下来", "reply": "守着这", "intent": "HOLD", "slots": ["地点高台"]}
+{"user": "[血75 弹1] 快点先退一下等等呗", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "从补给点那边绕", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "都用步枪打啊先", "reply": "换成步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "大伙一起压到桥那啊快", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "给我换成冲锋枪吧嘛", "reply": "换成冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "快停火呀队友", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "快点都到通道里来", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "[血5 弹15] 从洞口边上绕", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "[血9 弹30] 都左边有人没呢", "reply": "左边有一个，远", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量一", "距离远"]}
+{"user": "先枪先停一停嘛", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "都换个手枪呗呗", "reply": "拿手枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "快点人数比我们多呀啦", "reply": "一个在西南，近", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量一", "距离近"]}
+{"user": "快点压到拐角那儿", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "大伙切到步枪来", "reply": "换成步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "一起洞口有没有人啊吧", "reply": "后那边三个，中", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离中"]}
+{"user": "[血42 弹5] 都到桥站着", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "快点切成手枪啦呀", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "都切个手枪呀", "reply": "换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血7 弹3] 顶到撤离点中间", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "大伙你先别打了呗呢", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "快点冲上补给点", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "先从补给点绕过去先", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "[血75 弹20] 冲到路口上去", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "躲到门口去呀", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "你墙后躲着几个呢啊快", "reply": "后边有一个，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量一", "距离远"]}
+{"user": "赶紧哪边有人啊呀", "reply": "多个在前边，远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量多", "距离远"]}
+{"user": "赶紧换成冲锋枪吧嘛", "reply": "拿冲锋好了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "停止开火呀", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "切个狙击枪呀啊快", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "切到手枪来", "reply": "换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "用手枪打吧", "reply": "给你换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "给我用冲锋枪打吧吧", "reply": "换成冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血91 弹1] 都离得远不远呢", "reply": "一个，前边，中", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量一", "距离中"]}
+{"user": "从拐角绕一下", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "给我大伙往我靠拢", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "楼梯蹲稳了别动", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "[血15 弹1] 撤到高台后再说", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "别打了我叫停", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "先撤离点蹲着别走呀", "reply": "不动", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "往东贴着墙走", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "大伙先退到低地躲躲嘛", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "[血10 弹3] 别停继续往东北", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "绕后偷一波呀", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "开阔地后蹲着别动", "reply": "守住了", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "[血6 弹0] 走撤离点头摸过去", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "停止射击吧", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "撤回墙北缓缓", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "[血8 弹20] 撤离点那儿守好", "reply": "原地待着", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "[血12 弹2] 一起通道里别出来呗", "reply": "守住了", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "快点停止射击吧", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "一起远处还有几个呢", "reply": "左角一个，远", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量一", "距离远"]}
+{"user": "[血15 弹10] 隧道里几个呢", "reply": "西北边一个，近", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量一", "距离近"]}
+{"user": "撤到墙西北去", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "一起先退一下等等呀", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "一起靠近点别拉开嘛", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "绕到箱子后头", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "[血10 弹10] 别跑太散回来", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "[血18 弹15] 给我给我狙击枪呢呀", "reply": "换上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "赶紧换个冲锋枪呗呀", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "先撤回来呗", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "赶紧都到房顶上来先", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "快点切个冲锋枪呀啦", "reply": "换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "你往回撤到桥下啊", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "你一起压到桥那", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "[血7 弹2] 一起往出生点跑呗吧", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "往房顶那边退", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "[血88 弹3] 停一下别开枪", "reply": "收了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血75 弹25] 先收枪停一下", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "桥守着别走", "reply": "我守着", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "冲到广场后面", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "从门口口摸过去", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "[血9 弹1] 你人数比我们多呀呀", "reply": "一个在前边，远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量一", "距离远"]}
+{"user": "狙击枪拿出来", "reply": "给你换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血35 弹1] 给我切成狙击枪啦呢", "reply": "用上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "一起直接压过去呗嘛", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "你拿冲锋枪来啊", "reply": "拿冲锋好了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "你快往后撤别回头", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "[血75 弹0] 往西走别停", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "压到拐角那儿", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "绕北偷他呀", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "给我切个冲锋枪呀吧", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "绕到墙西北打他", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "[血42 弹5] 切手枪来呀", "reply": "拿手枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "隧道别乱走", "reply": "待这了", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "别打了快东撤", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "赶紧哪边有人啊啊快", "reply": "三个在西，中", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量三", "距离中"]}
+{"user": "一起停火啊队友", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血30 弹8] 给我大伙往上冲啊嘛", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "[血9 弹15] 别正面走边上", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "房顶别探头啊", "reply": "守着这", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "[血15 弹3] 退回去补个血", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "[血7 弹2] 大家聚到路口", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "开阔地蹲着别动", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "楼梯别探头啊", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "快点顶到门口", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "[血20 弹10] 给我切成冲锋枪啦啊", "reply": "给你换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "一起回房顶上去呗先", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "快点走隧道那头绕过去呢", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "[血35 弹0] 绕到补给点那头", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "墙后守好呀", "reply": "我看着这", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "先先别开枪嘛先", "reply": "收枪", "intent": "CEASE_FIRE", "slots": []}
+{"user": "都集合了快点来", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "门口守着别动", "reply": "我待着", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "[血60 弹1] 先跟我上房顶去", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "给我换成步枪吧吧", "reply": "换成步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血7 弹15] 撤回高台缓缓", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "[血5 弹2] 赶紧绕到后头偷一下", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "[血50 弹25] 隧道上守着别动", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "冲到低地那边", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "从桥那边绕", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "你墙后有没有人呀呀", "reply": "后那边两个，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离近"]}
+{"user": "一起门口蹲稳了别动啊快", "reply": "不动", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "先撤到箱子那边", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "[血30 弹20] 大家到桥头聚", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "[血22 弹0] 给我大家回补给点呢", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "[血91 弹1] 大伙躲到拐角去呀", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "你他们离得多远呀啊快", "reply": "右角两个，近", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量两", "距离近"]}
+{"user": "撤到墙北去", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血22 弹15] 大伙一起往西北", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "一起拿狙击枪来啊", "reply": "换上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "往南走别停", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "赶紧箱子后守着呢啊", "reply": "守着这", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "大伙直接冲进通道吧", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "拿狙击枪来啊", "reply": "换成狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "冲进补给点里头", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "先跟我冲洞口去啊", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "[血15 弹30] 都到低地站着", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "过来抱个团呗", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "大伙往上顶呀", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "快点过来集合一下呗", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "[血15 弹10] 一起撤离点有人守啊", "reply": "后那边多个，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离远"]}
+{"user": "[血7 弹8] 一起给我步枪吧啊", "reply": "给你换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "走补给点绕到背后", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "[血75 弹25] 快点先撤回来呗先", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "蹲这儿别露头", "reply": "待这了", "intent": "HOLD", "slots": []}
+{"user": "都到补给点上来", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "[血7 弹8] 你换成狙击枪吧呗", "reply": "换上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "赶紧换个手枪呗嘛", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "给我路口那边有人呀", "reply": "东面三个，挺远", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量三", "距离远"]}
+{"user": "[血20 弹8] 都别打了快后撤啊快", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "先一口气冲过去嘛", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "[血42 弹25] 赶紧都到房顶上来啊快", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "门口守着别动啊快", "reply": "守住了", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "给我撤离点有人守啊嘛", "reply": "东南角多个，中", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量多", "距离中"]}
+{"user": "走桥绕到背后", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹10] 你大伙进隧道集合啊", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "赶紧隧道蹲着先别动呗", "reply": "我看着这", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "[血75 弹20] 大家回箱子", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "撤到箱子集合呀", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "先别分散都过来先", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "都冲到高台上去", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "往墙后跑呗", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "往回撤到补给点下", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血12 弹1] 都切成狙击枪啦啊", "reply": "换成狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "走门口绕过去", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "一起绕后偷他呀啊快", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "快点往洞口退呀啊", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "[血9 弹8] 都到房顶上来", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "快点都回出生点集合", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "回隧道上去呗", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "箱子后守着呢", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "[血9 弹8] 走箱子绕过去", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "走墙东南头摸过去", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "大伙往前贴着墙走啊快", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "别再射击了啊", "reply": "收了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "人多不多呀", "reply": "北角一个，近", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量一", "距离近"]}
+{"user": "大伙拿手枪来啊先", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "都冲到门口头去", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "你冲到低地那边", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "走低地那边摸", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "[血42 弹0] 赶紧冲到高台上去先", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "[血60 弹15] 给我用手枪打吧啊快", "reply": "给你换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "往西北压一压呗", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "[血30 弹10] 快点从旁边绕过去", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "[血9 弹25] 先他们离得多远呀", "reply": "东边一个，中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量一", "距离中"]}
+{"user": "[血10 弹20] 补给点口蹲着别动", "reply": "我待着", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "[血20 弹3] 大伙墙后别探头啊啦", "reply": "不动", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "你狙击枪拿出来先", "reply": "给你换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "大伙墙后待着别动啊快", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "[血15 弹1] 低地守着别走", "reply": "不动", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "你从楼梯绕上去啦", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "[血60 弹15] 快点上狙击枪呀啦", "reply": "换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "赶紧人多不多呀呀", "reply": "西南面三个，挺近", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量三", "距离近"]}
+{"user": "[血22 弹2] 高台上守着别动", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点高台"]}
+{"user": "给我往后撤一撤啦", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "快点快停手别打了呗", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血28 弹8] 你换成手枪吧", "reply": "换成手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "都压到补给点去呀", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "都先收枪停一下嘛", "reply": "收枪不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血35 弹8] 赶紧别打了我说啊快", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "往低地那边退", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "[血91 弹1] 冲过那个门口", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "大伙切冲锋枪呀嘛", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "你别停继续往前啊快", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "赶紧压过去别回头啊快", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "都别跑太散回来", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "快点绕到路口那头", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "先躲出生点面呢", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "[血91 弹3] 都换个冲锋枪呗啊快", "reply": "给你换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血15 弹1] 绕到路口那头", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "赶紧出生点那边几个呀呀", "reply": "多个，前边，远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量多", "距离远"]}
+{"user": "大伙房顶上有人没先", "reply": "东北面一个，挺远", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量一", "距离远"]}
+{"user": "往后贴着墙走", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "[血25 弹8] 你别顶了往回跑啊快", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "压到桥那儿", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "赶紧换个步枪呗", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "绕去他左边打", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "都到低地这边来", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "楼梯后蹲着别动", "reply": "守着这", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "通道口蹲着别动", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "[血60 弹15] 先隧道里几个呢先", "reply": "三个在南边，中", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量三", "距离中"]}
+{"user": "[血22 弹10] 低地别上来了", "reply": "待这了", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "冲锋枪拿出来", "reply": "拿冲锋好了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "大伙走箱子那边过呗", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "[血12 弹2] 你停手别开火啦啊", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "快回洞口来", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "一起走拐角贴墙过去啊快", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "[血5 弹10] 走墙后那边绕", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "先换个狙击枪呗", "reply": "换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "往回走别硬扛啊快", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "[血35 弹8] 退回楼梯口", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "过来抱个团呗啊快", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "撤离点守好呀", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "绕到他后面打", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "[血9 弹20] 大伙往我靠拢", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "[血91 弹20] 你拿步枪来啊呀", "reply": "用上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "走门口绕到背后", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "跟我往东推呀", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "[血10 弹8] 补给点那儿守好", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "大伙靠近点别拉开呢", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "快点给我步枪吧", "reply": "换上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "跟我往东南推呀", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "[血50 弹10] 快往后退啊", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "冲到楼梯上去", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "赶紧狙击枪拿出来", "reply": "换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "赶紧快回门口来吧", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "先停火再说", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血5 弹1] 一起停火停火啊嘛", "reply": "停手了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "给我拿狙击枪来啊呢", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血15 弹0] 大伙拿步枪来啊啊快", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "大伙进拐角集合", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "从墙后绕到后面", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "你房顶别乱动呀", "reply": "我不动", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "一起切成冲锋枪啦啊", "reply": "拿冲锋好了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血6 弹15] 从洞口那边绕啊快", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "赶紧切到狙击枪来嘛", "reply": "换上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血28 弹30] 你步枪拿出来吧", "reply": "换成步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血35 弹0] 快点隧道里几个呢", "reply": "两个，西北边，远", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量两", "距离远"]}
+{"user": "走房顶绕过去", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹0] 房顶别乱动", "reply": "我看着这", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "[血75 弹0] 都走拐角贴墙过去啊快", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "回通道上去呗", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "[血7 弹8] 走低地那边过", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "[血18 弹8] 你隧道里守着别动呢", "reply": "我不动", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "广场上人多呀", "reply": "西边多个，近", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量多", "距离近"]}
+{"user": "退回路口那边", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血10 弹15] 从桥口摸过去", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "给我都到门口站着先", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "[血7 弹1] 都拐角那边几个啊啊", "reply": "前面多个，挺远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量多", "距离远"]}
+{"user": "都桥那头有人啊先", "reply": "三个在东北，中", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量三", "距离中"]}
+{"user": "[血50 弹8] 箱子后边蹲好别动", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "[血50 弹2] 给我手枪呢", "reply": "拿手枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血30 弹8] 绕到广场边上", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "都通道口别进去吧", "reply": "不动", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "退回去喘口气先", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "隧道上别下来", "reply": "原地不动", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "[血10 弹25] 大伙冲过那片开阔地啊", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "你上步枪来呀先", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "拿冲锋枪来啊", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血30 弹8] 赶紧别扣了先停啊", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血18 弹5] 都都过来挨着我先", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "绕去他西南边打", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "路口守着别动", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "[血28 弹30] 给我走低地那边摸呀", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹0] 快点拐角那儿守着别动", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "顶上去别停下", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "[血88 弹20] 把枪收起来别打", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血7 弹20] 先就待这儿别动呀", "reply": "守着", "intent": "HOLD", "slots": []}
+{"user": "桥下有人蹲着呀", "reply": "西北那边两个，中", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量两", "距离中"]}
+{"user": "一起退回去补个血啊快", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "[血25 弹15] 拐角上别乱跑", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "上步枪来呀先", "reply": "用上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "绕去他后边打", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "先从隧道绕到后面嘛", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "先先撤回出生点吧", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "快往东南退啊", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "[血10 弹25] 先退到低地躲躲", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "先别刚了先退退呢", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "[血15 弹3] 撤到路口西南再说", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "后边还有人呀", "reply": "两个，后边，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离近"]}
+{"user": "[血12 弹0] 通道口别进去", "reply": "原地待着", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "都往拐角靠一靠", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "[血30 弹2] 快点把枪收起来别打", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血8 弹25] 先补给点蹲着别动先", "reply": "我不动", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "都绕到拐角打他呀吧", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "往西南贴着墙走", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "[血15 弹1] 你换个冲锋枪呗啊快", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "都回低地头聚", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "给我跟我冲洞口去啊快", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "都大家聚到路口呢", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "大伙跟我上房顶去", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "都路口那边有人呀", "reply": "左边三个，近", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量三", "距离近"]}
+{"user": "给我给我手枪呢", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "赶紧别冲了先退回来啦", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "[血91 弹20] 拐角守着别动", "reply": "不动", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "给我别正面上去绕一下吧", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "都跟我往前推呀啊", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "[血7 弹8] 先往我这边靠拢嘛", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "给我墙后别探头啊呀", "reply": "我看着这", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "赶紧切成手枪啦呗", "reply": "换成手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血42 弹0] 大伙先躲墙后面呢啊", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "你离得远不远呢先", "reply": "三个在北边，中", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量三", "距离中"]}
+{"user": "绕到桥那头", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "都冲到撤离点头去", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "快点别开枪了好不好啊快", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血42 弹25] 先收枪别打了啦", "reply": "停手了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "路口守着别走", "reply": "待这了", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "别开枪了好不好", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "都给我狙击枪呢啊快", "reply": "用上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "赶紧桥那头有人啊啊", "reply": "两个在左边，近", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量两", "距离近"]}
+{"user": "大伙都过来挨着我吧", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "一起快停火呀队友先", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "你绕到墙后打他吧", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "你先躲到箱子后啦", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "从旁边摸过去呗啊快", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "[血88 弹1] 快点大伙往低地聚啊", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "[血5 弹1] 都别打了我求你啊快", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "都往西北涌一涌", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "一起都往我这边来呀", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "[血7 弹1] 都离这儿远不远啊嘛", "reply": "北边两个，远", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量两", "距离远"]}
+{"user": "别扣扳机了呀", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "赶紧楼梯口有人呀啊快", "reply": "北角多个，远", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量多", "距离远"]}
+{"user": "往东北慢慢压", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "补给点还剩几个呢", "reply": "北边有多个，中", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量多", "距离中"]}
+{"user": "路口蹲稳了别动", "reply": "不动", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "走低地那边绕", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "快点低地那儿守好啊快", "reply": "我待着", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "别打了快后撤", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "快点低地那边几个呀", "reply": "东那边两个，中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量两", "距离中"]}
+{"user": "大伙原地蹲着别起来啊快", "reply": "我不动", "intent": "HOLD", "slots": []}
+{"user": "快点拿冲锋枪来啊啊", "reply": "换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "快点先躲到箱子后", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "房顶待着别动", "reply": "守着", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "快点先停火再说呀", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血50 弹10] 快点撤到路口后再说啊", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "赶紧开阔地有人没啊", "reply": "三个在左，近", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量三", "距离近"]}
+{"user": "你撤离点有人守啊嘛", "reply": "东南那边一个，近", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量一", "距离近"]}
+{"user": "先从桥绕到后面啊快", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "你用步枪打啊", "reply": "换上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "低地边守着呗", "reply": "我守着", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "[血88 弹1] 跟我压到洞口", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "[血25 弹10] 你门口站着几个呀呢", "reply": "南那边三个，中", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量三", "距离中"]}
+{"user": "都到墙后来", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "[血15 弹8] 桥蹲着别走", "reply": "守着", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "大伙往上冲啊", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "快点还有多少没打呀", "reply": "东那边两个，中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量两", "距离中"]}
+{"user": "快点切成狙击枪啦呗", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血22 弹3] 出生点里守着别动", "reply": "不动", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "你切到冲锋枪来啊快", "reply": "换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "先撤离点守好呀吧", "reply": "守着这", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "墙后别上来了", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "[血50 弹30] 压过去别回头", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "你别追了往回撤嘛", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "房顶上守着别走", "reply": "不动", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "赶紧箱子后边蹲好别动吧", "reply": "我守着", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "从开阔地那边绕", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "通道上别下来", "reply": "我看着这", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "往回走别硬扛", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "先躲到撤离点后", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "从通道口摸过去", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "[血15 弹30] 原地蹲着别起来", "reply": "我蹲着", "intent": "HOLD", "slots": []}
+{"user": "[血50 弹5] 都人多不多呀嘛", "reply": "三个在左，中", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量三", "距离中"]}
+{"user": "一起压到广场那", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "绕到通道那头", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "都切个步枪呀啦", "reply": "换上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血9 弹15] 先切成步枪啦啊", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血5 弹15] 先大伙往上顶呀先", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "从高台绕到后面", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "[血25 弹1] 一起冲过那个路口", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "快回路口来", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "你敌人大概多远呢", "reply": "南角两个，远", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量两", "距离远"]}
+{"user": "冲锋枪拿出来先", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "别停继续往西北", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "赶紧拐角那边几个啊吧", "reply": "三个，右边，远", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量三", "距离远"]}
+{"user": "墙后躲着几个呢", "reply": "后角两个，中", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离中"]}
+{"user": "过来站我旁边", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "大伙洞口有没有人啊啦", "reply": "东北角多个，中", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量多", "距离中"]}
+{"user": "[血60 弹0] 都撤到箱子那边呗", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "撤到出生点去", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "你换成步枪吧", "reply": "换上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "大伙别射击了啊呀", "reply": "收枪不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血75 弹2] 退回箱子口", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "[血8 弹25] 补给点蹲着先别动", "reply": "我待着", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "[血75 弹1] 赶紧给我冲锋枪呢呗", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血42 弹0] 一起切冲锋枪呀啊", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "赶紧顶上去别停下", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "从撤离点那边绕", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "快点退到开阔地边缘", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "都到隧道上来", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "拐角里别出来", "reply": "不动", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "快点切手枪来呀呢", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "先手枪拿出来先", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "快点过来站我旁边啦", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "通道蹲着别动", "reply": "原地待着", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "通道蹲着别出来", "reply": "守住了", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "[血20 弹30] 聚到拐角口来", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "[血30 弹15] 一起近处有人呀吧", "reply": "北边有一个，中", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量一", "距离中"]}
+{"user": "一起从隧道绕到后面", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "[血8 弹10] 都停火别打了呀", "reply": "收枪不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "一起别再开枪了呗嘛", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "箱子守着别乱跑", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "赶紧敌人大概多远呢啊", "reply": "一个在东边，中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量一", "距离中"]}
+{"user": "[血75 弹20] 都都到门口站着呗", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "先还有多少没打呀", "reply": "两个在东北，远", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量两", "距离远"]}
+{"user": "都都回墙后头聚呢", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "从补给点绕下来", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "先躲到箱子后", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "在这守着呗", "reply": "守住了", "intent": "HOLD", "slots": []}
+{"user": "你大伙一起往前啊", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "[血91 弹25] 一起往前压一压呗", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "出生点守着呀", "reply": "我不动", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "你先上去再说呗吧", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "都往西南涌一涌", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "[血5 弹15] 大伙别冲了先退回来呀", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "快往右撤别回头", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "给我前面有几个啊呀", "reply": "前角多个，远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量多", "距离远"]}
+{"user": "[血35 弹20] 快往南退啊", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "先躲墙后面呢", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "赶紧顶到广场中间呀", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "你左边有人没呀", "reply": "三个，左边，远", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量三", "距离远"]}
+{"user": "赶紧快往后撤别回头先", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "快点换个冲锋枪呗呢", "reply": "换上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "集合了快点来", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "大伙手枪拿出来啊", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血6 弹3] 先都到撤离点来啊快", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "切个狙击枪呀先", "reply": "换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "赶紧都过来集合呗", "reply": "来了", "intent": "REGROUP", "slots": []}
+{"user": "大伙压到补给点去", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "[血18 弹10] 压到房顶头去", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "走拐角绕过去", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "赶紧别往前走了啊", "reply": "我待着", "intent": "HOLD", "slots": []}
+{"user": "给我别犹豫直接冲呢", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "[血7 弹15] 大伙拐角那边几个啊", "reply": "南那边多个，远", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量多", "距离远"]}
+{"user": "赶紧大家聚到路口嘛", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "[血60 弹8] 先从旁边摸过去呗啊快", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "都回撤离点头聚", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "[血35 弹15] 一起切到手枪来先", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "大伙进门口集合", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "往高台中间聚", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "大伙别硬冲走侧面啊快", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "[血91 弹30] 赶紧撤到门口集合呀呢", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血12 弹30] 冲进房顶里头", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "[血12 弹20] 大伙低地那边几个呀啊快", "reply": "两个，西边，近", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量两", "距离近"]}
+{"user": "给我广场上人多呀啊", "reply": "东北角两个，近", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量两", "距离近"]}
+{"user": "走桥那头绕过去", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "大伙靠拢一点", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "快点走拐角贴墙过去呀", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "先切冲锋枪呀", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血8 弹30] 走高台贴墙过去", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "切到步枪来", "reply": "换上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "你旁边有人没嘛", "reply": "西北角两个，近", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量两", "距离近"]}
+{"user": "绕前偷一波呀", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "一起开阔地有人没", "reply": "南那边一个，远", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量一", "距离远"]}
+{"user": "过来一起蹲着", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "都聚到广场来", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "[血91 弹2] 先箱子后面几个呢吧", "reply": "后面一个，挺近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量一", "距离近"]}
+{"user": "[血9 弹25] 大伙先躲到箱子后啊", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "赶紧高台上别下来啊快", "reply": "原地待着", "intent": "HOLD", "slots": ["地点高台"]}
+{"user": "[血15 弹25] 先都回墙后头聚呀", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "[血30 弹1] 撤回箱子缓缓", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "冲过那片出生点", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "绕到他东北面打", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "往广场那边退", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "[血10 弹10] 出生点守好呀", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "大伙快往后退啊啊快", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "都往低地靠一靠", "reply": "来了", "intent": "REGROUP", "slots": []}
+{"user": "先路口蹲着别动啊", "reply": "我不动", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "出生点上守着别动", "reply": "守着", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "[血42 弹20] 先走门口那边绕先", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "过来集合一下", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "你都回墙后集合吧", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "赶紧绕去他后边打嘛", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "退到箱子里面", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "[血88 弹10] 出生点蹲着先别动", "reply": "原地待着", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "一起退回高台那边", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "[血75 弹5] 赶紧房顶上守着别动吧", "reply": "我守着", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "快点撤到门口集合呀啊", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "[血35 弹2] 快停手别打了", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "给我切手枪来呀吧", "reply": "拿手枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血60 弹3] 大伙绕到他侧边打呀", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "赶紧楼梯口有人呀呢", "reply": "多个，东北边，近", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量多", "距离近"]}
+{"user": "大伙快回门口来啦", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "[血28 弹3] 先墙后有没有人呀呗", "reply": "三个在后，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离近"]}
+{"user": "出生点守着别动", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "开阔地先趴着", "reply": "我不动", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "[血75 弹2] 洞口有没有人啊", "reply": "北边多个，近", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量多", "距离近"]}
+{"user": "赶紧补给点别乱动呢", "reply": "不动", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "[血30 弹10] 你别顶了往回跑啊", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "换成狙击枪吧", "reply": "换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血35 弹10] 压到高台去", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "你顶上去别停下嘛", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "从出生点绕到后面", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "快点都过来集合呗先", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "[血7 弹5] 给我拿手枪来啊", "reply": "换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "走楼梯那边过", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "[血91 弹2] 都门口站着几个呀啊", "reply": "两个，右边，远", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量两", "距离远"]}
+{"user": "[血30 弹20] 快点补给点还剩几个呢呢", "reply": "东南边有一个，中", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量一", "距离中"]}
+{"user": "都聚到洞口来", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "大伙出生点别乱走啊快", "reply": "守住了", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "别躲了往上冲", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "回桥上去呗", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "都往门口挤一挤", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "退到开阔地边缘", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "压到墙后那儿", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "[血8 弹1] 你敌人大概多远呢先", "reply": "两个在西，近", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量两", "距离近"]}
+{"user": "先前面大概几人啊啊快", "reply": "三个，前边，近", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量三", "距离近"]}
+{"user": "一起集合啦都过来呢", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "大伙退到开阔地边缘", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "都快往后撤别回头啦", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "走撤离点那头绕过去", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "[血75 弹2] 大伙高台上有几个呢啊快", "reply": "三个在西南边，近", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量三", "距离近"]}
+{"user": "对面剩几个啊", "reply": "左那边两个，近", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量两", "距离近"]}
+{"user": "大家聚到洞口", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "先先停一停别打", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "你别打了先停一下呢", "reply": "收枪", "intent": "CEASE_FIRE", "slots": []}
+{"user": "赶紧用冲锋枪打吧呢", "reply": "换成冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血5 弹2] 退回高台那边", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "先撤回出生点", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "大伙撤离点蹲着别走", "reply": "我不动", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "赶紧收手别打啦先", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "你切成狙击枪啦啊", "reply": "给你换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "赶紧高台上别下来", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点高台"]}
+{"user": "[血8 弹15] 楼梯口有人呀", "reply": "多个在东南边，近", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量多", "距离近"]}
+{"user": "大伙切个冲锋枪呀先", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "先退到低地再说呢", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "[血7 弹10] 大家到拐角头聚", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "[血7 弹30] 给我后边还有人呀", "reply": "后边有三个，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离近"]}
+{"user": "都切到狙击枪来先", "reply": "换上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血30 弹1] 赶紧先撤回来呗吧", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "快点退回去喘口气先", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "都回到拐角来", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "隧道别乱动", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "给我近处有人呀", "reply": "右边有两个，中", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量两", "距离中"]}
+{"user": "[血22 弹8] 先拿冲锋枪来啊啦", "reply": "换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血88 弹2] 压到洞口去", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "你门口站着几个呀啊快", "reply": "右角一个，近", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量一", "距离近"]}
+{"user": "都撤离点守好呀啊", "reply": "我守着", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "停下别开枪了", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "一起墙后躲着几个呢啊", "reply": "一个，后边，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量一", "距离远"]}
+{"user": "[血5 弹0] 你快别打了呢啊", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "跟我压到低地", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "往补给点跑呗", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "聚到楼梯这边", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "大伙别打了我求你啊", "reply": "停手了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血9 弹2] 先都过来集合呗先", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "[血42 弹5] 都到出生点站着", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "从桥绕到后面", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "[血60 弹3] 洞口蹲着别出来", "reply": "原地待着", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "一起聚到楼梯口来吧", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "[血5 弹0] 都别再开枪了呗啊", "reply": "收了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血91 弹8] 房顶蹲着别动啊", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "[血22 弹20] 一起别再射击了啊啊快", "reply": "停手了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血18 弹2] 箱子那头蹲着别动", "reply": "守着", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "先拿步枪来啊", "reply": "换成步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "一起别跑太散回来嘛", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "[血25 弹8] 给我桥下有人蹲着呀啊", "reply": "后面三个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离中"]}
+{"user": "快点切到步枪来啊", "reply": "换成步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "大伙补给点还剩几个呢吧", "reply": "南角一个，近", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量一", "距离近"]}
+{"user": "大伙换成狙击枪吧啊", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "一起切个手枪呀呀", "reply": "给你换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "一起换成冲锋枪吧呀", "reply": "给你换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "他们几个人呢", "reply": "西面多个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量多", "距离中"]}
+{"user": "先退到高台躲躲", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "赶紧门口守着别动吧", "reply": "我守着", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "[血91 弹10] 给我补给点蹲着别动呗", "reply": "守着这", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "[血7 弹3] 切个狙击枪呀", "reply": "用上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血10 弹2] 赶紧大伙靠拢一点呀", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "快回房顶来", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "离得远不远呢", "reply": "后角三个，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离远"]}
+{"user": "大伙冲锋枪拿出来", "reply": "换成冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "都先别打了呀啊快", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "右边有几个呢", "reply": "两个在右，远", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量两", "距离远"]}
+{"user": "[血35 弹10] 赶紧先别开火啦呢", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "别追了往回撤", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "你走墙后头摸过去", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "都冲到墙后头去", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "赶紧往出生点跑呗", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "[血5 弹25] 一起开阔地先趴着", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "你退回去补个血", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "给我他们还在高台呀吧", "reply": "北边有多个，远", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量多", "距离远"]}
+{"user": "[血75 弹8] 快点冲上楼梯", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "你高台上有几个呢啊", "reply": "一个在西边，中", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量一", "距离中"]}
+{"user": "先换个手枪呗嘛", "reply": "换成手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "一起拐角后蹲着别动啊快", "reply": "守着", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "先他们还在高台呀啊", "reply": "东南边一个，远", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量一", "距离远"]}
+{"user": "快点往后走别停啦", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "远处还有几个呢先", "reply": "两个在前边，远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量两", "距离远"]}
+{"user": "先躲桥面呢", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "撤到通道去", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "一起往广场那边退先", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "你桥下有人蹲着呀先", "reply": "左边有多个，中", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量多", "距离中"]}
+{"user": "一起别开枪了好不好呗", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血88 弹2] 箱子蹲着先别动", "reply": "守着这", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "赶紧压到墙后头去啊快", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "先绕后面打他呗呀", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹8] 从广场绕到后面", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "躲到房顶去呀", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "快点往广场那边退啊快", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "大伙往门口聚", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "一起都给我压上去呢", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "一起都回墙后集合啊", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "都绕到房顶往下打", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "大伙广场上别乱跑吧", "reply": "不动", "intent": "HOLD", "slots": ["地点广场"]}
+{"user": "[血75 弹3] 一起别打了快后撤先", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "先大伙往上顶呀呗", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "撤离点口别进去", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "大伙右边有几个呢吧", "reply": "多个，右边，远", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量多", "距离远"]}
+{"user": "一起换个步枪呗啦", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "赶紧绕到开阔地边上嘛", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "先撤回补给点", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "撤到补给点去", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "离这儿远不远啊啊快", "reply": "多个在西南，近", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量多", "距离近"]}
+{"user": "[血35 弹1] 撤离点后蹲着别动", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "赶紧冲过那个路口啊", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "快点用手枪打吧呢", "reply": "换成手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "换成手枪吧", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "一起压到墙后那", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "[血9 弹15] 快点撤到路口后再说啊快", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "给我都往我这边来呗", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "[血91 弹15] 快点先撤回来呗", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "大伙切个手枪呀嘛", "reply": "拿手枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "快点撤到墙后去", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "都到路口来吧", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "退到通道里面", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "快点走楼梯绕到背后啦", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "给我狙击枪拿出来呢", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血9 弹0] 通道里别出来", "reply": "不动", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "开阔地蹲稳了别动", "reply": "原地待着", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "[血42 弹20] 都回广场集合", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "别打了听见没", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "一起用冲锋枪打吧吧", "reply": "换成冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血12 弹5] 赶紧先上去再说呗先", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "赶紧路口那边有人呀呢", "reply": "后边有两个，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离近"]}
+{"user": "[血60 弹20] 给我退回去喘口气先啊", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "[血6 弹15] 低地那边几个呀", "reply": "东角三个，远", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量三", "距离远"]}
+{"user": "[血25 弹1] 给我都冲到桥头去嘛", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "你顶到广场中间先", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "从开阔地口摸过去", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "先往前慢慢压啦", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "[血7 弹30] 广场后守着呢", "reply": "我守着", "intent": "HOLD", "slots": ["地点广场"]}
+{"user": "从撤离点绕上去", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "绕到补给点打他", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "从隧道绕一下", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "给我换个狙击枪呗呀", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "快点从高台绕下来呢", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "大伙就待这儿别动", "reply": "我守着", "intent": "HOLD", "slots": []}
+{"user": "[血50 弹1] 绕到西北头打他呢", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "一起都聚到洞口来先", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "压到墙后头去", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "[血35 弹20] 快点切个步枪呀呀", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "都到隧道来", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "[血15 弹15] 绕西偷他呀", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "给我过来靠在一起嘛", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "大伙退回去喘口气先", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "都出生点别乱走啊", "reply": "原地待着", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "[血42 弹1] 一起别再射击了啊呢", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "人数比我们多呀", "reply": "左那边一个，中", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量一", "距离中"]}
+{"user": "都到开阔地这边来", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "都过来集合呗", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "[血30 弹2] 都回墙后头聚", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "出生点那边几个呀", "reply": "左面一个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量一", "距离中"]}
+{"user": "[血91 弹8] 你集合了快点来呀", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "往回撤到楼梯下", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "退到门口边缘", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "赶紧走低地绕过去啊快", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "[血42 弹20] 大伙往低地聚", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "压到拐角头去", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "[血22 弹0] 给我聚到箱子这边啦", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "[血50 弹10] 一路往北推呗", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "[血30 弹2] 都停火啊队友啊", "reply": "停住了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "绕到箱子东北头", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "都到出生点里来", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "压过去别回头先", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "赶紧先收枪停一下啦", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "撤到通道那边", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "绕到东北头打他呢", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "[血75 弹8] 大伙别往前走了啊呗", "reply": "我蹲着", "intent": "HOLD", "slots": []}
+{"user": "先墙后待着别动", "reply": "我不动", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "[血30 弹25] 快点冲上开阔地", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "赶紧给我狙击枪呢", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "赶紧切到步枪来嘛", "reply": "给你换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "都停停停别开枪呀", "reply": "收了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "给我步枪吧", "reply": "给你换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "墙后先趴着", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "赶紧通道里有人啊", "reply": "北那边两个，远", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量两", "距离远"]}
+{"user": "快点步枪拿出来啊快", "reply": "换上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "给我墙后躲着几个呢吧", "reply": "后角三个，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离近"]}
+{"user": "[血60 弹15] 往前压别落单", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "绕到隧道后头", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "绕到东南头偷一下", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "大伙枪先停一停", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "箱子待着别动", "reply": "原地待着", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "撤离点别乱动", "reply": "守住了", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "大伙还有多少没打呀嘛", "reply": "东南边有三个，远", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量三", "距离远"]}
+{"user": "从洞口绕过去", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "从隧道绕到东南面", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "[血35 弹8] 开阔地守着别乱跑", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "给我从高台绕下来嘛", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "[血22 弹8] 切成手枪啦", "reply": "换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "先切手枪来呀呗", "reply": "换成手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "开阔地上守着别动", "reply": "我看着这", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "[血7 弹2] 都到撤离点上来", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "先别犹豫直接冲嘛", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "都用狙击枪打吧呀", "reply": "用上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血35 弹0] 聚到门口这边", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "先躲到箱子前", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "跟我上房顶去", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "一起切到狙击枪来", "reply": "换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血6 弹10] 给我收枪别开火了", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血8 弹3] 都到箱子来", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "门口蹲稳了别动", "reply": "守着这", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "赶紧把枪放下别打先", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "房顶上别乱跑", "reply": "守着", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "[血20 弹5] 切成步枪啦啊快", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "快点路口守着别走啊", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "一起大伙一起往前呢", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "补给点待着别动", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "你墙后别探头啊先", "reply": "不动", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "[血9 弹8] 撤到箱子那边", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "都离这儿远不远啊先", "reply": "多个在东北，近", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量多", "距离近"]}
+{"user": "一起都到通道里来啊", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "往回撤到桥下", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "[血60 弹5] 往我这边靠拢", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "[血50 弹20] 给我集合了快点来", "reply": "来了", "intent": "REGROUP", "slots": []}
+{"user": "快点停火停火啊先", "reply": "收枪", "intent": "CEASE_FIRE", "slots": []}
+{"user": "躲到拐角去呀", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "别刚了先退退", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "赶紧切成步枪啦呀", "reply": "用上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "赶紧都到桥这边来吧", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "赶紧撤离点有人守啊呗", "reply": "东角两个，近", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量两", "距离近"]}
+{"user": "都到洞口里来", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "冲到补给点后面", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "大伙大伙往我靠拢啦", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "往门口中间聚", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "快点离这儿远不远啊", "reply": "三个，南边，中", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量三", "距离中"]}
+{"user": "[血12 弹1] 洞口守着呀", "reply": "守着这", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "撤到撤离点那边", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "压到低地头去", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "[血22 弹30] 补给点蹲着别动啊", "reply": "守着这", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "撤回墙后里头", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "往洞口中间聚", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "赶紧在这守着呗啊", "reply": "守着这", "intent": "HOLD", "slots": []}
+{"user": "都上步枪来呀啊快", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "往开阔地退呀", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "赶紧补给点还剩几个呢嘛", "reply": "一个，后边，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量一", "距离远"]}
+{"user": "都都到房顶上来呢", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "都到开阔地来", "reply": "来了", "intent": "REGROUP", "slots": []}
+{"user": "[血25 弹15] 都都聚到洞口来吧", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "一起冲到箱子后面先", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "跟我压到通道", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "低地守着呀", "reply": "守住了", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "[血60 弹2] 往东压一压呗", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "大伙切到冲锋枪来呗", "reply": "换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "退到隧道再说", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "跟我冲出生点去", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "桥后边蹲好别动", "reply": "原地待着", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "[血9 弹2] 一起切手枪来呀", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "先右边有几个呢呗", "reply": "右边三个，近", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量三", "距离近"]}
+{"user": "一起楼梯口有人呀", "reply": "三个，后边，中", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离中"]}
+{"user": "都从出生点那边绕吧", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "[血42 弹2] 给我从旁边摸过去呗啊快", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "一起切个狙击枪呀", "reply": "换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血25 弹1] 先别开枪嘛", "reply": "收枪不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "往西走别磨蹭", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "切个步枪呀啊快", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "从洞口绕一下", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "都往楼梯靠拢", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "[血22 弹25] 都到隧道里来", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "把枪放下别打", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血18 弹8] 换个狙击枪呗", "reply": "换成狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "先别打了快停枪呗", "reply": "收枪不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血20 弹8] 你切到手枪来啊快", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "撤到路口集合呀", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "[血7 弹30] 赶紧聚一下再走呗啊", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "路口那儿守着别动", "reply": "守着这", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "绕到高台边上", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "你冲锋枪拿出来", "reply": "拿冲锋好了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血7 弹5] 大伙收手别打啦啦", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "往前慢慢压", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "快退到开阔地", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "大家到路口头聚", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "撤到开阔地后再说", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "你绕后面打他呗啊", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹20] 快点旁边有人没呢", "reply": "东南角一个，远", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量一", "距离远"]}
+{"user": "绕到洞口往下打", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "都往箱子靠拢", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "你换成手枪吧啊快", "reply": "换成手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "绕到西头打他呢", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "切个手枪呀", "reply": "给你换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "冲到高台上去", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "给我洞口有没有人啊呀", "reply": "北角两个，远", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量两", "距离远"]}
+{"user": "先旁边有人没嘛", "reply": "三个在南边，近", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量三", "距离近"]}
+{"user": "都到楼梯来吧", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "[血35 弹8] 一路往前推呗", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "先从楼梯绕上去吧", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "一起拿狙击枪来啊先", "reply": "换上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血7 弹3] 大伙墙后躲着几个呢呀", "reply": "多个在后边，中", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离中"]}
+{"user": "大伙绕到后头打他呢", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "别打了我求你", "reply": "收了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血28 弹20] 一起还有多少没打呀呗", "reply": "三个在右边，近", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量三", "距离近"]}
+{"user": "赶紧绕到路口那头啊快", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "赶紧别躲了往上冲啦", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "往西北走别停", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "大伙停火别打了呀呗", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血20 弹5] 走楼梯绕到背西", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "[血9 弹30] 你出生点那边几个呀呢", "reply": "东那边多个，中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量多", "距离中"]}
+{"user": "先从旁边绕过去先", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "赶紧快退到撤离点嘛", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "绕到墙后打他", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "大伙拿冲锋枪来啊呀", "reply": "换成冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "先压到拐角那儿啊", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "[血6 弹20] 都到洞口来吧", "reply": "来了", "intent": "REGROUP", "slots": []}
+{"user": "别打了先停一下", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血25 弹30] 你直接冲进通道呀", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "快点他们几个人呢啦", "reply": "北边多个，远", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量多", "距离远"]}
+{"user": "先都往房顶靠拢啊", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "冲到拐角那边", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "给我先停火再说吧", "reply": "停火", "intent": "CEASE_FIRE", "slots": []}
+{"user": "快点住手别开枪嘛", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "快点冲进隧道里头", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "[血10 弹10] 都停下别开枪了", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血20 弹30] 大伙都聚到洞口来啊", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "退到撤离点再说", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "都换成手枪吧啦", "reply": "换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "给我切到步枪来啊快", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "快点对面剩几个啊啊", "reply": "前面多个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量多", "距离中"]}
+{"user": "冲过那片洞口", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "都广场边守着呗嘛", "reply": "守着", "intent": "HOLD", "slots": ["地点广场"]}
+{"user": "一起别正面上去绕一下", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "你他们还在高台呀啊", "reply": "西那边一个，中", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量一", "距离中"]}
+{"user": "先用狙击枪打吧呢", "reply": "换成狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血30 弹2] 你隧道里几个呢呀", "reply": "东南面三个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量三", "距离中"]}
+{"user": "[血10 弹0] 低地口别进去", "reply": "蹲这守着", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "从旁边悄悄过去", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "都冲到箱子后面", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "[血42 弹15] 先退一下等等先", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "[血75 弹30] 都撤到路口后再说呢", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "从通道底下绕过去", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹8] 从旁边摸过去呗", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "快点洞口守着别乱跑吧", "reply": "我看着这", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "[血18 弹15] 快点从洞口那边绕", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "上步枪来呀", "reply": "换成步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "都冲到桥头去", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "停火啊队友", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "都快撤别磨蹭啦呗", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "[血12 弹25] 往西慢慢压", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "先出生点那边几个呀先", "reply": "西角两个，远", "intent": "REPORT_ENEMY", "slots": ["方位西", "数量两", "距离远"]}
+{"user": "大伙楼梯上别下来", "reply": "原地待着", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "绕到他西面打", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "快点箱子后面几个呢嘛", "reply": "后那边三个，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离远"]}
+{"user": "给我哪边有人啊啦", "reply": "北面三个，挺远", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量三", "距离远"]}
+{"user": "撤到洞口集合呀", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "[血35 弹25] 走出生点那边绕", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "[血91 弹15] 隧道蹲着别动啊", "reply": "我看着这", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "[血9 弹5] 冲到箱子西面", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "从隧道绕到西面", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "通道上别乱跑", "reply": "原地不动", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "都大伙进隧道集合呀", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "拐角那儿守着别动", "reply": "我待着", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "[血50 弹25] 快点别上了快回来啦", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "大伙后边还有人呀", "reply": "两个在后，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离近"]}
+{"user": "快点别正面走边上吧", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "先退到墙后那边", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "先拐角后蹲着别动呀", "reply": "原地不动", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "给我绕后偷他呀先", "reply": "走侧边了", "intent": "FLANK", "slots": []}
+{"user": "赶紧别顶了往回跑嘛", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "大伙别开枪先停手先", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血60 弹25] 都墙后躲着几个呢", "reply": "两个在后，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离远"]}
+{"user": "[血8 弹10] 快点都回到门口来啊快", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "大伙撤回墙后缓缓", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血18 弹0] 给我退回去补个血呗", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "退回箱子那边", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "先隧道蹲着先别动先", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "一起压过去别回头吧", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "别扣了先停", "reply": "停火", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血60 弹1] 你敌人大概多远呢啊快", "reply": "后边有两个，中", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离中"]}
+{"user": "先退到门口那边", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "[血25 弹3] 绕到房顶往下打", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "广场上别下来", "reply": "待这了", "intent": "HOLD", "slots": ["地点广场"]}
+{"user": "大伙往高台聚", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "大伙都往前涌一涌", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "[血60 弹1] 先出生点守着呀吧", "reply": "守着", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "大伙进桥集合", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "[血6 弹1] 一起过来靠在一起呢", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "你给我狙击枪呢吧", "reply": "换上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "先别开枪先停手呀", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "对面剩几个啊啊快", "reply": "一个在东南边，中", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量一", "距离中"]}
+{"user": "[血75 弹1] 大伙远处还有几个呢啊快", "reply": "东北角多个，近", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量多", "距离近"]}
+{"user": "[血35 弹0] 给我开阔地有人没吧", "reply": "前面两个，挺近", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量两", "距离近"]}
+{"user": "[血8 弹2] 赶紧往回撤到桥下呢", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "大伙都回出生点集合呢", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "[血35 弹8] 快点都冲到桥头去呢", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "[血30 弹30] 冲进隧道里头", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "[血5 弹30] 开阔地有人没", "reply": "西南那边一个，中", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量一", "距离中"]}
+{"user": "[血50 弹8] 绕右偷他呀", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "大伙左边有人没", "reply": "三个在左，远", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量三", "距离远"]}
+{"user": "走门口贴墙过去", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "都绕到墙后打他啊快", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "门口守着别乱跑", "reply": "我守着", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "[血15 弹5] 绕到出生点打他", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "[血6 弹15] 快往东北撤别回头", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "都别扣扳机了呀啊", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "冲到路口那边", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "从楼梯绕上去", "reply": "绕过去了", "intent": "FLANK", "slots": []}
+{"user": "[血42 弹5] 别正面走边上先", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "[血7 弹10] 快点先别开火啦", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血35 弹10] 别犹豫直接冲", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "都回到低地来", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "都到出生点这边来", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "楼梯上别下来啊快", "reply": "不动", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "给我先撤回出生点", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "撤到高台那边", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "从出生点那边绕", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "给我先退到桥那边啦", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "[血25 弹10] 绕到他侧边打", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "[血10 弹20] 还有多少没打呀", "reply": "后面多个，挺近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离近"]}
+{"user": "赶紧上狙击枪呀嘛", "reply": "换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "上狙击枪呀", "reply": "换成狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "赶紧冲过那片开阔地", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "[血20 弹3] 都到门口来吧", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "顶到门口中间", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "[血22 弹15] 大伙先停火再说呗", "reply": "停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血88 弹3] 快退到拐角", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "[血75 弹15] 退到出生点里面", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血35 弹10] 一起通道里有人啊呢", "reply": "三个，西北边，中", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量三", "距离中"]}
+{"user": "先洞口有没有人啊先", "reply": "前边一个，中", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量一", "距离中"]}
+{"user": "从桥绕到东南面", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "[血50 弹0] 一起绕到房顶往下打先", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "快点路口蹲着别动啊啊快", "reply": "守着这", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "一路往前推呗先", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "顶到通道中间", "reply": "打进去了", "intent": "PUSH", "slots": []}
+{"user": "收枪别开火了", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血88 弹25] 赶紧往前走别磨蹭呢", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "都对面还有几个啊快", "reply": "北面一个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量一", "距离中"]}
+{"user": "绕到补给点往下打", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "一起给我冲锋枪呢呢", "reply": "换成冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "大伙用步枪打啊", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血88 弹5] 走撤离点那边过", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "出生点口蹲着别动", "reply": "我守着", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "[血88 弹5] 退回广场口", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "聚到箱子口来", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "一起集合了快点来吧", "reply": "我归队", "intent": "REGROUP", "slots": []}
+{"user": "快点别打了我说呢", "reply": "停手", "intent": "CEASE_FIRE", "slots": []}
+{"user": "赶紧跟我上房顶去啊", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "大伙都往我这边来", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "赶紧都到高台来吧啊", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "给我房顶上有人没啦", "reply": "右那边两个，远", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量两", "距离远"]}
+{"user": "[血6 弹20] 别往前走了啊", "reply": "守着", "intent": "HOLD", "slots": []}
+{"user": "桥别乱走", "reply": "我看着这", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "你别打了我说啊快", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血25 弹15] 大伙上狙击枪呀先", "reply": "用上狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "走楼梯绕过去", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "别打了我说", "reply": "停手了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "你退回高台那边", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血88 弹20] 先直接压过去呗啊快", "reply": "上了", "intent": "PUSH", "slots": []}
+{"user": "[血88 弹1] 都往洞口靠拢", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "开阔地蹲着别走", "reply": "不动", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "从路口绕到后面", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "大伙撤回通道里头啦", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "先通道里别出来啊", "reply": "守住了", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "一起用狙击枪打吧吧", "reply": "换成狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "一起压到桥那", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "大伙跟我冲洞口去呢", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "哪边有人啊", "reply": "南角多个，远", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量多", "距离远"]}
+{"user": "[血30 弹10] 都过来挨着我", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "[血9 弹25] 绕到广场后头", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "大伙开阔地先趴着嘛", "reply": "守住了", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "[血5 弹10] 先补给点别乱动", "reply": "守住了", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "墙后有没有人呀", "reply": "后角两个，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离远"]}
+{"user": "赶紧他们离得多远呀先", "reply": "北那边三个，中", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量三", "距离中"]}
+{"user": "先躲到箱子东北", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "[血22 弹0] 往门口那边退", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "[血75 弹2] 跟我冲撤离点去", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "离这儿远不远啊先", "reply": "东角三个，近", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量三", "距离近"]}
+{"user": "[血60 弹2] 先换成狙击枪吧", "reply": "换成狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "都回门口集合", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "[血10 弹30] 大伙往前压别落单呗", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "[血75 弹2] 一起人多不多呀呢", "reply": "东南角多个，近", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量多", "距离近"]}
+{"user": "你都往门口挤一挤啊快", "reply": "我打头", "intent": "PUSH", "slots": []}
+{"user": "一起箱子后面几个呢啦", "reply": "后角三个，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离近"]}
+{"user": "跟我冲路口去", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "给我用步枪打啊呢", "reply": "用上步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "一起广场上别乱跑先", "reply": "不动", "intent": "HOLD", "slots": ["地点广场"]}
+{"user": "[血30 弹8] 你你先别打了呗啊快", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "给我停一下别开枪先", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "大伙绕去他后边打", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "[血35 弹5] 都撤离点有人守啊呗", "reply": "多个在西北，中", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量多", "距离中"]}
+{"user": "你广场上人多呀吧", "reply": "东边一个，中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量一", "距离中"]}
+{"user": "大伙换成步枪吧呀", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "先你先别打了呗", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "聚到补给点口来", "reply": "来了", "intent": "REGROUP", "slots": []}
+{"user": "都别再射击了啊嘛", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "低地那儿守好", "reply": "原地待着", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "[血18 弹5] 你高台上别下来啊快", "reply": "守着", "intent": "HOLD", "slots": ["地点高台"]}
+{"user": "你洞口蹲着别出来", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "[血25 弹0] 给我快回门口来啊快", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "[血5 弹30] 箱子边守着呗", "reply": "我守着", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "[血35 弹8] 从高台那边绕", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "给我往洞口退呀啦", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "快点都到桥这边来呢", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "你他们离得多远呀", "reply": "南边有一个，远", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量一", "距离远"]}
+{"user": "先都冲到桥头去", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "[血75 弹8] 快点别分散都过来啊快", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "[血9 弹2] 快点换成冲锋枪吧啊", "reply": "拿冲锋好了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血50 弹15] 大伙把枪收起来别打", "reply": "不打了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "拿手枪来啊", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "一起压到补给点去呀", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "都回补给点集合", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "赶紧墙后躲着几个呢先", "reply": "后角两个，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量两", "距离近"]}
+{"user": "先别打了我叫停呀", "reply": "停火了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "都往前压一压呗呗", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "冲到箱子东北面", "reply": "我先进", "intent": "PUSH", "slots": []}
+{"user": "[血50 弹8] 快点广场上人多呀吧", "reply": "三个在南，中", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量三", "距离中"]}
+{"user": "一起停一下别开枪", "reply": "不打了行", "intent": "CEASE_FIRE", "slots": []}
+{"user": "给我他们几个人呢呢", "reply": "右边有多个，中", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量多", "距离中"]}
+{"user": "[血28 弹15] 你躲到拐角去呀呢", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "这儿守着别动啊", "reply": "我待着", "intent": "HOLD", "slots": []}
+{"user": "切个冲锋枪呀", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血6 弹15] 都绕去他后边打", "reply": "从后面摸", "intent": "FLANK", "slots": []}
+{"user": "你用冲锋枪打吧嘛", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "你停停停别开枪", "reply": "不开了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "一起广场上人多呀呢", "reply": "一个在东北，远", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量一", "距离远"]}
+{"user": "[血5 弹1] 低地别乱走", "reply": "守住了", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "一起走隧道那头绕过去", "reply": "我摸过去", "intent": "FLANK", "slots": []}
+{"user": "出生点别乱走", "reply": "我守着", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "[血18 弹25] 一起压到出生点那", "reply": "我跟上", "intent": "PUSH", "slots": []}
+{"user": "[血7 弹0] 都往前贴着墙走呗", "reply": "往前压", "intent": "PUSH", "slots": []}
+{"user": "[血75 弹5] 快点拿手枪来啊吧", "reply": "换成手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "大伙进隧道集合", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "冲过那个隧道", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "一起房顶上有人没吧", "reply": "北边有一个，远", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量一", "距离远"]}
+{"user": "先补给点还剩几个呢呗", "reply": "南角一个，近", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量一", "距离近"]}
+{"user": "往补给点退呀", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "都冲过那片开阔地呀", "reply": "一起上", "intent": "PUSH", "slots": []}
+{"user": "快点绕到箱子后头", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "[血88 弹30] 绕到路口那头先", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "换个手枪呗", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "前面大概几人啊", "reply": "前角多个，远", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量多", "距离远"]}
+{"user": "都给我压上去", "reply": "走", "intent": "PUSH", "slots": []}
+{"user": "大伙拿狙击枪来啊啦", "reply": "拿狙好了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "通道别探头啊", "reply": "我蹲这", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "对面还有几个", "reply": "多个在后，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离近"]}
+{"user": "给我步枪拿出来", "reply": "给你换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "都冲到洞口头去", "reply": "跟着我", "intent": "PUSH", "slots": []}
+{"user": "[血42 弹20] 你补给点还剩几个呢啊快", "reply": "西北角两个，近", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量两", "距离近"]}
+{"user": "一起哪边有人啊呗", "reply": "东南那边三个，中", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量三", "距离中"]}
+{"user": "洞口上别下来", "reply": "我看着这", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "你跟我冲洞口去", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "[血25 弹8] 都大家回补给点啊", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "一起冲啊大伙跟上呢", "reply": "压上去了", "intent": "PUSH", "slots": []}
+{"user": "枪先停一停", "reply": "停火", "intent": "CEASE_FIRE", "slots": []}
+{"user": "给我从洞口那边绕呢", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "[血15 弹0] 一起别射击了啊", "reply": "收到，停", "intent": "CEASE_FIRE", "slots": []}
+{"user": "洞口守着别乱跑", "reply": "原地不动", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "从隧道绕到西南面", "reply": "绕过去打", "intent": "FLANK", "slots": []}
+{"user": "[血9 弹2] 高台上有几个呢", "reply": "多个在北，远", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量多", "距离远"]}
+{"user": "路口后守着呢", "reply": "原地不动", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "快点顶上去别停下吧", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "[血5 弹20] 你切个手枪呀啦", "reply": "换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "都聚到箱子来", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "[血25 弹25] 大伙近处有人呀吧", "reply": "右边一个，远", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量一", "距离远"]}
+{"user": "[血7 弹2] 赶紧换成手枪吧啊快", "reply": "换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血30 弹2] 往北撤一撤", "reply": "往后走", "intent": "RETREAT", "slots": []}
+{"user": "撤回墙后缓缓", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "先房顶别乱动呀呢", "reply": "我不动", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "大家回补给点", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "都用手枪打吧啊快", "reply": "换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "房顶口别进去", "reply": "原地待着", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "给我门口站着几个呀呢", "reply": "西南角多个，中", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量多", "距离中"]}
+{"user": "快点桥那头蹲着别动呗", "reply": "我待着", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "[血25 弹30] 你对面剩几个啊啊快", "reply": "后面三个，挺远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离远"]}
+{"user": "都回通道头聚", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "都拿冲锋枪来啊", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "大伙绕到拐角打他呀啊", "reply": "我走边上", "intent": "FLANK", "slots": []}
+{"user": "[血18 弹20] 都冲进隧道里头先", "reply": "往前推了", "intent": "PUSH", "slots": []}
+{"user": "冲到墙后后面", "reply": "推过去", "intent": "PUSH", "slots": []}
+{"user": "[血35 弹20] 大伙一起往前", "reply": "我顶前面", "intent": "PUSH", "slots": []}
+{"user": "先切个手枪呀呢", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "拐角别乱动呀", "reply": "我看着这", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "给我切成手枪啦嘛", "reply": "换上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血42 弹30] 你拿手枪来啊", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血12 弹30] 往门口退呀", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血35 弹20] 你路口那边有人呀先", "reply": "东面三个，挺远", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量三", "距离远"]}
+{"user": "[血6 弹25] 走墙南头摸过去", "reply": "从侧面走", "intent": "FLANK", "slots": []}
+{"user": "退到广场边缘", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "你补给点别乱动先", "reply": "我待着", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "[血15 弹0] 一起换成狙击枪吧吧", "reply": "给你换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血88 弹30] 赶紧对面剩几个啊啊", "reply": "东南边有一个，近", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量一", "距离近"]}
+{"user": "先切成冲锋枪啦呢", "reply": "给你换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血8 弹25] 都到隧道这边来", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "别停继续往前", "reply": "冲了", "intent": "PUSH", "slots": []}
+{"user": "从补给点绕上去", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "往出生点跑呗", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "一起切个步枪呀", "reply": "换步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "你从广场边上绕呀", "reply": "绕后了", "intent": "FLANK", "slots": []}
+{"user": "高台那儿守着别动", "reply": "守住了", "intent": "HOLD", "slots": ["地点高台"]}
+{"user": "[血50 弹0] 一起拿步枪来啊", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "[血28 弹8] 先一起压到桥那", "reply": "上了跟上", "intent": "PUSH", "slots": []}
+{"user": "[血60 弹0] 赶紧桥上守着别走呀", "reply": "我待着", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "房顶上守着别动", "reply": "我蹲着", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "先躲到低地后", "reply": "我往后退", "intent": "RETREAT", "slots": []}
+{"user": "一起收枪别开火了啦", "reply": "停火", "intent": "CEASE_FIRE", "slots": []}
+{"user": "从补给点绕一下", "reply": "我绕一圈", "intent": "FLANK", "slots": []}
+{"user": "快点洞口有没有人啊", "reply": "后边三个，中", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离中"]}
+{"user": "你切手枪来呀啦", "reply": "用上手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "走门口那边摸", "reply": "我从旁边", "intent": "FLANK", "slots": []}
+{"user": "[血35 弹25] 都补给点还剩几个呢吧", "reply": "北那边一个，中", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量一", "距离中"]}
+{"user": "拿步枪来啊", "reply": "拿步枪好了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "先前面有几个啊吧", "reply": "前边两个，中", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量两", "距离中"]}
+{"user": "撤到补给点去啊快", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "赶紧切手枪来呀啊快", "reply": "换成手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血50 弹10] 一起切冲锋枪呀啊快", "reply": "换冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "都回路口头聚", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "[血22 弹8] 绕到隧道打他", "reply": "从边上来", "intent": "FLANK", "slots": []}
+{"user": "通道那儿守好", "reply": "守住了", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "[血60 弹30] 你开阔地有人没", "reply": "东边有两个，近", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量两", "距离近"]}
+{"user": "[血60 弹8] 都到门口上来", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "赶紧都到开阔地来呀", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "停火停火啊", "reply": "先停了", "intent": "CEASE_FIRE", "slots": []}
+{"user": "[血28 弹3] 都从旁边悄悄过去啦", "reply": "我绕", "intent": "FLANK", "slots": []}
+{"user": "都回出生点集合", "reply": "来了", "intent": "REGROUP", "slots": []}

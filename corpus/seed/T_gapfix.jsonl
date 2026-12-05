@@ -1,0 +1,136 @@
+{"id": "SEED-GAP-000001", "turns": [{"role": "user", "text": "给个方位"}, {"role": "assistant", "text": "北边有两个，近<sep><cmd>REPORT_ENEMY 方位北 数量两 距离近<eos>"}]}
+{"id": "SEED-GAP-000002", "turns": [{"role": "user", "text": "我被打倒了"}, {"role": "assistant", "text": "我过去，你等着<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000003", "turns": [{"role": "user", "text": "扶我一把"}, {"role": "assistant", "text": "撑一下，我到了<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000004", "turns": [{"role": "user", "text": "救命啊"}, {"role": "assistant", "text": "我这就来，挺住<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000005", "turns": [{"role": "user", "text": "弹打光了"}, {"role": "assistant", "text": "弹打光了，我装一下<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000006", "turns": [{"role": "user", "text": "报个点"}, {"role": "assistant", "text": "多个，北边，中<sep><cmd>REPORT_ENEMY 方位北 数量多 距离中<eos>"}]}
+{"id": "SEED-GAP-000007", "turns": [{"role": "user", "text": "汇报"}, {"role": "assistant", "text": "北，多个，远<sep><cmd>REPORT_ENEMY 方位北 数量多 距离远<eos>"}]}
+{"id": "SEED-GAP-000008", "turns": [{"role": "user", "text": "拉我"}, {"role": "assistant", "text": "我这就来，挺住<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000009", "turns": [{"role": "user", "text": "装弹"}, {"role": "assistant", "text": "弹打光了，我装一下<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000010", "turns": [{"role": "user", "text": "我躺了"}, {"role": "assistant", "text": "来了，你别松手<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000011", "turns": [{"role": "user", "text": "弹快没了"}, {"role": "assistant", "text": "换弹中，帮我看着<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000012", "turns": [{"role": "user", "text": "我这边没弹了"}, {"role": "assistant", "text": "我换弹夹，等我两秒<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000013", "turns": [{"role": "user", "text": "快点来救我"}, {"role": "assistant", "text": "撑一下，我到了<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000014", "turns": [{"role": "user", "text": "我倒这了"}, {"role": "assistant", "text": "撑一下，我到了<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000015", "turns": [{"role": "user", "text": "报一下位置"}, {"role": "assistant", "text": "三个在西边，中<sep><cmd>REPORT_ENEMY 方位西 数量三 距离中<eos>"}]}
+{"id": "SEED-GAP-000016", "turns": [{"role": "user", "text": "报啊"}, {"role": "assistant", "text": "多个在东北边，近<sep><cmd>REPORT_ENEMY 方位东北 数量多 距离近<eos>"}]}
+{"id": "SEED-GAP-000017", "turns": [{"role": "user", "text": "坐标"}, {"role": "assistant", "text": "两个在东南边，远<sep><cmd>REPORT_ENEMY 方位东南 数量两 距离远<eos>"}]}
+{"id": "SEED-GAP-000018", "turns": [{"role": "user", "text": "我装个弹"}, {"role": "assistant", "text": "我换弹，你掩护<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000019", "turns": [{"role": "user", "text": "说一下情况"}, {"role": "assistant", "text": "左边多个，近<sep><cmd>REPORT_ENEMY 方位左 数量多 距离近<eos>"}]}
+{"id": "SEED-GAP-000020", "turns": [{"role": "user", "text": "换弹夹"}, {"role": "assistant", "text": "换弹中，帮我看着<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000021", "turns": [{"role": "user", "text": "我子弹不够"}, {"role": "assistant", "text": "我换弹，马上好<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000022", "turns": [{"role": "user", "text": "说个位置"}, {"role": "assistant", "text": "右边一个，近<sep><cmd>REPORT_ENEMY 方位右 数量一 距离近<eos>"}]}
+{"id": "SEED-GAP-000023", "turns": [{"role": "user", "text": "给个位置"}, {"role": "assistant", "text": "两个在东北边，近<sep><cmd>REPORT_ENEMY 方位东北 数量两 距离近<eos>"}]}
+{"id": "SEED-GAP-000024", "turns": [{"role": "user", "text": "指个方向"}, {"role": "assistant", "text": "两个，东北边，中<sep><cmd>REPORT_ENEMY 方位东北 数量两 距离中<eos>"}]}
+{"id": "SEED-GAP-000025", "turns": [{"role": "user", "text": "没弹了"}, {"role": "assistant", "text": "我装弹，别让人过来<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000026", "turns": [{"role": "user", "text": "说个方位"}, {"role": "assistant", "text": "北边有一个，远<sep><cmd>REPORT_ENEMY 方位北 数量一 距离远<eos>"}]}
+{"id": "SEED-GAP-000027", "turns": [{"role": "user", "text": "我得换弹"}, {"role": "assistant", "text": "我补弹，你顶一下<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000028", "turns": [{"role": "user", "text": "说下位置"}, {"role": "assistant", "text": "西南，三个，远<sep><cmd>REPORT_ENEMY 方位西南 数量三 距离远<eos>"}]}
+{"id": "SEED-GAP-000029", "turns": [{"role": "user", "text": "快点报"}, {"role": "assistant", "text": "东南边有两个，近<sep><cmd>REPORT_ENEMY 方位东南 数量两 距离近<eos>"}]}
+{"id": "SEED-GAP-000030", "turns": [{"role": "user", "text": "救我"}, {"role": "assistant", "text": "我这就过去<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000031", "turns": [{"role": "user", "text": "报下点"}, {"role": "assistant", "text": "一个，东北边，近<sep><cmd>REPORT_ENEMY 方位东北 数量一 距离近<eos>"}]}
+{"id": "SEED-GAP-000032", "turns": [{"role": "user", "text": "子弹打光了"}, {"role": "assistant", "text": "我装弹，别让人过来<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000033", "turns": [{"role": "user", "text": "帮帮我"}, {"role": "assistant", "text": "马上到，你别动<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000034", "turns": [{"role": "user", "text": "拉起来"}, {"role": "assistant", "text": "别动，我过来拉你<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000035", "turns": [{"role": "user", "text": "我不行了"}, {"role": "assistant", "text": "我这就来，挺住<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000036", "turns": [{"role": "user", "text": "报个敌人的位置"}, {"role": "assistant", "text": "西南，一个，远<sep><cmd>REPORT_ENEMY 方位西南 数量一 距离远<eos>"}]}
+{"id": "SEED-GAP-000037", "turns": [{"role": "user", "text": "我要没子弹了"}, {"role": "assistant", "text": "我装弹，别让人过来<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000038", "turns": [{"role": "user", "text": "换弹"}, {"role": "assistant", "text": "补弹中，你看着点<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000039", "turns": [{"role": "user", "text": "报个位置"}, {"role": "assistant", "text": "多个在西北边，近<sep><cmd>REPORT_ENEMY 方位西北 数量多 距离近<eos>"}]}
+{"id": "SEED-GAP-000040", "turns": [{"role": "user", "text": "赶紧报点"}, {"role": "assistant", "text": "两个，西边，远<sep><cmd>REPORT_ENEMY 方位西 数量两 距离远<eos>"}]}
+{"id": "SEED-GAP-000041", "turns": [{"role": "user", "text": "报个方位"}, {"role": "assistant", "text": "一个在西南边，中<sep><cmd>REPORT_ENEMY 方位西南 数量一 距离中<eos>"}]}
+{"id": "SEED-GAP-000042", "turns": [{"role": "user", "text": "说一下方位"}, {"role": "assistant", "text": "后，两个，远<sep><cmd>REPORT_ENEMY 方位后 数量两 距离远<eos>"}]}
+{"id": "SEED-GAP-000043", "turns": [{"role": "user", "text": "报个位置"}, {"role": "assistant", "text": "三个，西南边，中<sep><cmd>REPORT_ENEMY 方位西南 数量三 距离中<eos>"}]}
+{"id": "SEED-GAP-000044", "turns": [{"role": "user", "text": "报下位置"}, {"role": "assistant", "text": "两个在西南边，中<sep><cmd>REPORT_ENEMY 方位西南 数量两 距离中<eos>"}]}
+{"id": "SEED-GAP-000045", "turns": [{"role": "user", "text": "报一下方位"}, {"role": "assistant", "text": "西南边有多个，远<sep><cmd>REPORT_ENEMY 方位西南 数量多 距离远<eos>"}]}
+{"id": "SEED-GAP-000046", "turns": [{"role": "user", "text": "汇报一下"}, {"role": "assistant", "text": "前边有多个，远<sep><cmd>REPORT_ENEMY 方位前 数量多 距离远<eos>"}]}
+{"id": "SEED-GAP-000047", "turns": [{"role": "user", "text": "汇报"}, {"role": "assistant", "text": "东北，两个，远<sep><cmd>REPORT_ENEMY 方位东北 数量两 距离远<eos>"}]}
+{"id": "SEED-GAP-000048", "turns": [{"role": "user", "text": "子弹快用完了"}, {"role": "assistant", "text": "我换弹，马上好<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000049", "turns": [{"role": "user", "text": "我要死了"}, {"role": "assistant", "text": "马上到，你别动<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000050", "turns": [{"role": "user", "text": "没弹药了"}, {"role": "assistant", "text": "换弹中，帮我看着<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000051", "turns": [{"role": "user", "text": "拉我一把"}, {"role": "assistant", "text": "别动，我过来拉你<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000052", "turns": [{"role": "user", "text": "我快没了"}, {"role": "assistant", "text": "撑住，我马上到<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000053", "turns": [{"role": "user", "text": "快来拉我"}, {"role": "assistant", "text": "马上到，你别动<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000054", "turns": [{"role": "user", "text": "说一下位置"}, {"role": "assistant", "text": "一个在西北边，中<sep><cmd>REPORT_ENEMY 方位西北 数量一 距离中<eos>"}]}
+{"id": "SEED-GAP-000055", "turns": [{"role": "user", "text": "报一下坐标"}, {"role": "assistant", "text": "两个，南边，近<sep><cmd>REPORT_ENEMY 方位南 数量两 距离近<eos>"}]}
+{"id": "SEED-GAP-000056", "turns": [{"role": "user", "text": "说个位置"}, {"role": "assistant", "text": "东南边三个，近<sep><cmd>REPORT_ENEMY 方位东南 数量三 距离近<eos>"}]}
+{"id": "SEED-GAP-000057", "turns": [{"role": "user", "text": "报一下点"}, {"role": "assistant", "text": "多个在西边，近<sep><cmd>REPORT_ENEMY 方位西 数量多 距离近<eos>"}]}
+{"id": "SEED-GAP-000058", "turns": [{"role": "user", "text": "给个方向"}, {"role": "assistant", "text": "两个，左边，中<sep><cmd>REPORT_ENEMY 方位左 数量两 距离中<eos>"}]}
+{"id": "SEED-GAP-000059", "turns": [{"role": "user", "text": "快来救我"}, {"role": "assistant", "text": "马上到，你别动<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000060", "turns": [{"role": "user", "text": "敌人位置报一下"}, {"role": "assistant", "text": "多个，右边，中<sep><cmd>REPORT_ENEMY 方位右 数量多 距离中<eos>"}]}
+{"id": "SEED-GAP-000061", "turns": [{"role": "user", "text": "说一下方位"}, {"role": "assistant", "text": "后边有多个，近<sep><cmd>REPORT_ENEMY 方位后 数量多 距离近<eos>"}]}
+{"id": "SEED-GAP-000062", "turns": [{"role": "user", "text": "救命"}, {"role": "assistant", "text": "我过去，你等着<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000063", "turns": [{"role": "user", "text": "说话啊报点"}, {"role": "assistant", "text": "西北边三个，远<sep><cmd>REPORT_ENEMY 方位西北 数量三 距离远<eos>"}]}
+{"id": "SEED-GAP-000064", "turns": [{"role": "user", "text": "报啊"}, {"role": "assistant", "text": "左边有三个，远<sep><cmd>REPORT_ENEMY 方位左 数量三 距离远<eos>"}]}
+{"id": "SEED-GAP-000065", "turns": [{"role": "user", "text": "人在哪报一下"}, {"role": "assistant", "text": "三个，后边，远<sep><cmd>REPORT_ENEMY 方位后 数量三 距离远<eos>"}]}
+{"id": "SEED-GAP-000066", "turns": [{"role": "user", "text": "报一下位置"}, {"role": "assistant", "text": "东南，多个，远<sep><cmd>REPORT_ENEMY 方位东南 数量多 距离远<eos>"}]}
+{"id": "SEED-GAP-000067", "turns": [{"role": "user", "text": "汇报一下"}, {"role": "assistant", "text": "一个，西边，远<sep><cmd>REPORT_ENEMY 方位西 数量一 距离远<eos>"}]}
+{"id": "SEED-GAP-000068", "turns": [{"role": "user", "text": "报一下情况"}, {"role": "assistant", "text": "前边有三个，近<sep><cmd>REPORT_ENEMY 方位前 数量三 距离近<eos>"}]}
+{"id": "SEED-GAP-000069", "turns": [{"role": "user", "text": "我子弹见底了"}, {"role": "assistant", "text": "弹打光了，我装一下<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000070", "turns": [{"role": "user", "text": "报情况"}, {"role": "assistant", "text": "左边三个，中<sep><cmd>REPORT_ENEMY 方位左 数量三 距离中<eos>"}]}
+{"id": "SEED-GAP-000071", "turns": [{"role": "user", "text": "报个坐标"}, {"role": "assistant", "text": "东南边有三个，中<sep><cmd>REPORT_ENEMY 方位东南 数量三 距离中<eos>"}]}
+{"id": "SEED-GAP-000072", "turns": [{"role": "user", "text": "说一下情况"}, {"role": "assistant", "text": "南，两个，中<sep><cmd>REPORT_ENEMY 方位南 数量两 距离中<eos>"}]}
+{"id": "SEED-GAP-000073", "turns": [{"role": "user", "text": "报点"}, {"role": "assistant", "text": "三个在右边，近<sep><cmd>REPORT_ENEMY 方位右 数量三 距离近<eos>"}]}
+{"id": "SEED-GAP-000074", "turns": [{"role": "user", "text": "没子弹了怎么办"}, {"role": "assistant", "text": "弹打光了，我装一下<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000075", "turns": [{"role": "user", "text": "我倒了"}, {"role": "assistant", "text": "我过去，你等着<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000076", "turns": [{"role": "user", "text": "说一下位置"}, {"role": "assistant", "text": "南，三个，近<sep><cmd>REPORT_ENEMY 方位南 数量三 距离近<eos>"}]}
+{"id": "SEED-GAP-000077", "turns": [{"role": "user", "text": "报一下坐标"}, {"role": "assistant", "text": "北边有多个，近<sep><cmd>REPORT_ENEMY 方位北 数量多 距离近<eos>"}]}
+{"id": "SEED-GAP-000078", "turns": [{"role": "user", "text": "我倒地上了"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000079", "turns": [{"role": "user", "text": "打光了我"}, {"role": "assistant", "text": "我换弹，马上好<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000080", "turns": [{"role": "user", "text": "说个方向"}, {"role": "assistant", "text": "北，一个，近<sep><cmd>REPORT_ENEMY 方位北 数量一 距离近<eos>"}]}
+{"id": "SEED-GAP-000081", "turns": [{"role": "user", "text": "汇报方位"}, {"role": "assistant", "text": "南，一个，近<sep><cmd>REPORT_ENEMY 方位南 数量一 距离近<eos>"}]}
+{"id": "SEED-GAP-000082", "turns": [{"role": "user", "text": "别丢下我"}, {"role": "assistant", "text": "来了，你别松手<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000083", "turns": [{"role": "user", "text": "打空了"}, {"role": "assistant", "text": "我换弹，你掩护<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000084", "turns": [{"role": "user", "text": "报下点"}, {"role": "assistant", "text": "多个在东南边，近<sep><cmd>REPORT_ENEMY 方位东南 数量多 距离近<eos>"}]}
+{"id": "SEED-GAP-000085", "turns": [{"role": "user", "text": "换个弹匣"}, {"role": "assistant", "text": "我换弹，马上好<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000086", "turns": [{"role": "user", "text": "报方位"}, {"role": "assistant", "text": "一个在前边，远<sep><cmd>REPORT_ENEMY 方位前 数量一 距离远<eos>"}]}
+{"id": "SEED-GAP-000087", "turns": [{"role": "user", "text": "你倒是报啊"}, {"role": "assistant", "text": "西南边有多个，中<sep><cmd>REPORT_ENEMY 方位西南 数量多 距离中<eos>"}]}
+{"id": "SEED-GAP-000088", "turns": [{"role": "user", "text": "说个方向"}, {"role": "assistant", "text": "西南，多个，近<sep><cmd>REPORT_ENEMY 方位西南 数量多 距离近<eos>"}]}
+{"id": "SEED-GAP-000089", "turns": [{"role": "user", "text": "报个坐标"}, {"role": "assistant", "text": "西边三个，远<sep><cmd>REPORT_ENEMY 方位西 数量三 距离远<eos>"}]}
+{"id": "SEED-GAP-000090", "turns": [{"role": "user", "text": "快点报"}, {"role": "assistant", "text": "右边两个，中<sep><cmd>REPORT_ENEMY 方位右 数量两 距离中<eos>"}]}
+{"id": "SEED-GAP-000091", "turns": [{"role": "user", "text": "报情况"}, {"role": "assistant", "text": "左，一个，近<sep><cmd>REPORT_ENEMY 方位左 数量一 距离近<eos>"}]}
+{"id": "SEED-GAP-000092", "turns": [{"role": "user", "text": "子弹没了"}, {"role": "assistant", "text": "我装弹，别让人过来<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000093", "turns": [{"role": "user", "text": "扶一下"}, {"role": "assistant", "text": "来了，你别松手<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000094", "turns": [{"role": "user", "text": "说话啊报点"}, {"role": "assistant", "text": "西边有多个，中<sep><cmd>REPORT_ENEMY 方位西 数量多 距离中<eos>"}]}
+{"id": "SEED-GAP-000095", "turns": [{"role": "user", "text": "给个方位"}, {"role": "assistant", "text": "东，多个，中<sep><cmd>REPORT_ENEMY 方位东 数量多 距离中<eos>"}]}
+{"id": "SEED-GAP-000096", "turns": [{"role": "user", "text": "给个方向"}, {"role": "assistant", "text": "后，一个，中<sep><cmd>REPORT_ENEMY 方位后 数量一 距离中<eos>"}]}
+{"id": "SEED-GAP-000097", "turns": [{"role": "user", "text": "来拉一下"}, {"role": "assistant", "text": "来了来了，别急<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000098", "turns": [{"role": "user", "text": "过来拉我"}, {"role": "assistant", "text": "马上到，你别动<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000099", "turns": [{"role": "user", "text": "报下位置"}, {"role": "assistant", "text": "三个，北边，中<sep><cmd>REPORT_ENEMY 方位北 数量三 距离中<eos>"}]}
+{"id": "SEED-GAP-000100", "turns": [{"role": "user", "text": "我倒这儿了"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000101", "turns": [{"role": "user", "text": "我倒下了"}, {"role": "assistant", "text": "来了，撑住<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000102", "turns": [{"role": "user", "text": "我打空了"}, {"role": "assistant", "text": "弹空了，我装一下<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000103", "turns": [{"role": "user", "text": "报个点"}, {"role": "assistant", "text": "西南，一个，近<sep><cmd>REPORT_ENEMY 方位西南 数量一 距离近<eos>"}]}
+{"id": "SEED-GAP-000104", "turns": [{"role": "user", "text": "我得补弹"}, {"role": "assistant", "text": "换弹中，帮我看着<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000105", "turns": [{"role": "user", "text": "弹匣空了"}, {"role": "assistant", "text": "我换弹，马上好<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000106", "turns": [{"role": "user", "text": "子弹不够了"}, {"role": "assistant", "text": "我换弹夹，等我两秒<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000107", "turns": [{"role": "user", "text": "补子弹"}, {"role": "assistant", "text": "我换弹，你掩护<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000108", "turns": [{"role": "user", "text": "帮我一把"}, {"role": "assistant", "text": "撑一下，我到了<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000109", "turns": [{"role": "user", "text": "报个方位"}, {"role": "assistant", "text": "西，一个，中<sep><cmd>REPORT_ENEMY 方位西 数量一 距离中<eos>"}]}
+{"id": "SEED-GAP-000110", "turns": [{"role": "user", "text": "报个敌人的位置"}, {"role": "assistant", "text": "右边有多个，近<sep><cmd>REPORT_ENEMY 方位右 数量多 距离近<eos>"}]}
+{"id": "SEED-GAP-000111", "turns": [{"role": "user", "text": "汇报位置"}, {"role": "assistant", "text": "前，两个，近<sep><cmd>REPORT_ENEMY 方位前 数量两 距离近<eos>"}]}
+{"id": "SEED-GAP-000112", "turns": [{"role": "user", "text": "指个方向"}, {"role": "assistant", "text": "南，多个，近<sep><cmd>REPORT_ENEMY 方位南 数量多 距离近<eos>"}]}
+{"id": "SEED-GAP-000113", "turns": [{"role": "user", "text": "报一下情况"}, {"role": "assistant", "text": "两个，北边，远<sep><cmd>REPORT_ENEMY 方位北 数量两 距离远<eos>"}]}
+{"id": "SEED-GAP-000114", "turns": [{"role": "user", "text": "给个位置"}, {"role": "assistant", "text": "多个在东北边，中<sep><cmd>REPORT_ENEMY 方位东北 数量多 距离中<eos>"}]}
+{"id": "SEED-GAP-000115", "turns": [{"role": "user", "text": "汇报方位"}, {"role": "assistant", "text": "一个，南边，远<sep><cmd>REPORT_ENEMY 方位南 数量一 距离远<eos>"}]}
+{"id": "SEED-GAP-000116", "turns": [{"role": "user", "text": "敌人位置报一下"}, {"role": "assistant", "text": "西边有多个，远<sep><cmd>REPORT_ENEMY 方位西 数量多 距离远<eos>"}]}
+{"id": "SEED-GAP-000117", "turns": [{"role": "user", "text": "没子弹了"}, {"role": "assistant", "text": "弹空了，我装一下<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000118", "turns": [{"role": "user", "text": "过来救我"}, {"role": "assistant", "text": "撑住，我马上到<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000119", "turns": [{"role": "user", "text": "弹药没了"}, {"role": "assistant", "text": "我换弹，你掩护<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000120", "turns": [{"role": "user", "text": "快报点"}, {"role": "assistant", "text": "南，多个，远<sep><cmd>REPORT_ENEMY 方位南 数量多 距离远<eos>"}]}
+{"id": "SEED-GAP-000121", "turns": [{"role": "user", "text": "你倒是报啊"}, {"role": "assistant", "text": "两个，南边，远<sep><cmd>REPORT_ENEMY 方位南 数量两 距离远<eos>"}]}
+{"id": "SEED-GAP-000122", "turns": [{"role": "user", "text": "报点"}, {"role": "assistant", "text": "两个，后边，近<sep><cmd>REPORT_ENEMY 方位后 数量两 距离近<eos>"}]}
+{"id": "SEED-GAP-000123", "turns": [{"role": "user", "text": "要换弹"}, {"role": "assistant", "text": "补弹中，你看着点<sep><cmd>RELOAD<eos>"}]}
+{"id": "SEED-GAP-000124", "turns": [{"role": "user", "text": "汇报位置"}, {"role": "assistant", "text": "南边三个，中<sep><cmd>REPORT_ENEMY 方位南 数量三 距离中<eos>"}]}
+{"id": "SEED-GAP-000125", "turns": [{"role": "user", "text": "说个方位"}, {"role": "assistant", "text": "后边有多个，中<sep><cmd>REPORT_ENEMY 方位后 数量多 距离中<eos>"}]}
+{"id": "SEED-GAP-000126", "turns": [{"role": "user", "text": "坐标"}, {"role": "assistant", "text": "东北边有多个，远<sep><cmd>REPORT_ENEMY 方位东北 数量多 距离远<eos>"}]}
+{"id": "SEED-GAP-000127", "turns": [{"role": "user", "text": "报方位"}, {"role": "assistant", "text": "三个，东边，远<sep><cmd>REPORT_ENEMY 方位东 数量三 距离远<eos>"}]}
+{"id": "SEED-GAP-000128", "turns": [{"role": "user", "text": "说下位置"}, {"role": "assistant", "text": "一个在西边，近<sep><cmd>REPORT_ENEMY 方位西 数量一 距离近<eos>"}]}
+{"id": "SEED-GAP-000129", "turns": [{"role": "user", "text": "人在哪报一下"}, {"role": "assistant", "text": "东，一个，中<sep><cmd>REPORT_ENEMY 方位东 数量一 距离中<eos>"}]}
+{"id": "SEED-GAP-000130", "turns": [{"role": "user", "text": "我被击倒了"}, {"role": "assistant", "text": "来了，你别松手<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000131", "turns": [{"role": "user", "text": "报一下点"}, {"role": "assistant", "text": "两个在右边，近<sep><cmd>REPORT_ENEMY 方位右 数量两 距离近<eos>"}]}
+{"id": "SEED-GAP-000132", "turns": [{"role": "user", "text": "快报点"}, {"role": "assistant", "text": "三个在东南边，远<sep><cmd>REPORT_ENEMY 方位东南 数量三 距离远<eos>"}]}
+{"id": "SEED-GAP-000133", "turns": [{"role": "user", "text": "拉我一下"}, {"role": "assistant", "text": "马上到，你别动<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000134", "turns": [{"role": "user", "text": "赶紧报点"}, {"role": "assistant", "text": "左边多个，中<sep><cmd>REPORT_ENEMY 方位左 数量多 距离中<eos>"}]}
+{"id": "SEED-GAP-000135", "turns": [{"role": "user", "text": "把我拉起来"}, {"role": "assistant", "text": "我这就过去<sep><cmd>RESCUE 目标队友<eos>"}]}
+{"id": "SEED-GAP-000136", "turns": [{"role": "user", "text": "报一下方位"}, {"role": "assistant", "text": "多个，东边，近<sep><cmd>REPORT_ENEMY 方位东 数量多 距离近<eos>"}]}

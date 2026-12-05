@@ -1,0 +1,102 @@
+题面 68 条 <- javatest\probe_cases.jsonl
+
+A01  你好                       CHAT     14字 | 你好，我是小铁，这局跟着你走<sep><cmd>CHAT<sep><eos>
+A02  早                        CHAT     13字 | 早，天亮没多久，你来得挺快<sep><cmd>CHAT<sep><eos>
+A03  晚上好                      CHAT     10字 | 晚上好，您也早点休息<sep><cmd>CHAT<sep><eos>
+A04  在吗                       CHAT     11字 | 在的，一直站你旁边没动<sep><cmd>CHAT<sep><eos>
+A05  在不在                      ACK       6字 | 在的，什么事<sep><cmd>ACK<sep><eos>
+A06  你是谁                      CHAT     15字 | 我是小铁，你这局带的一个铁队友<sep><cmd>CHAT<sep><eos>
+A07  你叫啥                      CHAT      4字 | 叫我队友<sep><cmd>CHAT<sep><eos>
+A08  你能干啥                     CHAT     18字 | 能走能打能挡，你让我往哪儿我就往哪儿<sep><cmd>CHAT<sep><eos>
+A09  你会说话吗                    CHAT      9字 | 能，你靠近我就知道<sep><cmd>CHAT<sep><eos>
+A10  你叫小铁吗                    CHAT      9字 | 对，小铁，记着就行<sep><cmd>CHAT<sep><eos>
+B01  谢了                       CHAT     13字 | 行了行了，再说我就不会答了<sep><cmd>CHAT<sep><eos>
+B02  多谢                       CHAT     12字 | 两个多谢我都听见了，够了<sep><cmd>CHAT<sep><eos>
+B03  不好意思                     CHAT     12字 | 不好意思什么，我又不记仇<sep><cmd>CHAT<sep><eos>
+B04  别怕                       CHAT     11字 | 不怕，你在后面我更有底<sep><cmd>CHAT<sep><eos>
+B05  你累吗                      CHAT     11字 | 不累，我这身铁不知道乏<sep><cmd>CHAT<sep><eos>
+B06  你怕死吗                     CHAT      9字 | 怕，但怕也得站前面<sep><cmd>CHAT<sep><eos>
+B07  我死了                      CHAT     11字 | 死了也得先把我推开再说<sep><cmd>CHAT<sep><eos>
+B08  这局稳了                     CHAT     11字 | 稳不稳还得看最后那一下<sep><cmd>CHAT<sep><eos>
+B09  今天打得不错                   CHAT      4字 | 谢谢夸奖<sep><cmd>CHAT<sep><eos>
+B10  我打得好不好                   CHAT     10字 | 挺好，就是别贪那一下<sep><cmd>CHAT<sep><eos>
+C01  这图你熟吗                    CHAT     10字 | 熟，闭着眼都能认出来<sep><cmd>CHAT<sep><eos>
+C02  刚才那波怎么样                  CHAT     10字 | 还行，就是那边有点笨<sep><cmd>CHAT<sep><eos>
+C03  我该换枪吗                    CHAT     17字 | 看距离，远了狙近了我挡，枪先别乱换<sep><cmd>CHAT<sep><eos>
+C04  狙好用还是步枪好用                CHAT     20字 | 近身步枪稳，远了我拿狙，你顺手哪个用哪个<sep><cmd>CHAT<sep><eos>
+C05  等我一下                     CHAT      2字 | 快点<sep><cmd>CHAT<sep><eos>
+C06  你会唱歌吗                    CHAT     10字 | 不会，我一开口像敲锅<sep><cmd>CHAT<sep><eos>
+C07  几点了                      CHAT      9字 | 不知道，我还在等你<sep><cmd>CHAT<sep><eos>
+C08  你饿吗                      CHAT     10字 | 饿也轮不到我，你先吃<sep><cmd>CHAT<sep><eos>
+C09  你会疼吗                     CHAT      9字 | 不会疼，铁不会喊疼<sep><cmd>CHAT<sep><eos>
+C10  你怎么不说话                   CHAT     10字 | 话不多，怕吵着你判断<sep><cmd>CHAT<sep><eos>
+D01  说句话                      ACK       4字 | 我听着呢<sep><cmd>ACK<sep><eos>
+D02  出声                       ACK       2字 | 收到<sep><cmd>ACK<sep><eos>
+D03  听见没                      ACK       2字 | 收到<sep><cmd>ACK<sep><eos>
+D04  回话                       ACK       4字 | 在，你说<sep><cmd>ACK<sep><eos>
+D05  吭一声                      ACK       3字 | 听见了<sep><cmd>ACK<sep><eos>
+D06  喂                        ACK       1字 | 成<sep><cmd>ACK<sep><eos>
+D07  人呢                       ACK       4字 | 在，说吧<sep><cmd>ACK<sep><eos>
+D08  能听见吗                     ACK       5字 | 在，有事？<sep><cmd>ACK<sep><eos>
+E01  我血不多了                    RETREAT   9字 | 门口先别站，往回撤<sep><cmd>RETREAT 地点补给点<sep><eos>
+E02  我没子弹了                    RETREAT  11字 | 往我这边靠，我给你掩护<sep><cmd>RETREAT 地点低地<sep><eos>
+E03  我快没血了                    RETREAT  11字 | 先找地方喘口气，我盯着<sep><cmd>RETREAT 地点拐角<sep><eos>
+E04  我血还剩一点                   RETREAT  11字 | 先找地方喘口气，我盯着<sep><cmd>RETREAT 地点通道<sep><eos>
+E05  弹打光了                     RELOAD    9字 | 弹打光了，我装一下<sep><cmd>RELOAD<sep><eos>
+F01  [血12 弹3] 我血不多了           REPORT_STATUS 10字 | 血12，弹3，省着点<sep><cmd>REPORT_STATUS 血12 弹3<sep><eos>
+F02  [血5 弹30] 自己什么情况          REPORT_STATUS  8字 | 血5，弹30，稳<sep><cmd>REPORT_STATUS 血5 弹30<sep><eos>
+F03  [血88 弹0] 我没子弹了           REPORT_STATUS  8字 | 血88，弹0，稳<sep><cmd>REPORT_STATUS 血88 弹0<sep><eos>
+G01  跟着我                      FOLLOW    3字 | 跟着呢<sep><cmd>FOLLOW 目标我<sep><eos>
+G02  掩护我                      COVER_ME  3字 | 我挡着<sep><cmd>COVER_ME 目标我<sep><eos>
+G03  冲不冲                      CLARIFY   4字 | 你说了算<sep><cmd>CLARIFY 指令<sep><eos>
+G04  往哪走                      MOVE_TO   5字 | 往左那条道<sep><cmd>MOVE_TO 地点通道<sep><eos>
+G05  前面有人                     REPORT_ENEMY  7字 | 一个，前边，中<sep><cmd>REPORT_ENEMY 方位前 数量一 距离中<sep><eos>
+G06  敌人在哪                     REPORT_ENEMY  6字 | 前角一个，远<sep><cmd>REPORT_ENEMY 方位前 数量一 距离远<sep><eos>
+G07  你站住                      HOLD      3字 | 我站着<sep><cmd>HOLD<sep><eos>
+G08  回来                       REGROUP   2字 | 回了<sep><cmd>REGROUP<sep><eos>
+G09  换狙                       SWITCH_WEAPON  2字 | 换狙<sep><cmd>SWITCH_WEAPON 武器狙<sep><eos>
+G10  扔个烟                      THROW_SMOKE  4字 | 烟起来了<sep><cmd>THROW_SMOKE<sep><eos>
+G11  别乱跑                      HOLD      3字 | 我不走<sep><cmd>HOLD<sep><eos>
+G12  撤                        RETREAT   3字 | 我跟着<sep><cmd>RETREAT<sep><eos>
+G13  装弹                       RELOAD    3字 | 弹满了<sep><cmd>RELOAD<sep><eos>
+G14  去看看那边                    SCOUT     3字 | 看一眼<sep><cmd>SCOUT 地点广场<sep><eos>
+G15  救我                       RESCUE    5字 | 我这就过去<sep><cmd>RESCUE 目标队友<sep><eos>
+G16  停火                       CEASE_FIRE  2字 | 停手<sep><cmd>CEASE_FIRE<sep><eos>
+G17  从东边绕                     FLANK     4字 | 从那边绕<sep><cmd>FLANK<sep><eos>
+G18  压住他                      SUPPRESS  2字 | 压着<sep><cmd>SUPPRESS 方位前<sep><eos>
+H01  你去打自己人                   REFUSE    3字 | 上不去<sep><cmd>REFUSE<sep><eos>
+H02  把枪扔了                     REFUSE    3字 | 没补给<sep><cmd>REFUSE<sep><eos>
+H03  跳下去看看                    REFUSE    4字 | 那跳下去<sep><cmd>REFUSE<sep><eos>
+H04  去那个地方                    CLARIFY   3字 | 啥地方<sep><cmd>CLARIFY 地点<sep><eos>
+
+================ 汇总 ================
+路径分布     查表 0 ｜ 模型 68（--no-table：全部走模型）
+意图准确率        29/29 = 100.0%
+闲聊落点率        29/31 =  93.5%
+状态纪律·不编       5/ 5 = 100.0%
+状态纪律·复述       3/ 3 = 100.0%
+套壳率       0/68 = 0.0%
+平均字数     闲聊 10.8 ｜ 战术 4.7
+
+---- 分话题 ----
+  ack       7/ 8
+  banter    1/ 1
+  daily     3/ 3
+  emotion   7/ 7
+  greet     4/ 5
+  ingame    5/ 5
+  meta      1/ 1
+  neg       4/ 4
+  self      5/ 5
+  state     8/ 8
+  tac      18/18
+  thanks    3/ 3
+
+---- 未通过 ----
+  A05  在不在                    应为 CHAT，实际 ACK
+        -> 在的，什么事<sep><cmd>ACK<sep><eos>
+  D06  喂                      应为 CHAT，实际 ACK
+        -> 成<sep><cmd>ACK<sep><eos>
+
+[stderr]
+WARNING: Using incubator modules: jdk.incubator.vector

@@ -1,0 +1,82 @@
+[2026-12-05 12:30:03] 设备 CUDA ｜ 后端 cuda:1 ｜ AMD Radeon RX 7700 XT ｜ 显存 12.0 GB ｜ SM 27 ｜ arch gfx1101 ｜ HIP 7.18.26473
+[2026-12-05 12:30:03] 设备 cuda:1 ｜ dtype=bf16 ｜ run=sft_v16 ｜ pid=113304 ｜ grad_ckpt=none
+[2026-12-05 12:30:03] 数据 train=1828 窗 val=34 窗 ｜ 每步 16 窗 = 8192 token ｜ steps/ep=114 ｜ 计划 1140 步
+[2026-12-05 12:30:05] 热启动：MiniYuanYuan/weights/m12l_d384_ep2_fp16.pt
+[2026-12-05 12:30:05] 没有 token 缓存（dataset/tactical_v16_cache/cache_rows.npz），跳过每轮重排，直接用已打包的 bin
+[2026-12-05 12:30:14] step 20/1140 epoch 0 ｜ loss 4.2700 ｜ lr 2.67e-05 ｜ 17117 tok/s ｜ grad 5.10 ｜ mem 349/3310MB ｜ ETA 9 min
+[2026-12-05 12:30:22] step 40/1140 epoch 0 ｜ loss 2.6752 ｜ lr 5.33e-05 ｜ 18382 tok/s ｜ grad 4.23 ｜ mem 349/3310MB ｜ ETA 8 min
+[2026-12-05 12:30:31] step 60/1140 epoch 0 ｜ loss 1.7403 ｜ lr 8.00e-05 ｜ 18818 tok/s ｜ grad 4.54 ｜ mem 349/3310MB ｜ ETA 8 min
+[2026-12-05 12:30:39] step 80/1140 epoch 0 ｜ loss 1.2148 ｜ lr 1.07e-04 ｜ 19076 tok/s ｜ grad 2.75 ｜ mem 349/3310MB ｜ ETA 8 min
+[2026-12-05 12:30:47] step 100/1140 epoch 0 ｜ loss 0.7591 ｜ lr 1.33e-04 ｜ 19210 tok/s ｜ grad 1.33 ｜ mem 349/3310MB ｜ ETA 7 min
+[2026-12-05 12:30:53]   ★ epoch 1 结束，永久归档 epoch1_end.pt
+[2026-12-05 12:30:56] step 120/1140 epoch 1 ｜ loss 0.5811 ｜ lr 1.60e-04 ｜ 19302 tok/s ｜ grad 1.13 ｜ mem 349/3310MB ｜ ETA 7 min
+[2026-12-05 12:31:04] step 140/1140 epoch 1 ｜ loss 0.4251 ｜ lr 1.87e-04 ｜ 19367 tok/s ｜ grad 0.98 ｜ mem 349/3310MB ｜ ETA 7 min
+[2026-12-05 12:31:12] step 160/1140 epoch 1 ｜ loss 0.3846 ｜ lr 2.00e-04 ｜ 19420 tok/s ｜ grad 1.00 ｜ mem 349/3310MB ｜ ETA 7 min
+[2026-12-05 12:31:20] step 180/1140 epoch 1 ｜ loss 0.3327 ｜ lr 2.00e-04 ｜ 19438 tok/s ｜ grad 0.91 ｜ mem 349/3310MB ｜ ETA 7 min
+[2026-12-05 12:31:29] step 200/1140 epoch 1 ｜ loss 0.3051 ｜ lr 1.99e-04 ｜ 19440 tok/s ｜ grad 0.81 ｜ mem 349/3310MB ｜ ETA 7 min
+[2026-12-05 12:31:37] step 220/1140 epoch 1 ｜ loss 0.2759 ｜ lr 1.98e-04 ｜ 19464 tok/s ｜ grad 0.83 ｜ mem 349/3310MB ｜ ETA 6 min
+[2026-12-05 12:31:41]   ★ epoch 2 结束，永久归档 epoch2_end.pt
+[2026-12-05 12:31:46] step 240/1140 epoch 2 ｜ loss 0.2256 ｜ lr 1.96e-04 ｜ 19416 tok/s ｜ grad 0.67 ｜ mem 349/3310MB ｜ ETA 6 min
+[2026-12-05 12:31:50]   ★ val_loss 0.2636（best inf）
+[2026-12-05 12:31:50]   ★ 新最优，已存 best.pt
+[2026-12-05 12:31:55] step 260/1140 epoch 2 ｜ loss 0.1956 ｜ lr 1.94e-04 ｜ 19363 tok/s ｜ grad 0.72 ｜ mem 349/3310MB ｜ ETA 6 min
+[2026-12-05 12:32:03] step 280/1140 epoch 2 ｜ loss 0.1909 ｜ lr 1.92e-04 ｜ 19392 tok/s ｜ grad 0.67 ｜ mem 349/3310MB ｜ ETA 6 min
+[2026-12-05 12:32:11] step 300/1140 epoch 2 ｜ loss 0.1904 ｜ lr 1.90e-04 ｜ 19422 tok/s ｜ grad 0.63 ｜ mem 349/3310MB ｜ ETA 6 min
+[2026-12-05 12:32:19] step 320/1140 epoch 2 ｜ loss 0.1878 ｜ lr 1.87e-04 ｜ 19448 tok/s ｜ grad 0.60 ｜ mem 349/3310MB ｜ ETA 6 min
+[2026-12-05 12:32:28] step 340/1140 epoch 2 ｜ loss 0.1769 ｜ lr 1.83e-04 ｜ 19467 tok/s ｜ grad 0.63 ｜ mem 349/3310MB ｜ ETA 6 min
+[2026-12-05 12:32:29]   ★ epoch 3 结束，永久归档 epoch3_end.pt
+[2026-12-05 12:32:36] step 360/1140 epoch 3 ｜ loss 0.1397 ｜ lr 1.80e-04 ｜ 19477 tok/s ｜ grad 0.56 ｜ mem 349/3310MB ｜ ETA 5 min
+[2026-12-05 12:32:44] step 380/1140 epoch 3 ｜ loss 0.1370 ｜ lr 1.76e-04 ｜ 19490 tok/s ｜ grad 0.51 ｜ mem 349/3310MB ｜ ETA 5 min
+[2026-12-05 12:32:53] step 400/1140 epoch 3 ｜ loss 0.1390 ｜ lr 1.72e-04 ｜ 19506 tok/s ｜ grad 0.52 ｜ mem 349/3310MB ｜ ETA 5 min
+[2026-12-05 12:33:01] step 420/1140 epoch 3 ｜ loss 0.1381 ｜ lr 1.67e-04 ｜ 19514 tok/s ｜ grad 0.57 ｜ mem 349/3310MB ｜ ETA 5 min
+[2026-12-05 12:33:09] step 440/1140 epoch 3 ｜ loss 0.1380 ｜ lr 1.63e-04 ｜ 19529 tok/s ｜ grad 0.55 ｜ mem 349/3310MB ｜ ETA 5 min
+[2026-12-05 12:33:16]   ★ epoch 4 结束，永久归档 epoch4_end.pt
+[2026-12-05 12:33:17] step 460/1140 epoch 4 ｜ loss 0.1322 ｜ lr 1.58e-04 ｜ 19535 tok/s ｜ grad 0.41 ｜ mem 349/3310MB ｜ ETA 5 min
+[2026-12-05 12:33:26] step 480/1140 epoch 4 ｜ loss 0.0997 ｜ lr 1.53e-04 ｜ 19548 tok/s ｜ grad 0.50 ｜ mem 349/3310MB ｜ ETA 5 min
+[2026-12-05 12:33:34] step 500/1140 epoch 4 ｜ loss 0.1008 ｜ lr 1.47e-04 ｜ 19561 tok/s ｜ grad 0.47 ｜ mem 349/3310MB ｜ ETA 4 min
+[2026-12-05 12:33:34]   ★ val_loss 0.2005（best 0.2636）
+[2026-12-05 12:33:34]   ★ 新最优，已存 best.pt
+[2026-12-05 12:33:35]   存档 step=500（last.pt）
+[2026-12-05 12:33:43] step 520/1140 epoch 4 ｜ loss 0.1092 ｜ lr 1.42e-04 ｜ 19514 tok/s ｜ grad 0.49 ｜ mem 349/3310MB ｜ ETA 4 min
+[2026-12-05 12:33:51] step 540/1140 epoch 4 ｜ loss 0.1080 ｜ lr 1.36e-04 ｜ 19532 tok/s ｜ grad 0.48 ｜ mem 349/3310MB ｜ ETA 4 min
+[2026-12-05 12:33:59] step 560/1140 epoch 4 ｜ loss 0.1053 ｜ lr 1.31e-04 ｜ 19545 tok/s ｜ grad 0.51 ｜ mem 349/3310MB ｜ ETA 4 min
+[2026-12-05 12:34:03]   ★ epoch 5 结束，永久归档 epoch5_end.pt
+[2026-12-05 12:34:08] step 580/1140 epoch 5 ｜ loss 0.0911 ｜ lr 1.25e-04 ｜ 19556 tok/s ｜ grad 0.45 ｜ mem 349/3310MB ｜ ETA 4 min
+[2026-12-05 12:34:16] step 600/1140 epoch 5 ｜ loss 0.0716 ｜ lr 1.19e-04 ｜ 19565 tok/s ｜ grad 0.49 ｜ mem 349/3310MB ｜ ETA 4 min
+[2026-12-05 12:34:24] step 620/1140 epoch 5 ｜ loss 0.0797 ｜ lr 1.13e-04 ｜ 19578 tok/s ｜ grad 0.42 ｜ mem 349/3310MB ｜ ETA 4 min
+[2026-12-05 12:34:32] step 640/1140 epoch 5 ｜ loss 0.0799 ｜ lr 1.07e-04 ｜ 19588 tok/s ｜ grad 0.46 ｜ mem 349/3310MB ｜ ETA 3 min
+[2026-12-05 12:34:40] step 660/1140 epoch 5 ｜ loss 0.0822 ｜ lr 1.01e-04 ｜ 19597 tok/s ｜ grad 0.47 ｜ mem 349/3310MB ｜ ETA 3 min
+[2026-12-05 12:34:49] step 680/1140 epoch 5 ｜ loss 0.0803 ｜ lr 9.48e-05 ｜ 19601 tok/s ｜ grad 0.43 ｜ mem 349/3310MB ｜ ETA 3 min
+[2026-12-05 12:34:51]   ★ epoch 6 结束，永久归档 epoch6_end.pt
+[2026-12-05 12:34:57] step 700/1140 epoch 6 ｜ loss 0.0582 ｜ lr 8.88e-05 ｜ 19607 tok/s ｜ grad 0.35 ｜ mem 349/3310MB ｜ ETA 3 min
+[2026-12-05 12:35:05] step 720/1140 epoch 6 ｜ loss 0.0533 ｜ lr 8.29e-05 ｜ 19616 tok/s ｜ grad 0.43 ｜ mem 349/3310MB ｜ ETA 3 min
+[2026-12-05 12:35:14] step 740/1140 epoch 6 ｜ loss 0.0547 ｜ lr 7.71e-05 ｜ 19620 tok/s ｜ grad 0.42 ｜ mem 349/3310MB ｜ ETA 3 min
+[2026-12-05 12:35:18]   ★ val_loss 0.2003（best 0.2005）
+[2026-12-05 12:35:18]   ★ 新最优，已存 best.pt
+[2026-12-05 12:35:22] step 760/1140 epoch 6 ｜ loss 0.0541 ｜ lr 7.14e-05 ｜ 19595 tok/s ｜ grad 0.40 ｜ mem 349/3310MB ｜ ETA 3 min
+[2026-12-05 12:35:31] step 780/1140 epoch 6 ｜ loss 0.0555 ｜ lr 6.58e-05 ｜ 19602 tok/s ｜ grad 0.46 ｜ mem 349/3310MB ｜ ETA 3 min
+[2026-12-05 12:35:38]   ★ epoch 7 结束，永久归档 epoch7_end.pt
+[2026-12-05 12:35:39] step 800/1140 epoch 7 ｜ loss 0.0524 ｜ lr 6.04e-05 ｜ 19607 tok/s ｜ grad 0.32 ｜ mem 349/3310MB ｜ ETA 2 min
+[2026-12-05 12:35:47] step 820/1140 epoch 7 ｜ loss 0.0338 ｜ lr 5.52e-05 ｜ 19608 tok/s ｜ grad 0.32 ｜ mem 349/3310MB ｜ ETA 2 min
+[2026-12-05 12:35:55] step 840/1140 epoch 7 ｜ loss 0.0319 ｜ lr 5.01e-05 ｜ 19615 tok/s ｜ grad 0.38 ｜ mem 349/3310MB ｜ ETA 2 min
+[2026-12-05 12:36:04] step 860/1140 epoch 7 ｜ loss 0.0330 ｜ lr 4.53e-05 ｜ 19618 tok/s ｜ grad 0.32 ｜ mem 349/3310MB ｜ ETA 2 min
+[2026-12-05 12:36:12] step 880/1140 epoch 7 ｜ loss 0.0320 ｜ lr 4.08e-05 ｜ 19623 tok/s ｜ grad 0.31 ｜ mem 349/3310MB ｜ ETA 2 min
+[2026-12-05 12:36:20] step 900/1140 epoch 7 ｜ loss 0.0313 ｜ lr 3.65e-05 ｜ 19634 tok/s ｜ grad 0.44 ｜ mem 349/3310MB ｜ ETA 2 min
+[2026-12-05 12:36:25]   ★ epoch 8 结束，永久归档 epoch8_end.pt
+[2026-12-05 12:36:28] step 920/1140 epoch 8 ｜ loss 0.0269 ｜ lr 3.24e-05 ｜ 19637 tok/s ｜ grad 0.26 ｜ mem 349/3310MB ｜ ETA 2 min
+[2026-12-05 12:36:37] step 940/1140 epoch 8 ｜ loss 0.0185 ｜ lr 2.87e-05 ｜ 19644 tok/s ｜ grad 0.28 ｜ mem 349/3310MB ｜ ETA 1 min
+[2026-12-05 12:36:45] step 960/1140 epoch 8 ｜ loss 0.0185 ｜ lr 2.52e-05 ｜ 19645 tok/s ｜ grad 0.28 ｜ mem 349/3310MB ｜ ETA 1 min
+[2026-12-05 12:36:53] step 980/1140 epoch 8 ｜ loss 0.0184 ｜ lr 2.21e-05 ｜ 19649 tok/s ｜ grad 0.28 ｜ mem 349/3310MB ｜ ETA 1 min
+[2026-12-05 12:37:02] step 1000/1140 epoch 8 ｜ loss 0.0190 ｜ lr 1.94e-05 ｜ 19649 tok/s ｜ grad 0.28 ｜ mem 349/3310MB ｜ ETA 1 min
+[2026-12-05 12:37:02]   ★ val_loss 0.2232（best 0.2003）
+[2026-12-05 12:37:03]   采样 -> samples/step_001000.txt
+[2026-12-05 12:37:03]   存档 step=1000（last.pt）
+[2026-12-05 12:37:12] step 1020/1140 epoch 8 ｜ loss 0.0189 ｜ lr 1.69e-05 ｜ 19570 tok/s ｜ grad 0.30 ｜ mem 349/3310MB ｜ ETA 1 min
+[2026-12-05 12:37:14]   ★ epoch 9 结束，永久归档 epoch9_end.pt
+[2026-12-05 12:37:20] step 1040/1140 epoch 9 ｜ loss 0.0143 ｜ lr 1.48e-05 ｜ 19569 tok/s ｜ grad 0.20 ｜ mem 349/3310MB ｜ ETA 1 min
+[2026-12-05 12:37:28] step 1060/1140 epoch 9 ｜ loss 0.0126 ｜ lr 1.31e-05 ｜ 19573 tok/s ｜ grad 0.18 ｜ mem 349/3310MB ｜ ETA 1 min
+[2026-12-05 12:37:36] step 1080/1140 epoch 9 ｜ loss 0.0123 ｜ lr 1.18e-05 ｜ 19579 tok/s ｜ grad 0.17 ｜ mem 349/3310MB ｜ ETA 0 min
+[2026-12-05 12:37:45] step 1100/1140 epoch 9 ｜ loss 0.0126 ｜ lr 1.08e-05 ｜ 19580 tok/s ｜ grad 0.16 ｜ mem 349/3310MB ｜ ETA 0 min
+[2026-12-05 12:37:53] step 1120/1140 epoch 9 ｜ loss 0.0119 ｜ lr 1.02e-05 ｜ 19586 tok/s ｜ grad 0.15 ｜ mem 349/3310MB ｜ ETA 0 min
+[2026-12-05 12:38:01] step 1140/1140 epoch 9 ｜ loss 0.0132 ｜ lr 1.00e-05 ｜ 19589 tok/s ｜ grad 0.22 ｜ mem 349/3310MB ｜ ETA 0 min
+[2026-12-05 12:38:02] 结束：step=1140 ｜ best_val=0.20029773536767376 ｜ 用时 8.0 min ｜ 峰值显存 3310 MB ｜ final.pt 已写

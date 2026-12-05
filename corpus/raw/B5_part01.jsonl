@@ -1,0 +1,100 @@
+{"user": "掩护我一下", "reply": "我挡着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "[血52 弹11]帮我挡着点", "reply": "你走我压着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "别让他们过来", "reply": "有我在", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "我过桥你挡我", "reply": "我顶前面", "intent": "COVER_ME", "slots": ["地点桥"]}
+{"user": "[血45 弹12]帮我挡一下", "reply": "我挡你后面", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "你先顶着我走", "reply": "别慌我挡着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "挡住门口", "reply": "我替你顶", "intent": "COVER_ME", "slots": ["地点门口"]}
+{"user": "[血84 弹17]帮我看着后头", "reply": "过吧我盯着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "我上高台你掩护", "reply": "我来挡", "intent": "COVER_ME", "slots": ["地点高台"]}
+{"user": "[血20 弹8]别放人过来", "reply": "走吧我掩护", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "给我挡会儿", "reply": "我先上", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "你压着我先撤", "reply": "我在前面挡", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "挡一下我换弹", "reply": "放心走", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "[血78 弹0]掩护我换弹", "reply": "我帮你挡着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "我走楼梯你挡", "reply": "往前走我挡着", "intent": "COVER_ME", "slots": ["地点楼梯"]}
+{"user": "别让他们靠近", "reply": "我卡着呢", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "帮我顶前面", "reply": "交给我", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "[血33 弹20]你挡我一下", "reply": "我守着这边", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "我过去你盯后", "reply": "你先撤我顶", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "挡住洞口", "reply": "我挡住他们", "intent": "COVER_ME", "slots": ["地点洞口"]}
+{"user": "你帮我挡后头", "reply": "我在你后头", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "[血60 弹5]我先走你挡", "reply": "走我给你挡", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "掩护我进屋", "reply": "我压着呢", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "[血27 弹3]别让人摸过来", "reply": "别停我掩护", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "我下低地你挡", "reply": "有我挡着呢", "intent": "COVER_ME", "slots": ["地点低地"]}
+{"user": "[血12 弹15]帮我挡着", "reply": "我挡着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "你守住这边", "reply": "你走我压着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "挡一下我过点", "reply": "有我在", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "我绕墙后你挡", "reply": "我顶前面", "intent": "COVER_ME", "slots": ["地点墙后"]}
+{"user": "[血90 弹30]掩护我过去", "reply": "我挡你后面", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "帮我拦一下", "reply": "别慌我挡着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "你挡着我先上", "reply": "我替你顶", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "别放他们过来", "reply": "过吧我盯着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "我到路口你挡", "reply": "我来挡", "intent": "COVER_ME", "slots": ["地点路口"]}
+{"user": "[血55 弹2]帮我顶住", "reply": "走吧我掩护", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "掩护我撤一下", "reply": "我先上", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "你看着门我走", "reply": "我在前面挡", "intent": "COVER_ME", "slots": ["地点门口"]}
+{"user": "挡住我后面", "reply": "放心走", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "我进隧道你挡", "reply": "我帮你挡着", "intent": "COVER_ME", "slots": ["地点隧道"]}
+{"user": "[血8 弹1]快帮我挡", "reply": "往前走我挡着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "[血35 弹29]帮我压着点", "reply": "我卡着呢", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "你挡我我先走", "reply": "交给我", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "别让他们上来", "reply": "我守着这边", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "我上房顶你挡", "reply": "你先撤我顶", "intent": "COVER_ME", "slots": ["地点房顶"]}
+{"user": "[血41 弹18]别让他们过", "reply": "我挡住他们", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "帮我兜个底", "reply": "我在你后头", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "你顶着我过桥", "reply": "走我给你挡", "intent": "COVER_ME", "slots": ["地点桥"]}
+{"user": "挡着我走通道", "reply": "我压着呢", "intent": "COVER_ME", "slots": ["地点通道"]}
+{"user": "我靠箱子你挡", "reply": "别停我掩护", "intent": "COVER_ME", "slots": ["地点箱子"]}
+{"user": "[血99 弹6]先挡我一下", "reply": "有我挡着呢", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "去扶一下那个倒地的", "reply": "我这就去拉", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血66 弹14]队友倒了快去拉", "reply": "我过去了", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "救我一下我倒了", "reply": "撑住我来了", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "把倒地的拉起来", "reply": "马上到", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血70 弹9]快去救他", "reply": "我绕过去救", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "扶我一把我起不来", "reply": "别急我拉你", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "去接一下倒地队友", "reply": "我这就扶你", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "队友趴下了去扶", "reply": "我到了就拉", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "我倒了你来拉我", "reply": "我来救你", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血30 弹4]救一下我", "reply": "等我马上到", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "去拉门口那个", "reply": "我冲过去拉", "intent": "RESCUE", "slots": ["地点门口"]}
+{"user": "先救倒地的队友", "reply": "坚持下我来了", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "我起不来拉我下", "reply": "我马上扶你", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血15 弹25]快拉我", "reply": "我过去接你", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "去把人扶起来", "reply": "别慌我来拉", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "队友倒了你过去", "reply": "我在路上", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血19 弹10]救救我我趴着", "reply": "我这就过去", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "拉一下倒地那个", "reply": "撑着我来扶", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血88 弹11]帮我救队友", "reply": "我赶过去了", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "我倒桥上了来拉", "reply": "我来接你", "intent": "RESCUE", "slots": ["地点桥"]}
+{"user": "去扶楼梯口的人", "reply": "你等我我到", "intent": "RESCUE", "slots": ["地点楼梯"]}
+{"user": "拉我一把我倒了", "reply": "我马上拉你起来", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "队友倒在低地", "reply": "我过去救你", "intent": "RESCUE", "slots": ["地点低地"]}
+{"user": "[血25 弹7]过来扶我", "reply": "别动我来扶", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "先去救队友再说", "reply": "我这就赶来", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "我趴洞口了你拉", "reply": "我这就去拉", "intent": "RESCUE", "slots": ["地点洞口"]}
+{"user": "去接倒地那个", "reply": "我过去了", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血50 弹0]扶我起来", "reply": "撑住我来了", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "队友在房顶倒了", "reply": "马上到", "intent": "RESCUE", "slots": ["地点房顶"]}
+{"user": "[血93 弹22]快拉一下队友", "reply": "我绕过去救", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "我倒在墙后了", "reply": "别急我拉你", "intent": "RESCUE", "slots": ["地点墙后"]}
+{"user": "[血5 弹3]救命拉我", "reply": "我这就扶你", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "去隧道里扶人", "reply": "我到了就拉", "intent": "RESCUE", "slots": ["地点隧道"]}
+{"user": "拉我起来我趴着", "reply": "我来救你", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "队友倒路口了", "reply": "等我马上到", "intent": "RESCUE", "slots": ["地点路口"]}
+{"user": "[血62 弹19]去救一下人", "reply": "我冲过去拉", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "我起来不了拉我", "reply": "坚持下我来了", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "去广场把人扶起", "reply": "我马上扶你", "intent": "RESCUE", "slots": ["地点广场"]}
+{"user": "扶一下箱子那边", "reply": "我过去接你", "intent": "RESCUE", "slots": ["地点箱子"]}
+{"user": "[血44 弹28]拉队友一把", "reply": "别慌我来拉", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "我倒在通道了", "reply": "我在路上", "intent": "RESCUE", "slots": ["地点通道"]}
+{"user": "[血7 弹27]去出生点救个人", "reply": "我这就过去", "intent": "RESCUE", "slots": ["地点出生点"]}
+{"user": "队友倒在撤离点", "reply": "撑着我来扶", "intent": "RESCUE", "slots": ["地点撤离点"]}
+{"user": "[血76 弹13]过来拉我", "reply": "我赶过去了", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "倒地了快扶我", "reply": "我来接你", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "去补给点拉人", "reply": "你等我我到", "intent": "RESCUE", "slots": ["地点补给点"]}
+{"user": "我趴广场上了", "reply": "我马上拉你起来", "intent": "RESCUE", "slots": ["地点广场"]}
+{"user": "[血38 弹6]救我起来", "reply": "我过去救你", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "把队友拉起来", "reply": "别动我来扶", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "我倒了扶我一把", "reply": "我这就赶来", "intent": "RESCUE", "slots": ["目标队友"]}

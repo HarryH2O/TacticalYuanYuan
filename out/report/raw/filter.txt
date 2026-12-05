@@ -1,0 +1,32 @@
+== 应全部不入历史 ==
+  [救我]       -> record(ok)
+  [救我]       -> record(ok)
+  [救我]       -> skip(刷屏 x3)
+  [救我]       -> skip(刷屏 x4)
+  [啊啊啊啊]     -> skip(无意义输入)
+  [asdfgh]   -> skip(无意义输入)
+  [。。。]      -> skip(空输入)
+  [!!!]      -> skip(空输入)
+  [1111]     -> skip(无意义输入)
+  []         -> skip(空输入)
+== 正常战术句应入历史 ==
+  东北那边几个人          -> record(ok)
+  多远               -> record(ok)
+  打他们              -> record(ok)
+  我血不多了，掩护我        -> record(ok)
+  先退一下             -> record(ok)
+  路口集合             -> record(ok)
+  谁还有烟             -> record(ok)
+  跟我上              -> record(ok)
+  掩护我              -> record(ok)
+  救我               -> record(ok)
+== 重复 2 次仍记录，第 3 次起拒绝 ==
+  第1次 -> record(ok)
+  第2次 -> record(ok)
+  第3次 -> skip(刷屏 x3)
+  第4次 -> skip(刷屏 x4)
+
+spam 误记 2 ｜ 正常句漏记 0
+
+[stderr]
+WARNING: Using incubator modules: jdk.incubator.vector

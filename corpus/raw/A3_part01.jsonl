@@ -1,0 +1,100 @@
+{"user": "[血63 弹12] 你上去看看", "reply": "我上去", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "台上有人吗", "reply": "我瞄一眼", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "高处那个位谁占", "reply": "我先上去", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血42 弹8] 上面给我占住", "reply": "这就到", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "能不能顶上去一趟", "reply": "行", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "那啥，上面先别下来", "reply": "知道了", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血88 弹20] 你先上去，我随后", "reply": "后面跟上", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "上面啥情况", "reply": "我过去看看", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血27 弹3] 快，顶上去", "reply": "催啥，马上", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "帮我看一眼台上", "reply": "我盯着", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "你上高处蹲着", "reply": "好的", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血55 弹15] 上面我去，你别动", "reply": "我上去", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "上面能站人不", "reply": "我上去看看", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "上去以后喊一声", "reply": "到点喊我", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血33 弹6] 台上不稳，你小心上去", "reply": "踩稳了再上", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "高处等我，马上", "reply": "马上来", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "我数三下，上面见", "reply": "上面见", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "上面缺人，你去补", "reply": "我跟着来", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "台上那位置，让给我", "reply": "行", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血12 弹1] 台上撑不住了，我来换你", "reply": "我上去", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血51 弹9] 你下去看看", "reply": "我马上下去", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "坑里有没有人", "reply": "我先探路", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "底下那波谁管", "reply": "我盯着", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "[血39 弹7] 下面给我守着", "reply": "这就下来", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "能不能下低处一趟", "reply": "行", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "那啥，坑里先别上来", "reply": "知道了", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "[血64 弹18] 你先下去，我跟着", "reply": "跟着我走", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "下面啥动静", "reply": "我过去看看", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "[血20 弹2] 快，跳坑里", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "帮我瞄一眼底下", "reply": "看一下就走", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "你到低处蹲好", "reply": "好的", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "[血77 弹21] 下面我先下，你别急着跟", "reply": "我马上下去", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "坑里能藏人不", "reply": "我在下面", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "下去以后别出声", "reply": "知道了", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "[血45 弹11] 底下太深，你慢点下", "reply": "下不去", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "低处等我，马上", "reply": "这就来", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "我数三下，坑里见", "reply": "坑里见", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "下面还差个位置，你去站", "reply": "稍等", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "底下那条道，你去看看", "reply": "我绕一下", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "[血31 弹13] 下不去就喊我", "reply": "下不去", "intent": "MOVE_TO", "slots": ["地点低地"]}
+{"user": "[血60 弹11] 你去楼梯口守着", "reply": "从梯子那边绕", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "梯子那有人守没", "reply": "我在梯子那", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "楼梯边谁在那", "reply": "我盯着", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "[血49 弹6] 楼梯口给我卡住", "reply": "走楼梯", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "能不能去梯子那看看", "reply": "楼梯口见", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "那啥，楼梯口别空着", "reply": "好嘞", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "[血81 弹19] 你先上楼梯口，我跟着", "reply": "后面跟上", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "梯子那啥情况", "reply": "绕楼梯上来", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "[血18 弹3] 快，到楼梯边来", "reply": "这就过去", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "帮我看一下楼梯口", "reply": "我瞄一眼", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "你上梯子那候着", "reply": "等着，我就来", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "[血72 弹14] 楼梯口我去，你守边上", "reply": "从梯子那边绕", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "楼梯口能过人不", "reply": "过不去，我找路", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "上去以后沿着楼梯边走", "reply": "往上走", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "[血36 弹5] 梯子那滑，你踩稳了再上", "reply": "踩稳了再上", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "先在楼梯边候着，别动", "reply": "好，不动", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "走，梯子那碰头", "reply": "来了", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "楼梯口要人，你去站着", "reply": "等下，我来", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "梯子那道口，你看着点", "reply": "我看着呢", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "[血29 弹2] 上楼梯碰见人就喊", "reply": "到点喊我", "intent": "MOVE_TO", "slots": ["地点楼梯"]}
+{"user": "[血57 弹13] 你去门那看看", "reply": "我去门口", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "大门外头有人没", "reply": "我在这", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "门口那块谁守着", "reply": "我守着门口", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "[血43 弹9] 门那给我看住", "reply": "门那等我", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "能不能到门口那块站会", "reply": "稍等", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "那啥，大门先别关", "reply": "先别关，我看着", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "[血85 弹22] 你先去门那，我跟着上", "reply": "马上来", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "门口那块啥动静", "reply": "过去啦", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "[血22 弹4] 快，大门那来人", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "帮我瞅一眼门那", "reply": "我瞄一眼", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "你到门口那块候着", "reply": "好的", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "[血74 弹16] 门那我守，你往边上让", "reply": "我去门口", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "大门能开不", "reply": "开不了，卡住了", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "出门以后在门那等", "reply": "大门前见", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "[血40 弹7] 门口那块空，你绕着走", "reply": "我绕一下", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "门那先别急，我跟着", "reply": "后面跟上", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "走，门口那块碰头", "reply": "来了", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "门那还差人，你去补", "reply": "我去门口", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "门口那条道，你盯着", "reply": "看着呢，放心", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "[血34 弹5] 大门要开了，你注意", "reply": "好嘞", "intent": "MOVE_TO", "slots": ["地点门口"]}
+{"user": "[血62 弹10] 你上屋顶看看", "reply": "我爬上去", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "顶上有人蹲没", "reply": "我在房顶", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "房顶那块谁去了", "reply": "我上房顶", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "[血46 弹8] 屋顶给我占着", "reply": "这就到", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "能不能爬上顶上看一眼", "reply": "可以，等我", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "那啥，房顶那块先别下来", "reply": "好，我不动", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "[血79 弹17] 你先上屋顶，我紧跟着", "reply": "我跟着上", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "顶上啥情况", "reply": "顶上视野好", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "[血19 弹3] 快，往屋顶爬", "reply": "催啥，马上", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "帮我瞄一眼房顶那块", "reply": "我上去看看", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "你上顶上蹲好", "reply": "上去蹲着", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "[血69 弹23] 屋顶我去，你别上", "reply": "我爬上去", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "房顶那块能站人不", "reply": "站得下，来吧", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "上去以后在顶上趴着", "reply": "我先上去", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "[血37 弹6] 顶上滑，你踩稳再走", "reply": "踩稳了再上", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "顶上先别动，我过来", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "走，房顶那块碰头", "reply": "屋顶见", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "顶上还差人，你去填", "reply": "我上房顶", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "屋顶那条边，你看着点", "reply": "我看着呢", "intent": "MOVE_TO", "slots": ["地点房顶"]}
+{"user": "[血28 弹2] 屋顶要是不稳就回来说", "reply": "不行，卡住了", "intent": "MOVE_TO", "slots": ["地点房顶"]}

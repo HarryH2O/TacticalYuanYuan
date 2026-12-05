@@ -1,0 +1,100 @@
+{"user": "往西南边扔雷", "reply": "过去炸了", "intent": "THROW_FRAG", "slots": ["方位西南"]}
+{"user": "[血50 弹2] 往西南打", "reply": "我压那", "intent": "SUPPRESS", "slots": ["方位西南"]}
+{"user": "[血42 弹3] 要闪", "reply": "没闪了", "intent": "REFUSE", "slots": []}
+{"user": "往箱子扔个烟挡着", "reply": "烟到位", "intent": "THROW_SMOKE", "slots": ["地点箱子"]}
+{"user": "往南边打", "reply": "打呢", "intent": "SUPPRESS", "slots": ["方位南"]}
+{"user": "我起不来了拉我", "reply": "这就过来", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血15 弹0] 来把手枪", "reply": "没那把", "intent": "REFUSE", "slots": []}
+{"user": "[血28 弹0] 帮忙拉我一下", "reply": "我过去", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血6 弹5] 顶着别退", "reply": "交给我", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "往西北扔雷", "reply": "轰", "intent": "THROW_FRAG", "slots": ["方位西北"]}
+{"user": "[血60 弹5] 往洞口扔个烟", "reply": "烟到位了", "intent": "THROW_SMOKE", "slots": ["地点洞口"]}
+{"user": "再补一次弹", "reply": "我换", "intent": "RELOAD", "slots": []}
+{"user": "盯东北方向", "reply": "打呢", "intent": "SUPPRESS", "slots": ["方位东北"]}
+{"user": "[血50 弹15] 掩护", "reply": "我顶着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "拽我一把", "reply": "这就过来", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血10 弹5] 往开阔地丢烟", "reply": "烟到位了", "intent": "THROW_SMOKE", "slots": ["地点开阔地"]}
+{"user": "往那边封闪", "reply": "哪边打", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "[血88 弹3] 东北边给个烟", "reply": "烟起了", "intent": "THROW_SMOKE", "slots": ["方位东北"]}
+{"user": "再补个弹", "reply": "我换", "intent": "RELOAD", "slots": []}
+{"user": "[血20 弹30] 上房顶爬", "reply": "下不去", "intent": "REFUSE", "slots": []}
+{"user": "拉那个人", "reply": "救谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "[血18 弹3] 往后打", "reply": "我压住这边", "intent": "SUPPRESS", "slots": ["方位后"]}
+{"user": "救人", "reply": "救人", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血20 弹2] 去拉队友", "reply": "别动我来", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血3 弹2] 去救", "reply": "血太少去不了", "intent": "REFUSE", "slots": []}
+{"user": "[血91 弹3] 翻过去", "reply": "办不到", "intent": "REFUSE", "slots": []}
+{"user": "数不清", "reply": "报不了人数", "intent": "REFUSE", "slots": []}
+{"user": "往西北盯着", "reply": "盯死了", "intent": "SUPPRESS", "slots": ["方位西北"]}
+{"user": "[血18 弹0] 护我一下", "reply": "掩护你", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "上个子弹", "reply": "换弹马上好", "intent": "RELOAD", "slots": []}
+{"user": "后边扔雷", "reply": "丢出去了", "intent": "THROW_FRAG", "slots": ["方位后"]}
+{"user": "[血7 弹20] 去哪个位置", "reply": "哪个点", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "先帮我挡", "reply": "我掩护你", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "给我压东边", "reply": "压着呢放心", "intent": "SUPPRESS", "slots": ["方位东"]}
+{"user": "给我扶一下", "reply": "撑住", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "重新填弹", "reply": "补好了", "intent": "RELOAD", "slots": []}
+{"user": "给出生点扔烟", "reply": "封好了", "intent": "THROW_SMOKE", "slots": ["地点出生点"]}
+{"user": "去那个点", "reply": "具体点", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "扶那个人起来", "reply": "帮谁", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "看对面几个", "reply": "数不了", "intent": "REFUSE", "slots": []}
+{"user": "往东扔雷", "reply": "雷出去了", "intent": "THROW_FRAG", "slots": ["方位东"]}
+{"user": "[血30 弹1] 给我往洞口扔雷", "reply": "雷到了", "intent": "THROW_FRAG", "slots": ["地点洞口"]}
+{"user": "[血9 弹30] 往那面打", "reply": "说下方位", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "帮我掩护", "reply": "交给我", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "把弹补满", "reply": "弹满了", "intent": "RELOAD", "slots": []}
+{"user": "帮一下那个人", "reply": "救哪个", "intent": "CLARIFY", "slots": ["目标"]}
+{"user": "去那边的那个地方", "reply": "点在哪", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "往房顶扔个烟挡着", "reply": "扔过去了", "intent": "THROW_SMOKE", "slots": ["地点房顶"]}
+{"user": "去那个房", "reply": "具体点", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "扔我个雷", "reply": "没雷了", "intent": "REFUSE", "slots": []}
+{"user": "[血8 弹25] 血太低了不救", "reply": "血太低不敢去", "intent": "REFUSE", "slots": []}
+{"user": "朝那边扔烟", "reply": "哪个方向", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "帮我往东北丢烟", "reply": "给烟了", "intent": "THROW_SMOKE", "slots": ["方位东北"]}
+{"user": "[血10 弹1] 隧道扔雷", "reply": "雷到位", "intent": "THROW_FRAG", "slots": ["地点隧道"]}
+{"user": "来拉我", "reply": "快了马上到", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "[血22 弹20] 你压西面", "reply": "我打呢", "intent": "SUPPRESS", "slots": ["方位西"]}
+{"user": "雷扔通道", "reply": "雷出去了", "intent": "THROW_FRAG", "slots": ["地点通道"]}
+{"user": "掩护我贴墙", "reply": "我护着你", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "[血9 弹15] 你压西南边", "reply": "我看着", "intent": "SUPPRESS", "slots": ["方位西南"]}
+{"user": "[血22 弹3] 前边炸一下", "reply": "丢过去了", "intent": "THROW_FRAG", "slots": ["方位前"]}
+{"user": "往那边丢闪", "reply": "哪边扔", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "去那边弄下", "reply": "说清楚", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "你掩护着我上", "reply": "放心我挡着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "啥意思", "reply": "没听清", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "顶着我冲", "reply": "我拦着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "那边搞一下", "reply": "啥意思", "intent": "CLARIFY", "slots": ["指令"]}
+{"user": "坐标报一下", "reply": "给不了精确位置", "intent": "REFUSE", "slots": []}
+{"user": "丢个雷", "reply": "扔完了", "intent": "REFUSE", "slots": []}
+{"user": "压着我上", "reply": "我盯着", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "往楼梯扔个烟挡着", "reply": "封上了", "intent": "THROW_SMOKE", "slots": ["地点楼梯"]}
+{"user": "[血91 弹10] 烟扔广场", "reply": "烟封住了", "intent": "THROW_SMOKE", "slots": ["地点广场"]}
+{"user": "[血9 弹0] 扶我一把", "reply": "马上到", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "别开枪了先", "reply": "停火说一声", "intent": "CEASE_FIRE", "slots": []}
+{"user": "往那头打", "reply": "哪个方向打", "intent": "CLARIFY", "slots": ["方位"]}
+{"user": "先挡我一下", "reply": "跟着我我挡", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "往左封个烟", "reply": "过去了", "intent": "THROW_SMOKE", "slots": ["方位左"]}
+{"user": "南边扔烟", "reply": "封好了", "intent": "THROW_SMOKE", "slots": ["方位南"]}
+{"user": "[血25 弹30] 弹匣空了", "reply": "换着呢", "intent": "RELOAD", "slots": []}
+{"user": "帮我扛着", "reply": "我罩着你", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "你换子弹", "reply": "在换", "intent": "RELOAD", "slots": []}
+{"user": "帮我换弹", "reply": "换好了走", "intent": "RELOAD", "slots": []}
+{"user": "换子弹", "reply": "换弹呢马上", "intent": "RELOAD", "slots": []}
+{"user": "[血5 弹30] 挡一下", "reply": "我罩着你", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "帮我压右边", "reply": "我瞄着", "intent": "SUPPRESS", "slots": ["方位右"]}
+{"user": "上冲锋", "reply": "用上冲锋了", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "换弹匣", "reply": "换弹马上好", "intent": "RELOAD", "slots": []}
+{"user": "[血75 弹25] 往前压", "reply": "压着别动", "intent": "SUPPRESS", "slots": ["方位前"]}
+{"user": "[血25 弹25] 给我拉一把", "reply": "我来了别慌", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "往低地丢闪", "reply": "闪到位", "intent": "THROW_FLASH", "slots": ["地点低地"]}
+{"user": "[血6 弹5] 东南边扔闪", "reply": "丢闪了", "intent": "THROW_FLASH", "slots": ["方位东南"]}
+{"user": "[血42 弹10] 我跟在你后面", "reply": "靠我", "intent": "COVER_ME", "slots": ["目标我"]}
+{"user": "翻墙过去", "reply": "做不到", "intent": "REFUSE", "slots": []}
+{"user": "[血10 弹1] 压住东北面", "reply": "压住了", "intent": "SUPPRESS", "slots": ["方位东北"]}
+{"user": "[血91 弹20] 帮我往南扔闪", "reply": "闪过去了你上", "intent": "THROW_FLASH", "slots": ["方位南"]}
+{"user": "[血28 弹15] 跳楼", "reply": "上不去", "intent": "REFUSE", "slots": []}
+{"user": "往南扔雷", "reply": "雷到位", "intent": "THROW_FRAG", "slots": ["方位南"]}
+{"user": "去哪来着", "reply": "点在哪", "intent": "CLARIFY", "slots": ["地点"]}
+{"user": "[血30 弹10] 往西扔个烟", "reply": "烟封住了", "intent": "THROW_SMOKE", "slots": ["方位西"]}
+{"user": "帮个忙扶我", "reply": "我拉你起来", "intent": "RESCUE", "slots": ["目标队友"]}
+{"user": "先挡我", "reply": "上吧我顶着", "intent": "COVER_ME", "slots": ["目标我"]}

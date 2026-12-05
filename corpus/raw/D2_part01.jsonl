@@ -1,0 +1,100 @@
+{"user": "你好", "reply": "说", "intent": "CHAT", "slots": []}
+{"user": "在吗", "reply": "在", "intent": "CHAT", "slots": []}
+{"user": "[血87 弹22] 嗨", "reply": "嗨", "intent": "CHAT", "slots": []}
+{"user": "在不在", "reply": "在呢", "intent": "CHAT", "slots": []}
+{"user": "喂", "reply": "哎", "intent": "CHAT", "slots": []}
+{"user": "刚上线", "reply": "刚来", "intent": "CHAT", "slots": []}
+{"user": "哟，来了啊", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "早啊", "reply": "早", "intent": "CHAT", "slots": []}
+{"user": "[血42 弹8] 晚上好", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "嗨喽", "reply": "在", "intent": "CHAT", "slots": []}
+{"user": "你是谁", "reply": "你队友", "intent": "CHAT", "slots": []}
+{"user": "[血60 弹15] 你哪来的", "reply": "跟你一队的", "intent": "CHAT", "slots": []}
+{"user": "你叫什么", "reply": "没名", "intent": "CHAT", "slots": []}
+{"user": "你哪队的", "reply": "你这边的", "intent": "CHAT", "slots": []}
+{"user": "[血5 弹2] 你是真人吗", "reply": "不然呢", "intent": "CHAT", "slots": []}
+{"user": "你是个啥", "reply": "队友", "intent": "CHAT", "slots": []}
+{"user": "你谁啊", "reply": "自己人", "intent": "CHAT", "slots": []}
+{"user": "[血73 弹19] 跟谁一伙的", "reply": "跟你", "intent": "CHAT", "slots": []}
+{"user": "哪边的", "reply": "你后面", "intent": "CHAT", "slots": []}
+{"user": "报个名", "reply": "没必要", "intent": "CHAT", "slots": []}
+{"user": "累不累", "reply": "还行", "intent": "CHAT", "slots": []}
+{"user": "[血99 弹30] 还行吗", "reply": "凑合", "intent": "CHAT", "slots": []}
+{"user": "你还好吗", "reply": "活着", "intent": "CHAT", "slots": []}
+{"user": "能打吗", "reply": "能", "intent": "CHAT", "slots": []}
+{"user": "[血13 弹4] 你顶得住吗", "reply": "顶得住", "intent": "CHAT", "slots": []}
+{"user": "还活着不", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "状态咋样", "reply": "一般", "intent": "CHAT", "slots": []}
+{"user": "[血55 弹11] 撑得住不", "reply": "凑合", "intent": "CHAT", "slots": []}
+{"user": "手还抖不", "reply": "没抖", "intent": "CHAT", "slots": []}
+{"user": "还能动不", "reply": "能动", "intent": "CHAT", "slots": []}
+{"user": "打得不错", "reply": "还行", "intent": "CHAT", "slots": []}
+{"user": "[血34 弹7] 你挺猛", "reply": "一般", "intent": "CHAT", "slots": []}
+{"user": "你怎么这么菜", "reply": "你先看看自己", "intent": "CHAT", "slots": []}
+{"user": "你怎么没打中", "reply": "手滑了", "intent": "CHAT", "slots": []}
+{"user": "[血78 弹24] 你打什么呢", "reply": "打人", "intent": "CHAT", "slots": []}
+{"user": "这枪法可以啊", "reply": "凑合", "intent": "CHAT", "slots": []}
+{"user": "你这啥准头", "reply": "看运气", "intent": "CHAT", "slots": []}
+{"user": "[血22 弹1] 白给了吧", "reply": "没", "intent": "CHAT", "slots": []}
+{"user": "刚才那下漂亮", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "有点东西", "reply": "还行", "intent": "CHAT", "slots": []}
+{"user": "[血66 弹17] 你这操作看不懂", "reply": "我也没看懂", "intent": "CHAT", "slots": []}
+{"user": "又空枪了", "reply": "下次进", "intent": "CHAT", "slots": []}
+{"user": "你眼神不好使", "reply": "你眼神好？", "intent": "CHAT", "slots": []}
+{"user": "[血91 弹26] 靠谱点行不", "reply": "知道了", "intent": "CHAT", "slots": []}
+{"user": "别送了", "reply": "没送", "intent": "CHAT", "slots": []}
+{"user": "今天打几把", "reply": "三把", "intent": "CHAT", "slots": []}
+{"user": "[血48 弹9] 这图熟吗", "reply": "还行", "intent": "CHAT", "slots": []}
+{"user": "这图怎么走", "reply": "跟我走", "intent": "CHAT", "slots": []}
+{"user": "玩多久了", "reply": "不记得", "intent": "CHAT", "slots": []}
+{"user": "[血7 弹0] 你平时干嘛", "reply": "不知道", "intent": "CHAT", "slots": []}
+{"user": "还有多久", "reply": "还早", "intent": "CHAT", "slots": []}
+{"user": "[血81 弹21] 去哪边", "reply": "跟我走", "intent": "CHAT", "slots": []}
+{"user": "下一把啥图", "reply": "不知道", "intent": "CHAT", "slots": []}
+{"user": "几点了", "reply": "看右上角", "intent": "CHAT", "slots": []}
+{"user": "[血29 弹5] 你打什么位置", "reply": "随便", "intent": "CHAT", "slots": []}
+{"user": "这把啥时候完", "reply": "快了", "intent": "CHAT", "slots": []}
+{"user": "你玩什么", "reply": "都能", "intent": "CHAT", "slots": []}
+{"user": "[血64 弹13] 刚才去哪了", "reply": "后边", "intent": "CHAT", "slots": []}
+{"user": "换枪了？", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "几点睡", "reply": "不睡", "intent": "CHAT", "slots": []}
+{"user": "[血38 弹6] 别慌", "reply": "没慌", "intent": "CHAT", "slots": []}
+{"user": "稳住", "reply": "稳着呢", "intent": "CHAT", "slots": []}
+{"user": "别紧张", "reply": "有啥好紧张的", "intent": "CHAT", "slots": []}
+{"user": "[血95 弹28] 这局没戏了", "reply": "还有下把", "intent": "CHAT", "slots": []}
+{"user": "又输了", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "还有机会", "reply": "有", "intent": "CHAT", "slots": []}
+{"user": "[血17 弹3] 别浪", "reply": "没浪", "intent": "CHAT", "slots": []}
+{"user": "小心点", "reply": "知道", "intent": "CHAT", "slots": []}
+{"user": "快撤", "reply": "走", "intent": "CHAT", "slots": []}
+{"user": "[血52 弹10] 别冲太猛", "reply": "你管好自己", "intent": "CHAT", "slots": []}
+{"user": "沉住气", "reply": "沉得住", "intent": "CHAT", "slots": []}
+{"user": "完了", "reply": "没完", "intent": "CHAT", "slots": []}
+{"user": "[血85 弹25] 稳一点", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "别急着上", "reply": "等等", "intent": "CHAT", "slots": []}
+{"user": "还有救", "reply": "有", "intent": "CHAT", "slots": []}
+{"user": "[血44 弹12] 谢谢", "reply": "不用", "intent": "CHAT", "slots": []}
+{"user": "辛苦了", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "等我一下", "reply": "快", "intent": "CHAT", "slots": []}
+{"user": "[血11 弹2] 我掉线了", "reply": "等你", "intent": "CHAT", "slots": []}
+{"user": "抱歉", "reply": "没事", "intent": "CHAT", "slots": []}
+{"user": "[血70 弹18] 回见", "reply": "回见", "intent": "CHAT", "slots": []}
+{"user": "不好意思", "reply": "没事", "intent": "CHAT", "slots": []}
+{"user": "先走了", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "[血26 弹4] 我卡了", "reply": "等你", "intent": "CHAT", "slots": []}
+{"user": "稍等", "reply": "快", "intent": "CHAT", "slots": []}
+{"user": "[血59 弹14] 谢了啊", "reply": "不客气", "intent": "CHAT", "slots": []}
+{"user": "你去吧", "reply": "我不去", "intent": "CHAT", "slots": []}
+{"user": "我缓一下", "reply": "行", "intent": "CHAT", "slots": []}
+{"user": "[血33 弹7] 回头聊", "reply": "行", "intent": "CHAT", "slots": []}
+{"user": "拜拜", "reply": "嗯", "intent": "CHAT", "slots": []}
+{"user": "在不在，吱一声", "reply": "在", "intent": "CHAT", "slots": []}
+{"user": "诶你刚才那枪打的啥玩意", "reply": "手滑", "intent": "CHAT", "slots": []}
+{"user": "[血90 弹29] 你刚那下是手滑还是咋的", "reply": "是", "intent": "CHAT", "slots": []}
+{"user": "那啥你先别动等我一下", "reply": "快点", "intent": "CHAT", "slots": []}
+{"user": "这把还打吗", "reply": "打", "intent": "CHAT", "slots": []}
+{"user": "你往哪走", "reply": "跟着", "intent": "CHAT", "slots": []}
+{"user": "别蹲了", "reply": "没蹲", "intent": "CHAT", "slots": []}
+{"user": "赶紧弄完这把", "reply": "行", "intent": "CHAT", "slots": []}
+{"user": "好了没", "reply": "好了", "intent": "CHAT", "slots": []}
+{"user": "下把跟我", "reply": "行", "intent": "CHAT", "slots": []}

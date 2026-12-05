@@ -1,0 +1,100 @@
+{"user":"[血50 弹15] 楼梯有敌人没","reply":"一堆在西北边，近","intent":"REPORT_ENEMY","slots":["方位西北","数量多","距离近"]}
+{"user":"[血60 弹20] 楼梯啥情况","reply":"西南角那边不少，挺近","intent":"REPORT_ENEMY","slots":["方位西南","数量多","距离近"]}
+{"user":"[血12 弹4] 楼梯有人不","reply":"好几个，前，不远","intent":"REPORT_ENEMY","slots":["方位前","数量多","距离近"]}
+{"user":"问下楼梯","reply":"后头一群，近","intent":"REPORT_ENEMY","slots":["方位后","数量多","距离近"]}
+{"user":"楼梯那边有人吗","reply":"一堆在左面，挺近","intent":"REPORT_ENEMY","slots":["方位左","数量多","距离近"]}
+{"user":"楼梯还有人吗","reply":"右那边不少，不远","intent":"REPORT_ENEMY","slots":["方位右","数量多","距离近"]}
+{"user":"门口有人吗","reply":"一个，东边，不远不近","intent":"REPORT_ENEMY","slots":["方位东","数量一","距离中"]}
+{"user":"门口有动静没","reply":"南面一个，中","intent":"REPORT_ENEMY","slots":["方位南","数量一","距离中"]}
+{"user":"门口什么情况","reply":"一个在西，一般","intent":"REPORT_ENEMY","slots":["方位西","数量一","距离中"]}
+{"user":"门口那边几个","reply":"北边那边一个，不远不近","intent":"REPORT_ENEMY","slots":["方位北","数量一","距离中"]}
+{"user":"[血90 弹25] 门口有情况吗","reply":"一个，东北角，中","intent":"REPORT_ENEMY","slots":["方位东北","数量一","距离中"]}
+{"user":"[血5 弹0] 看看门口","reply":"东南一个，一般","intent":"REPORT_ENEMY","slots":["方位东南","数量一","距离中"]}
+{"user":"[血22 弹3] 门口咋样","reply":"一个在西北边，不远不近","intent":"REPORT_ENEMY","slots":["方位西北","数量一","距离中"]}
+{"user":"门口有人没","reply":"西南角那边一个，中","intent":"REPORT_ENEMY","slots":["方位西南","数量一","距离中"]}
+{"user":"门口那边怎样","reply":"一个，前，一般","intent":"REPORT_ENEMY","slots":["方位前","数量一","距离中"]}
+{"user":"门口有几个","reply":"后头一个，不远不近","intent":"REPORT_ENEMY","slots":["方位后","数量一","距离中"]}
+{"user":"门口有敌人没","reply":"一个在左面，中","intent":"REPORT_ENEMY","slots":["方位左","数量一","距离中"]}
+{"user":"门口啥情况","reply":"右那边一个，一般","intent":"REPORT_ENEMY","slots":["方位右","数量一","距离中"]}
+{"user":"门口有人不","reply":"两个，东边，不远不近","intent":"REPORT_ENEMY","slots":["方位东","数量两","距离中"]}
+{"user":"问下门口","reply":"南面两个，中","intent":"REPORT_ENEMY","slots":["方位南","数量两","距离中"]}
+{"user":"[血70 弹22] 门口那边有人吗","reply":"两个在西，一般","intent":"REPORT_ENEMY","slots":["方位西","数量两","距离中"]}
+{"user":"[血26 弹6] 门口还有人吗","reply":"北边那边两个，不远不近","intent":"REPORT_ENEMY","slots":["方位北","数量两","距离中"]}
+{"user":"[血33 弹8] 房顶有人吗","reply":"两个，东北角，中","intent":"REPORT_ENEMY","slots":["方位东北","数量两","距离中"]}
+{"user":"房顶有动静没","reply":"东南两个，一般","intent":"REPORT_ENEMY","slots":["方位东南","数量两","距离中"]}
+{"user":"房顶什么情况","reply":"两个在西北边，不远不近","intent":"REPORT_ENEMY","slots":["方位西北","数量两","距离中"]}
+{"user":"房顶那边几个","reply":"西南角那边两个，中","intent":"REPORT_ENEMY","slots":["方位西南","数量两","距离中"]}
+{"user":"房顶有情况吗","reply":"两个，前，一般","intent":"REPORT_ENEMY","slots":["方位前","数量两","距离中"]}
+{"user":"看看房顶","reply":"后头两个，不远不近","intent":"REPORT_ENEMY","slots":["方位后","数量两","距离中"]}
+{"user":"房顶咋样","reply":"两个在左面，中","intent":"REPORT_ENEMY","slots":["方位左","数量两","距离中"]}
+{"user":"房顶有人没","reply":"右那边两个，一般","intent":"REPORT_ENEMY","slots":["方位右","数量两","距离中"]}
+{"user":"[血41 弹12] 房顶那边怎样","reply":"三个，东边，不远不近","intent":"REPORT_ENEMY","slots":["方位东","数量三","距离中"]}
+{"user":"[血8 弹0] 房顶有几个","reply":"南面三个，中","intent":"REPORT_ENEMY","slots":["方位南","数量三","距离中"]}
+{"user":"[血50 弹15] 房顶有敌人没","reply":"三个在西，一般","intent":"REPORT_ENEMY","slots":["方位西","数量三","距离中"]}
+{"user":"房顶啥情况","reply":"北边那边三个，不远不近","intent":"REPORT_ENEMY","slots":["方位北","数量三","距离中"]}
+{"user":"房顶有人不","reply":"三个，东北角，中","intent":"REPORT_ENEMY","slots":["方位东北","数量三","距离中"]}
+{"user":"问下房顶","reply":"东南三个，一般","intent":"REPORT_ENEMY","slots":["方位东南","数量三","距离中"]}
+{"user":"房顶那边有人吗","reply":"三个在西北边，不远不近","intent":"REPORT_ENEMY","slots":["方位西北","数量三","距离中"]}
+{"user":"房顶还有人吗","reply":"西南角那边三个，中","intent":"REPORT_ENEMY","slots":["方位西南","数量三","距离中"]}
+{"user":"洞口有人吗","reply":"三个，前，一般","intent":"REPORT_ENEMY","slots":["方位前","数量三","距离中"]}
+{"user":"洞口有动静没","reply":"后头三个，不远不近","intent":"REPORT_ENEMY","slots":["方位后","数量三","距离中"]}
+{"user":"[血9 弹2] 洞口什么情况","reply":"三个在左面，中","intent":"REPORT_ENEMY","slots":["方位左","数量三","距离中"]}
+{"user":"[血17 弹5] 洞口那边几个","reply":"右那边三个，一般","intent":"REPORT_ENEMY","slots":["方位右","数量三","距离中"]}
+{"user":"[血90 弹25] 弹还剩几颗","reply":"血79，弹30，稳","intent":"REPORT_STATUS","slots":["血79","弹30"]}
+{"user":"血条呢","reply":"血96，弹6，稳","intent":"REPORT_STATUS","slots":["血96","弹6"]}
+{"user":"撑得住不","reply":"血13，弹13","intent":"REPORT_STATUS","slots":["血13","弹13"]}
+{"user":"你血多少","reply":"血30，弹20，够","intent":"REPORT_STATUS","slots":["血30","弹20"]}
+{"user":"你还剩多少血","reply":"血47，弹27，够","intent":"REPORT_STATUS","slots":["血47","弹27"]}
+{"user":"你血厚不厚","reply":"血64，弹3，省着点","intent":"REPORT_STATUS","slots":["血64","弹3"]}
+{"user":"你血够不够撑","reply":"血81，弹10，稳","intent":"REPORT_STATUS","slots":["血81","弹10"]}
+{"user":"你血线怎样","reply":"血98，弹17，稳","intent":"REPORT_STATUS","slots":["血98","弹17"]}
+{"user":"[血12 弹4] 你弹还有几发","reply":"血15，弹24，够","intent":"REPORT_STATUS","slots":["血15","弹24"]}
+{"user":"[血44 弹10] 你子弹还剩多少","reply":"血32，弹0，先换弹","intent":"REPORT_STATUS","slots":["血32","弹0"]}
+{"user":"[血70 弹22] 你弹够不够打","reply":"血49，弹7","intent":"REPORT_STATUS","slots":["血49","弹7"]}
+{"user":"你还有弹没","reply":"血66，弹14","intent":"REPORT_STATUS","slots":["血66","弹14"]}
+{"user":"你弹药剩多少","reply":"血83，弹21，稳","intent":"REPORT_STATUS","slots":["血83","弹21"]}
+{"user":"你血弹报一下","reply":"血0，弹28，得撤","intent":"REPORT_STATUS","slots":["血0","弹28"]}
+{"user":"你报下状态","reply":"血17，弹4","intent":"REPORT_STATUS","slots":["血17","弹4"]}
+{"user":"你状态怎么样","reply":"血34，弹11","intent":"REPORT_STATUS","slots":["血34","弹11"]}
+{"user":"你血多少弹多少","reply":"血51，弹18","intent":"REPORT_STATUS","slots":["血51","弹18"]}
+{"user":"你还剩几发","reply":"血68，弹25，够","intent":"REPORT_STATUS","slots":["血68","弹25"]}
+{"user":"[血22 弹3] 你血条还剩多少","reply":"血85，弹1，省着点","intent":"REPORT_STATUS","slots":["血85","弹1"]}
+{"user":"[血35 弹9] 你弹夹满没","reply":"血2，弹8，得撤","intent":"REPORT_STATUS","slots":["血2","弹8"]}
+{"user":"[血41 弹12] 你还能扛几下","reply":"血19，弹15","intent":"REPORT_STATUS","slots":["血19","弹15"]}
+{"user":"你弹药够吗","reply":"血36，弹22，够","intent":"REPORT_STATUS","slots":["血36","弹22"]}
+{"user":"要帮忙吗","reply":"来人，高台这边，快点","intent":"REQUEST_SUPPORT","slots":["地点高台"]}
+{"user":"扛得住不","reply":"西南边来个人","intent":"REQUEST_SUPPORT","slots":["方位西南"]}
+{"user":"需要支援不","reply":"来人，楼梯这边，快点","intent":"REQUEST_SUPPORT","slots":["地点楼梯"]}
+{"user":"人手够吗","reply":"后边来个人","intent":"REQUEST_SUPPORT","slots":["方位后"]}
+{"user":"撑不撑得住","reply":"来人，房顶这边，快点","intent":"REQUEST_SUPPORT","slots":["地点房顶"]}
+{"user":"要人过去不","reply":"右边来个人","intent":"REQUEST_SUPPORT","slots":["方位右"]}
+{"user":"[血33 弹8] 需要搭把手吗","reply":"来人，隧道这边，快点","intent":"REQUEST_SUPPORT","slots":["地点隧道"]}
+{"user":"[血55 弹14] 能顶住吗","reply":"南边来个人","intent":"REQUEST_SUPPORT","slots":["方位南"]}
+{"user":"[血9 弹2] 要不要支援","reply":"来人，路口这边，快点","intent":"REQUEST_SUPPORT","slots":["地点路口"]}
+{"user":"要人来不","reply":"北边来个人","intent":"REQUEST_SUPPORT","slots":["方位北"]}
+{"user":"还撑得住吗","reply":"来人，箱子这边，快点","intent":"REQUEST_SUPPORT","slots":["地点箱子"]}
+{"user":"需要帮手不","reply":"东南边来个人","intent":"REQUEST_SUPPORT","slots":["方位东南"]}
+{"user":"要人帮忙吗","reply":"来人，拐角这边，快点","intent":"REQUEST_SUPPORT","slots":["地点拐角"]}
+{"user":"顶不顶得住","reply":"西南边来个人","intent":"REQUEST_SUPPORT","slots":["方位西南"]}
+{"user":"能扛住吗","reply":"来人，开阔地这边，快点","intent":"REQUEST_SUPPORT","slots":["地点开阔地"]}
+{"user":"需要人来吗","reply":"后边来个人","intent":"REQUEST_SUPPORT","slots":["方位后"]}
+{"user":"[血50 弹15] 撑不顶得住","reply":"来人，撤离点这边，快点","intent":"REQUEST_SUPPORT","slots":["地点撤离点"]}
+{"user":"[血60 弹20] 要支援不","reply":"右边来个人","intent":"REQUEST_SUPPORT","slots":["方位右"]}
+{"user":"[血12 弹4] 还剩多少人","reply":"没数过全局","intent":"REFUSE","slots":[]}
+{"user":"总共多少敌人","reply":"这我算不了","intent":"REFUSE","slots":[]}
+{"user":"全场还有多少人","reply":"看不了全场","intent":"REFUSE","slots":[]}
+{"user":"对面还有多少活人","reply":"没全局视野","intent":"REFUSE","slots":[]}
+{"user":"他坐标多少","reply":"说不了具体位置","intent":"REFUSE","slots":[]}
+{"user":"敌人坐标多少","reply":"给不了坐标","intent":"REFUSE","slots":[]}
+{"user":"报下坐标","reply":"说不准位置","intent":"REFUSE","slots":[]}
+{"user":"给我坐标","reply":"报不了","intent":"REFUSE","slots":[]}
+{"user":"[血90 弹25] 具体位置多少","reply":"我只能说方位","intent":"REFUSE","slots":[]}
+{"user":"[血5 弹0] 坐标报一下","reply":"没法报坐标","intent":"REFUSE","slots":[]}
+{"user":"[血22 弹3] 他具体在哪","reply":"说不了具体位置","intent":"REFUSE","slots":[]}
+{"user":"F点什么情况","reply":"F点在哪","intent":"CLARIFY","slots":["地点"]}
+{"user":"F点有动静没","reply":"没这地方","intent":"CLARIFY","slots":["地点"]}
+{"user":"F点那边几个","reply":"啥地方，没听过","intent":"CLARIFY","slots":["地点"]}
+{"user":"F点咋样","reply":"不认识那地方","intent":"CLARIFY","slots":["地点"]}
+{"user":"F点看看","reply":"说清楚哪边","intent":"CLARIFY","slots":["地点"]}
+{"user":"G点有人吗","reply":"G点？没听过","intent":"CLARIFY","slots":["地点"]}
+{"user":"G点什么情况","reply":"G点在哪","intent":"CLARIFY","slots":["地点"]}

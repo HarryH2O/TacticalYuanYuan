@@ -1,0 +1,40 @@
+{"user": "快往后退啊", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "先撤回来呗", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "[血50 弹25] 别顶了往回跑", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血28 弹15] 撤到墙后去", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "退回高台那边", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血75 弹5] 先躲到箱子后", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "往后撤一撤", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "快回门口来", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "别冲了先退回来", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "退到低地再说", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "[血75 弹3] 往回走别硬扛", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "躲到拐角去呀", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "先撤回出生点", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "快退到撤离点", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "退回去补个血", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "别追了往回撤", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "撤回通道里头", "reply": "撤了", "intent": "RETREAT", "slots": []}
+{"user": "先退到桥那边", "reply": "我退", "intent": "RETREAT", "slots": []}
+{"user": "[血30 弹15] 往洞口退呀", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "撤到补给点去", "reply": "先撤了", "intent": "RETREAT", "slots": []}
+{"user": "[血35 弹8] 别打了快后撤", "reply": "我往后", "intent": "RETREAT", "slots": []}
+{"user": "回房顶上去呗", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "退到隧道里面", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "[血28 弹5] 往广场那边退", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "先退一下等等", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "别上了快回来", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "撤到路口后再说", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "往后走别停", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "退回楼梯口", "reply": "往回撤", "intent": "RETREAT", "slots": []}
+{"user": "先躲墙后面呢", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "快撤别磨蹭啦", "reply": "退回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血9 弹30] 往回撤到桥下", "reply": "撤到后面", "intent": "RETREAT", "slots": []}
+{"user": "[血7 弹5] 退到开阔地边缘", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "别刚了先退退", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "[血20 弹8] 撤回墙后缓缓", "reply": "我回去了", "intent": "RETREAT", "slots": []}
+{"user": "往出生点跑呗", "reply": "退了", "intent": "RETREAT", "slots": []}
+{"user": "先退到低地躲躲", "reply": "退一下", "intent": "RETREAT", "slots": []}
+{"user": "退回去喘口气先", "reply": "我跑", "intent": "RETREAT", "slots": []}
+{"user": "快往后撤别回头", "reply": "先撤", "intent": "RETREAT", "slots": []}
+{"user": "撤到门口集合呀", "reply": "退回去了", "intent": "RETREAT", "slots": []}

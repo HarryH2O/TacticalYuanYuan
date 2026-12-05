@@ -1,0 +1,100 @@
+{"user": "扔个闪到高台", "reply": "闪扔了", "intent": "THROW_FLASH", "slots": ["地点高台"]}
+{"user": "[血60 弹12]闪低地", "reply": "别抬头", "intent": "THROW_FLASH", "slots": ["地点低地"]}
+{"user": "往楼梯丢个闪", "reply": "我丢闪了", "intent": "THROW_FLASH", "slots": ["地点楼梯"]}
+{"user": "门口给我闪一下", "reply": "闭眼", "intent": "THROW_FLASH", "slots": ["地点门口"]}
+{"user": "[血35 弹8]房顶扔闪", "reply": "闪出去了", "intent": "THROW_FLASH", "slots": ["地点房顶"]}
+{"user": "洞口放个闪吧", "reply": "闪过去了", "intent": "THROW_FLASH", "slots": ["地点洞口"]}
+{"user": "隧道里丢闪", "reply": "晃一下", "intent": "THROW_FLASH", "slots": ["地点隧道"]}
+{"user": "[血80 弹20]桥上闪一个", "reply": "扔闪啦", "intent": "THROW_FLASH", "slots": ["地点桥"]}
+{"user": "路口扔个闪光", "reply": "闪到那边了", "intent": "THROW_FLASH", "slots": ["地点路口"]}
+{"user": "广场丢闪过去", "reply": "我甩个闪", "intent": "THROW_FLASH", "slots": ["地点广场"]}
+{"user": "[血45 弹5]箱子那扔闪", "reply": "闪开了", "intent": "THROW_FLASH", "slots": ["地点箱子"]}
+{"user": "墙后给我个闪", "reply": "眼睛闭下", "intent": "THROW_FLASH", "slots": ["地点墙后"]}
+{"user": "拐角闪一下呗", "reply": "白光来了", "intent": "THROW_FLASH", "slots": ["地点拐角"]}
+{"user": "[血70 弹15]通道扔闪", "reply": "我丢过去了", "intent": "THROW_FLASH", "slots": ["地点通道"]}
+{"user": "开阔地丢个闪", "reply": "闪飞过去了", "intent": "THROW_FLASH", "slots": ["地点开阔地"]}
+{"user": "出生点闪一个", "reply": "小心闪光", "intent": "THROW_FLASH", "slots": ["地点出生点"]}
+{"user": "[血25 弹3]撤离点扔闪", "reply": "我扔闪啦", "intent": "THROW_FLASH", "slots": ["地点撤离点"]}
+{"user": "补给点放闪", "reply": "闪一下就到", "intent": "THROW_FLASH", "slots": ["地点补给点"]}
+{"user": "高台再来个闪", "reply": "把眼闭上", "intent": "THROW_FLASH", "slots": ["地点高台"]}
+{"user": "[血90 弹25]低地丢闪", "reply": "闪光飞了", "intent": "THROW_FLASH", "slots": ["地点低地"]}
+{"user": "楼梯口闪一下", "reply": "我放个闪", "intent": "THROW_FLASH", "slots": ["地点楼梯"]}
+{"user": "门口扔闪啦", "reply": "闪就位了", "intent": "THROW_FLASH", "slots": ["地点门口"]}
+{"user": "[血55 弹10]房顶闪一下", "reply": "别看那边", "intent": "THROW_FLASH", "slots": ["地点房顶"]}
+{"user": "洞口丢个闪过去", "reply": "闪过去了啊", "intent": "THROW_FLASH", "slots": ["地点洞口"]}
+{"user": "桥那扔个闪", "reply": "我丢了啊", "intent": "THROW_FLASH", "slots": ["地点桥"]}
+{"user": "扔个雷到高台", "reply": "雷过去了", "intent": "THROW_FRAG", "slots": ["地点高台"]}
+{"user": "[血55 弹11]雷丢低地", "reply": "趴下", "intent": "THROW_FRAG", "slots": ["地点低地"]}
+{"user": "楼梯那扔个雷", "reply": "我扔雷了", "intent": "THROW_FRAG", "slots": ["地点楼梯"]}
+{"user": "门口丢雷", "reply": "躲一下", "intent": "THROW_FRAG", "slots": ["地点门口"]}
+{"user": "[血38 弹4]房顶扔雷", "reply": "雷到了", "intent": "THROW_FRAG", "slots": ["地点房顶"]}
+{"user": "洞口来一雷", "reply": "手雷出手", "intent": "THROW_FRAG", "slots": ["地点洞口"]}
+{"user": "隧道里丢雷", "reply": "接好了", "intent": "THROW_FRAG", "slots": ["地点隧道"]}
+{"user": "[血77 弹16]桥上扔雷", "reply": "轰一下", "intent": "THROW_FRAG", "slots": ["地点桥"]}
+{"user": "路口丢个手雷", "reply": "雷飞过去了", "intent": "THROW_FRAG", "slots": ["地点路口"]}
+{"user": "广场扔雷过去", "reply": "我丢雷啦", "intent": "THROW_FRAG", "slots": ["地点广场"]}
+{"user": "[血48 弹7]箱子那放雷", "reply": "找地方躲", "intent": "THROW_FRAG", "slots": ["地点箱子"]}
+{"user": "墙后丢个雷", "reply": "雷滚过去了", "intent": "THROW_FRAG", "slots": ["地点墙后"]}
+{"user": "拐角扔雷啦", "reply": "我抛个雷", "intent": "THROW_FRAG", "slots": ["地点拐角"]}
+{"user": "[血68 弹12]通道丢雷", "reply": "离远点", "intent": "THROW_FRAG", "slots": ["地点通道"]}
+{"user": "开阔地扔个雷", "reply": "雷炸了", "intent": "THROW_FRAG", "slots": ["地点开阔地"]}
+{"user": "出生点放个雷", "reply": "我扔手雷", "intent": "THROW_FRAG", "slots": ["地点出生点"]}
+{"user": "[血22 弹2]撤离点丢雷", "reply": "往下趴", "intent": "THROW_FRAG", "slots": ["地点撤离点"]}
+{"user": "补给点扔雷", "reply": "雷过去了啊", "intent": "THROW_FRAG", "slots": ["地点补给点"]}
+{"user": "高台再丢个雷", "reply": "我丢雷过去了", "intent": "THROW_FRAG", "slots": ["地点高台"]}
+{"user": "[血91 弹24]低地扔雷", "reply": "响一下", "intent": "THROW_FRAG", "slots": ["地点低地"]}
+{"user": "楼梯口放雷", "reply": "雷到那边了", "intent": "THROW_FRAG", "slots": ["地点楼梯"]}
+{"user": "门口丢个雷", "reply": "我甩个雷", "intent": "THROW_FRAG", "slots": ["地点门口"]}
+{"user": "[血52 弹9]房顶丢雷", "reply": "先躲躲", "intent": "THROW_FRAG", "slots": ["地点房顶"]}
+{"user": "洞口扔个手雷", "reply": "雷落那了", "intent": "THROW_FRAG", "slots": ["地点洞口"]}
+{"user": "桥那丢雷", "reply": "我扔了啊", "intent": "THROW_FRAG", "slots": ["地点桥"]}
+{"user": "你换下弹", "reply": "我换一下", "intent": "RELOAD", "slots": []}
+{"user": "[血40 弹6]等我换弹", "reply": "等我三秒", "intent": "RELOAD", "slots": ["目标我"]}
+{"user": "还有子弹吗", "reply": "马上好", "intent": "RELOAD", "slots": []}
+{"user": "你先换弹吧", "reply": "换着呢", "intent": "RELOAD", "slots": []}
+{"user": "[血65 弹0]弹没了", "reply": "弹匣空了", "intent": "RELOAD", "slots": []}
+{"user": "等我一下换弹", "reply": "等我换完", "intent": "RELOAD", "slots": ["目标我"]}
+{"user": "快换弹", "reply": "这就换", "intent": "RELOAD", "slots": []}
+{"user": "[血30 弹2]还剩几发", "reply": "弹不多了", "intent": "RELOAD", "slots": []}
+{"user": "你弹够吗", "reply": "我补一下弹", "intent": "RELOAD", "slots": []}
+{"user": "换好没", "reply": "稍等一下", "intent": "RELOAD", "slots": []}
+{"user": "[血85 弹18]等我换完", "reply": "弹匣没了", "intent": "RELOAD", "slots": ["目标我"]}
+{"user": "你补下子弹", "reply": "换弹中", "intent": "RELOAD", "slots": []}
+{"user": "弹匣空了吧", "reply": "马上换好", "intent": "RELOAD", "slots": []}
+{"user": "[血50 弹9]我换弹呢", "reply": "等我一下", "intent": "RELOAD", "slots": ["目标我"]}
+{"user": "等我装填", "reply": "我换弹呢", "intent": "RELOAD", "slots": ["目标我"]}
+{"user": "你先换", "reply": "还有几发", "intent": "RELOAD", "slots": []}
+{"user": "[血20 弹1]留点弹给我", "reply": "快换好了", "intent": "RELOAD", "slots": ["目标我"]}
+{"user": "还有弹没", "reply": "子弹见底了", "intent": "RELOAD", "slots": []}
+{"user": "你换一下呗", "reply": "我填一下", "intent": "RELOAD", "slots": []}
+{"user": "[血75 弹14]等我两秒", "reply": "稍等我换", "intent": "RELOAD", "slots": ["目标我"]}
+{"user": "装满再来", "reply": "满弹再来", "intent": "RELOAD", "slots": []}
+{"user": "你还有多少弹", "reply": "刚换上", "intent": "RELOAD", "slots": []}
+{"user": "[血95 弹22]等我填好", "reply": "换好啦", "intent": "RELOAD", "slots": ["目标我"]}
+{"user": "弹够用吗", "reply": "弹还够", "intent": "RELOAD", "slots": []}
+{"user": "你快换弹啊", "reply": "我装填呢", "intent": "RELOAD", "slots": []}
+{"user": "换把狙呗", "reply": "换狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血60 弹10]你拿步枪", "reply": "我拿步枪", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "换冲锋枪", "reply": "换冲锋啦", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "用手枪吧", "reply": "手枪也行", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血33 弹7]切狙击", "reply": "这就换枪", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "你换步枪", "reply": "换步枪啦", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "来把狙", "reply": "我上狙", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血88 弹19]换手枪", "reply": "我换手枪", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "用冲锋枪吧", "reply": "冲锋枪来一把", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "你切狙", "reply": "我换狙击", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血41 弹4]拿步枪来", "reply": "拿步枪了", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "换把手枪", "reply": "换成手枪", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "你上冲锋", "reply": "我换冲锋", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血72 弹13]切步枪", "reply": "我切步枪", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "给我把狙", "reply": "拿狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "换狙击枪", "reply": "我拿狙了", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "[血27 弹5]你拿手枪", "reply": "手枪走起", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "用步枪吧", "reply": "步枪挺好", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "切手枪呗", "reply": "我切手枪", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "[血56 弹11]来把冲锋", "reply": "我拿冲锋枪", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "你换狙吧", "reply": "狙击就位", "intent": "SWITCH_WEAPON", "slots": ["武器狙"]}
+{"user": "拿冲锋枪", "reply": "冲锋枪给我", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}
+{"user": "[血93 弹26]换把步枪", "reply": "步枪给我", "intent": "SWITCH_WEAPON", "slots": ["武器步枪"]}
+{"user": "用手枪也行", "reply": "换手枪了", "intent": "SWITCH_WEAPON", "slots": ["武器手枪"]}
+{"user": "你切冲锋枪", "reply": "换把冲锋", "intent": "SWITCH_WEAPON", "slots": ["武器冲锋"]}

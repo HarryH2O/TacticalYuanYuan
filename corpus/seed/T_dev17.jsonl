@@ -1,0 +1,221 @@
+{"id": "SEED-DEV17-0001", "turns": [{"role": "user", "text": "朝东推"}, {"role": "assistant", "text": "我上了<sep><cmd>PUSH 方位东<eos>"}]}
+{"id": "SEED-DEV17-0002", "turns": [{"role": "user", "text": "向东压上去"}, {"role": "assistant", "text": "我上了<sep><cmd>PUSH 方位东<eos>"}]}
+{"id": "SEED-DEV17-0003", "turns": [{"role": "user", "text": "往东边顶上去"}, {"role": "assistant", "text": "推上去了<sep><cmd>PUSH 方位东<eos>"}]}
+{"id": "SEED-DEV17-0004", "turns": [{"role": "user", "text": "朝东边打过去"}, {"role": "assistant", "text": "东边压过去了<sep><cmd>PUSH 方位东<eos>"}]}
+{"id": "SEED-DEV17-0005", "turns": [{"role": "user", "text": "从东边压"}, {"role": "assistant", "text": "往东压了<sep><cmd>PUSH 方位东<eos>"}]}
+{"id": "SEED-DEV17-0006", "turns": [{"role": "user", "text": "朝南推"}, {"role": "assistant", "text": "南边压过去了<sep><cmd>PUSH 方位南<eos>"}]}
+{"id": "SEED-DEV17-0007", "turns": [{"role": "user", "text": "向南压上去"}, {"role": "assistant", "text": "推上去了<sep><cmd>PUSH 方位南<eos>"}]}
+{"id": "SEED-DEV17-0008", "turns": [{"role": "user", "text": "往南边顶上去"}, {"role": "assistant", "text": "我上了<sep><cmd>PUSH 方位南<eos>"}]}
+{"id": "SEED-DEV17-0009", "turns": [{"role": "user", "text": "朝南边打过去"}, {"role": "assistant", "text": "推上去了<sep><cmd>PUSH 方位南<eos>"}]}
+{"id": "SEED-DEV17-0010", "turns": [{"role": "user", "text": "从南边压"}, {"role": "assistant", "text": "推上去了<sep><cmd>PUSH 方位南<eos>"}]}
+{"id": "SEED-DEV17-0011", "turns": [{"role": "user", "text": "朝西推"}, {"role": "assistant", "text": "我上了<sep><cmd>PUSH 方位西<eos>"}]}
+{"id": "SEED-DEV17-0012", "turns": [{"role": "user", "text": "向西压上去"}, {"role": "assistant", "text": "西边压过去了<sep><cmd>PUSH 方位西<eos>"}]}
+{"id": "SEED-DEV17-0013", "turns": [{"role": "user", "text": "往西边顶上去"}, {"role": "assistant", "text": "往西压了<sep><cmd>PUSH 方位西<eos>"}]}
+{"id": "SEED-DEV17-0014", "turns": [{"role": "user", "text": "朝西边打过去"}, {"role": "assistant", "text": "往西压了<sep><cmd>PUSH 方位西<eos>"}]}
+{"id": "SEED-DEV17-0015", "turns": [{"role": "user", "text": "从西边压"}, {"role": "assistant", "text": "推上去了<sep><cmd>PUSH 方位西<eos>"}]}
+{"id": "SEED-DEV17-0016", "turns": [{"role": "user", "text": "朝北推"}, {"role": "assistant", "text": "推上去了<sep><cmd>PUSH 方位北<eos>"}]}
+{"id": "SEED-DEV17-0017", "turns": [{"role": "user", "text": "向北压上去"}, {"role": "assistant", "text": "往北压了<sep><cmd>PUSH 方位北<eos>"}]}
+{"id": "SEED-DEV17-0018", "turns": [{"role": "user", "text": "往北边顶上去"}, {"role": "assistant", "text": "北边压过去了<sep><cmd>PUSH 方位北<eos>"}]}
+{"id": "SEED-DEV17-0019", "turns": [{"role": "user", "text": "朝北边打过去"}, {"role": "assistant", "text": "往北压了<sep><cmd>PUSH 方位北<eos>"}]}
+{"id": "SEED-DEV17-0020", "turns": [{"role": "user", "text": "从北边压"}, {"role": "assistant", "text": "北边压过去了<sep><cmd>PUSH 方位北<eos>"}]}
+{"id": "SEED-DEV17-0021", "turns": [{"role": "user", "text": "朝东北推"}, {"role": "assistant", "text": "我上了<sep><cmd>PUSH 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0022", "turns": [{"role": "user", "text": "向东北压上去"}, {"role": "assistant", "text": "东北边压过去了<sep><cmd>PUSH 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0023", "turns": [{"role": "user", "text": "往东北边顶上去"}, {"role": "assistant", "text": "东北边压过去了<sep><cmd>PUSH 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0024", "turns": [{"role": "user", "text": "朝东北边打过去"}, {"role": "assistant", "text": "往东北压了<sep><cmd>PUSH 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0025", "turns": [{"role": "user", "text": "从东北边压"}, {"role": "assistant", "text": "推上去了<sep><cmd>PUSH 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0026", "turns": [{"role": "user", "text": "朝东南推"}, {"role": "assistant", "text": "往东南压了<sep><cmd>PUSH 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0027", "turns": [{"role": "user", "text": "向东南压上去"}, {"role": "assistant", "text": "推上去了<sep><cmd>PUSH 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0028", "turns": [{"role": "user", "text": "往东南边顶上去"}, {"role": "assistant", "text": "东南边压过去了<sep><cmd>PUSH 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0029", "turns": [{"role": "user", "text": "朝东南边打过去"}, {"role": "assistant", "text": "东南边压过去了<sep><cmd>PUSH 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0030", "turns": [{"role": "user", "text": "从东南边压"}, {"role": "assistant", "text": "我上了<sep><cmd>PUSH 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0031", "turns": [{"role": "user", "text": "朝西北推"}, {"role": "assistant", "text": "往西北压了<sep><cmd>PUSH 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0032", "turns": [{"role": "user", "text": "向西北压上去"}, {"role": "assistant", "text": "往西北压了<sep><cmd>PUSH 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0033", "turns": [{"role": "user", "text": "往西北边顶上去"}, {"role": "assistant", "text": "推上去了<sep><cmd>PUSH 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0034", "turns": [{"role": "user", "text": "朝西北边打过去"}, {"role": "assistant", "text": "西北边压过去了<sep><cmd>PUSH 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0035", "turns": [{"role": "user", "text": "从西北边压"}, {"role": "assistant", "text": "推上去了<sep><cmd>PUSH 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0036", "turns": [{"role": "user", "text": "朝西南推"}, {"role": "assistant", "text": "西南边压过去了<sep><cmd>PUSH 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0037", "turns": [{"role": "user", "text": "向西南压上去"}, {"role": "assistant", "text": "西南边压过去了<sep><cmd>PUSH 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0038", "turns": [{"role": "user", "text": "往西南边顶上去"}, {"role": "assistant", "text": "西南边压过去了<sep><cmd>PUSH 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0039", "turns": [{"role": "user", "text": "朝西南边打过去"}, {"role": "assistant", "text": "推上去了<sep><cmd>PUSH 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0040", "turns": [{"role": "user", "text": "从西南边压"}, {"role": "assistant", "text": "推上去了<sep><cmd>PUSH 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0041", "turns": [{"role": "user", "text": "往后撤两步"}, {"role": "assistant", "text": "退着呢<sep><cmd>RETREAT 方位后<eos>"}]}
+{"id": "SEED-DEV17-0042", "turns": [{"role": "user", "text": "往后退一点"}, {"role": "assistant", "text": "退着呢<sep><cmd>RETREAT 方位后<eos>"}]}
+{"id": "SEED-DEV17-0043", "turns": [{"role": "user", "text": "朝后撤"}, {"role": "assistant", "text": "拉了距离<sep><cmd>RETREAT 方位后<eos>"}]}
+{"id": "SEED-DEV17-0044", "turns": [{"role": "user", "text": "往后拉一拉"}, {"role": "assistant", "text": "拉了距离<sep><cmd>RETREAT 方位后<eos>"}]}
+{"id": "SEED-DEV17-0045", "turns": [{"role": "user", "text": "往后撤一段"}, {"role": "assistant", "text": "退着呢<sep><cmd>RETREAT 方位后<eos>"}]}
+{"id": "SEED-DEV17-0046", "turns": [{"role": "user", "text": "往后退着打"}, {"role": "assistant", "text": "我往后撤<sep><cmd>RETREAT 方位后<eos>"}]}
+{"id": "SEED-DEV17-0047", "turns": [{"role": "user", "text": "朝后退"}, {"role": "assistant", "text": "拉了距离<sep><cmd>RETREAT 方位后<eos>"}]}
+{"id": "SEED-DEV17-0048", "turns": [{"role": "user", "text": "往左撤"}, {"role": "assistant", "text": "往左退了<sep><cmd>RETREAT 方位左<eos>"}]}
+{"id": "SEED-DEV17-0049", "turns": [{"role": "user", "text": "朝左退"}, {"role": "assistant", "text": "往左退了<sep><cmd>RETREAT 方位左<eos>"}]}
+{"id": "SEED-DEV17-0050", "turns": [{"role": "user", "text": "往左边退"}, {"role": "assistant", "text": "退了<sep><cmd>RETREAT 方位左<eos>"}]}
+{"id": "SEED-DEV17-0051", "turns": [{"role": "user", "text": "往右撤"}, {"role": "assistant", "text": "我撤右边<sep><cmd>RETREAT 方位右<eos>"}]}
+{"id": "SEED-DEV17-0052", "turns": [{"role": "user", "text": "朝右退"}, {"role": "assistant", "text": "往右退了<sep><cmd>RETREAT 方位右<eos>"}]}
+{"id": "SEED-DEV17-0053", "turns": [{"role": "user", "text": "往右边退"}, {"role": "assistant", "text": "我撤右边<sep><cmd>RETREAT 方位右<eos>"}]}
+{"id": "SEED-DEV17-0054", "turns": [{"role": "user", "text": "往东撤"}, {"role": "assistant", "text": "我撤了<sep><cmd>RETREAT 方位东<eos>"}]}
+{"id": "SEED-DEV17-0055", "turns": [{"role": "user", "text": "朝东退"}, {"role": "assistant", "text": "退回来了<sep><cmd>RETREAT 方位东<eos>"}]}
+{"id": "SEED-DEV17-0056", "turns": [{"role": "user", "text": "东边撤回来"}, {"role": "assistant", "text": "我撤了<sep><cmd>RETREAT 方位东<eos>"}]}
+{"id": "SEED-DEV17-0057", "turns": [{"role": "user", "text": "往南撤"}, {"role": "assistant", "text": "退回来了<sep><cmd>RETREAT 方位南<eos>"}]}
+{"id": "SEED-DEV17-0058", "turns": [{"role": "user", "text": "朝南退"}, {"role": "assistant", "text": "往南退了<sep><cmd>RETREAT 方位南<eos>"}]}
+{"id": "SEED-DEV17-0059", "turns": [{"role": "user", "text": "南边撤回来"}, {"role": "assistant", "text": "我撤了<sep><cmd>RETREAT 方位南<eos>"}]}
+{"id": "SEED-DEV17-0060", "turns": [{"role": "user", "text": "往西撤"}, {"role": "assistant", "text": "退回来了<sep><cmd>RETREAT 方位西<eos>"}]}
+{"id": "SEED-DEV17-0061", "turns": [{"role": "user", "text": "朝西退"}, {"role": "assistant", "text": "我撤了<sep><cmd>RETREAT 方位西<eos>"}]}
+{"id": "SEED-DEV17-0062", "turns": [{"role": "user", "text": "西边撤回来"}, {"role": "assistant", "text": "往西退了<sep><cmd>RETREAT 方位西<eos>"}]}
+{"id": "SEED-DEV17-0063", "turns": [{"role": "user", "text": "往北撤"}, {"role": "assistant", "text": "往北退了<sep><cmd>RETREAT 方位北<eos>"}]}
+{"id": "SEED-DEV17-0064", "turns": [{"role": "user", "text": "朝北退"}, {"role": "assistant", "text": "往北退了<sep><cmd>RETREAT 方位北<eos>"}]}
+{"id": "SEED-DEV17-0065", "turns": [{"role": "user", "text": "北边撤回来"}, {"role": "assistant", "text": "我撤了<sep><cmd>RETREAT 方位北<eos>"}]}
+{"id": "SEED-DEV17-0066", "turns": [{"role": "user", "text": "往东北撤"}, {"role": "assistant", "text": "往东北退了<sep><cmd>RETREAT 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0067", "turns": [{"role": "user", "text": "朝东北退"}, {"role": "assistant", "text": "我撤了<sep><cmd>RETREAT 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0068", "turns": [{"role": "user", "text": "东北边撤回来"}, {"role": "assistant", "text": "退回来了<sep><cmd>RETREAT 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0069", "turns": [{"role": "user", "text": "往东南撤"}, {"role": "assistant", "text": "我撤了<sep><cmd>RETREAT 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0070", "turns": [{"role": "user", "text": "朝东南退"}, {"role": "assistant", "text": "往东南退了<sep><cmd>RETREAT 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0071", "turns": [{"role": "user", "text": "东南边撤回来"}, {"role": "assistant", "text": "退回来了<sep><cmd>RETREAT 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0072", "turns": [{"role": "user", "text": "往西北撤"}, {"role": "assistant", "text": "我撤了<sep><cmd>RETREAT 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0073", "turns": [{"role": "user", "text": "朝西北退"}, {"role": "assistant", "text": "我撤了<sep><cmd>RETREAT 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0074", "turns": [{"role": "user", "text": "西北边撤回来"}, {"role": "assistant", "text": "退回来了<sep><cmd>RETREAT 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0075", "turns": [{"role": "user", "text": "往西南撤"}, {"role": "assistant", "text": "我撤了<sep><cmd>RETREAT 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0076", "turns": [{"role": "user", "text": "朝西南退"}, {"role": "assistant", "text": "我撤了<sep><cmd>RETREAT 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0077", "turns": [{"role": "user", "text": "西南边撤回来"}, {"role": "assistant", "text": "往西南退了<sep><cmd>RETREAT 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0078", "turns": [{"role": "user", "text": "从东侧绕"}, {"role": "assistant", "text": "包过去了<sep><cmd>FLANK 方位东<eos>"}]}
+{"id": "SEED-DEV17-0079", "turns": [{"role": "user", "text": "朝东摸"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 方位东<eos>"}]}
+{"id": "SEED-DEV17-0080", "turns": [{"role": "user", "text": "从东边绕过去"}, {"role": "assistant", "text": "东边摸过去了<sep><cmd>FLANK 方位东<eos>"}]}
+{"id": "SEED-DEV17-0081", "turns": [{"role": "user", "text": "往东边绕"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 方位东<eos>"}]}
+{"id": "SEED-DEV17-0082", "turns": [{"role": "user", "text": "从东边包"}, {"role": "assistant", "text": "东边摸过去了<sep><cmd>FLANK 方位东<eos>"}]}
+{"id": "SEED-DEV17-0083", "turns": [{"role": "user", "text": "从南侧绕"}, {"role": "assistant", "text": "南边摸过去了<sep><cmd>FLANK 方位南<eos>"}]}
+{"id": "SEED-DEV17-0084", "turns": [{"role": "user", "text": "朝南摸"}, {"role": "assistant", "text": "我从南绕<sep><cmd>FLANK 方位南<eos>"}]}
+{"id": "SEED-DEV17-0085", "turns": [{"role": "user", "text": "从南边绕过去"}, {"role": "assistant", "text": "我从南绕<sep><cmd>FLANK 方位南<eos>"}]}
+{"id": "SEED-DEV17-0086", "turns": [{"role": "user", "text": "往南边绕"}, {"role": "assistant", "text": "我从南绕<sep><cmd>FLANK 方位南<eos>"}]}
+{"id": "SEED-DEV17-0087", "turns": [{"role": "user", "text": "从南边包"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 方位南<eos>"}]}
+{"id": "SEED-DEV17-0088", "turns": [{"role": "user", "text": "从西侧绕"}, {"role": "assistant", "text": "我从西绕<sep><cmd>FLANK 方位西<eos>"}]}
+{"id": "SEED-DEV17-0089", "turns": [{"role": "user", "text": "朝西摸"}, {"role": "assistant", "text": "西边摸过去了<sep><cmd>FLANK 方位西<eos>"}]}
+{"id": "SEED-DEV17-0090", "turns": [{"role": "user", "text": "从西边绕过去"}, {"role": "assistant", "text": "包过去了<sep><cmd>FLANK 方位西<eos>"}]}
+{"id": "SEED-DEV17-0091", "turns": [{"role": "user", "text": "往西边绕"}, {"role": "assistant", "text": "我从西绕<sep><cmd>FLANK 方位西<eos>"}]}
+{"id": "SEED-DEV17-0092", "turns": [{"role": "user", "text": "从西边包"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 方位西<eos>"}]}
+{"id": "SEED-DEV17-0093", "turns": [{"role": "user", "text": "从北侧绕"}, {"role": "assistant", "text": "我从北绕<sep><cmd>FLANK 方位北<eos>"}]}
+{"id": "SEED-DEV17-0094", "turns": [{"role": "user", "text": "朝北摸"}, {"role": "assistant", "text": "北边摸过去了<sep><cmd>FLANK 方位北<eos>"}]}
+{"id": "SEED-DEV17-0095", "turns": [{"role": "user", "text": "从北边绕过去"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 方位北<eos>"}]}
+{"id": "SEED-DEV17-0096", "turns": [{"role": "user", "text": "往北边绕"}, {"role": "assistant", "text": "北边摸过去了<sep><cmd>FLANK 方位北<eos>"}]}
+{"id": "SEED-DEV17-0097", "turns": [{"role": "user", "text": "从北边包"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 方位北<eos>"}]}
+{"id": "SEED-DEV17-0098", "turns": [{"role": "user", "text": "从东北侧绕"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0099", "turns": [{"role": "user", "text": "朝东北摸"}, {"role": "assistant", "text": "东北边摸过去了<sep><cmd>FLANK 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0100", "turns": [{"role": "user", "text": "从东北边绕过去"}, {"role": "assistant", "text": "我从东北绕<sep><cmd>FLANK 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0101", "turns": [{"role": "user", "text": "往东北边绕"}, {"role": "assistant", "text": "我从东北绕<sep><cmd>FLANK 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0102", "turns": [{"role": "user", "text": "从东北边包"}, {"role": "assistant", "text": "我从东北绕<sep><cmd>FLANK 方位东北<eos>"}]}
+{"id": "SEED-DEV17-0103", "turns": [{"role": "user", "text": "从东南侧绕"}, {"role": "assistant", "text": "我从东南绕<sep><cmd>FLANK 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0104", "turns": [{"role": "user", "text": "朝东南摸"}, {"role": "assistant", "text": "东南边摸过去了<sep><cmd>FLANK 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0105", "turns": [{"role": "user", "text": "从东南边绕过去"}, {"role": "assistant", "text": "包过去了<sep><cmd>FLANK 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0106", "turns": [{"role": "user", "text": "往东南边绕"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0107", "turns": [{"role": "user", "text": "从东南边包"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 方位东南<eos>"}]}
+{"id": "SEED-DEV17-0108", "turns": [{"role": "user", "text": "从西北侧绕"}, {"role": "assistant", "text": "包过去了<sep><cmd>FLANK 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0109", "turns": [{"role": "user", "text": "朝西北摸"}, {"role": "assistant", "text": "西北边摸过去了<sep><cmd>FLANK 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0110", "turns": [{"role": "user", "text": "从西北边绕过去"}, {"role": "assistant", "text": "西北边摸过去了<sep><cmd>FLANK 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0111", "turns": [{"role": "user", "text": "往西北边绕"}, {"role": "assistant", "text": "绕后了<sep><cmd>FLANK 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0112", "turns": [{"role": "user", "text": "从西北边包"}, {"role": "assistant", "text": "西北边摸过去了<sep><cmd>FLANK 方位西北<eos>"}]}
+{"id": "SEED-DEV17-0113", "turns": [{"role": "user", "text": "从西南侧绕"}, {"role": "assistant", "text": "西南边摸过去了<sep><cmd>FLANK 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0114", "turns": [{"role": "user", "text": "朝西南摸"}, {"role": "assistant", "text": "包过去了<sep><cmd>FLANK 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0115", "turns": [{"role": "user", "text": "从西南边绕过去"}, {"role": "assistant", "text": "我从西南绕<sep><cmd>FLANK 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0116", "turns": [{"role": "user", "text": "往西南边绕"}, {"role": "assistant", "text": "包过去了<sep><cmd>FLANK 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0117", "turns": [{"role": "user", "text": "从西南边包"}, {"role": "assistant", "text": "包过去了<sep><cmd>FLANK 方位西南<eos>"}]}
+{"id": "SEED-DEV17-0118", "turns": [{"role": "user", "text": "爬上房顶"}, {"role": "assistant", "text": "上去了<sep><cmd>MOVE_TO 地点房顶<eos>"}]}
+{"id": "SEED-DEV17-0119", "turns": [{"role": "user", "text": "爬到那个房顶"}, {"role": "assistant", "text": "上去了<sep><cmd>MOVE_TO 地点房顶<eos>"}]}
+{"id": "SEED-DEV17-0120", "turns": [{"role": "user", "text": "顺着梯子爬上房顶"}, {"role": "assistant", "text": "上去了<sep><cmd>MOVE_TO 地点房顶<eos>"}]}
+{"id": "SEED-DEV17-0121", "turns": [{"role": "user", "text": "爬到房顶那儿"}, {"role": "assistant", "text": "我爬上去<sep><cmd>MOVE_TO 地点房顶<eos>"}]}
+{"id": "SEED-DEV17-0122", "turns": [{"role": "user", "text": "爬上高台"}, {"role": "assistant", "text": "这就爬<sep><cmd>MOVE_TO 地点高台<eos>"}]}
+{"id": "SEED-DEV17-0123", "turns": [{"role": "user", "text": "爬到那个高台"}, {"role": "assistant", "text": "我爬上去<sep><cmd>MOVE_TO 地点高台<eos>"}]}
+{"id": "SEED-DEV17-0124", "turns": [{"role": "user", "text": "爬到高台上头"}, {"role": "assistant", "text": "我爬上去<sep><cmd>MOVE_TO 地点高台<eos>"}]}
+{"id": "SEED-DEV17-0125", "turns": [{"role": "user", "text": "爬上箱子"}, {"role": "assistant", "text": "我上去了<sep><cmd>MOVE_TO 地点箱子<eos>"}]}
+{"id": "SEED-DEV17-0126", "turns": [{"role": "user", "text": "爬到箱子上头"}, {"role": "assistant", "text": "这就爬<sep><cmd>MOVE_TO 地点箱子<eos>"}]}
+{"id": "SEED-DEV17-0127", "turns": [{"role": "user", "text": "踩箱子上去"}, {"role": "assistant", "text": "踩上去了<sep><cmd>MOVE_TO 地点箱子<eos>"}]}
+{"id": "SEED-DEV17-0128", "turns": [{"role": "user", "text": "爬上楼梯"}, {"role": "assistant", "text": "我上去了<sep><cmd>MOVE_TO 地点楼梯<eos>"}]}
+{"id": "SEED-DEV17-0129", "turns": [{"role": "user", "text": "爬到楼梯上头"}, {"role": "assistant", "text": "这就爬<sep><cmd>MOVE_TO 地点楼梯<eos>"}]}
+{"id": "SEED-DEV17-0130", "turns": [{"role": "user", "text": "爬到墙后头"}, {"role": "assistant", "text": "我过去了<sep><cmd>MOVE_TO 地点墙后<eos>"}]}
+{"id": "SEED-DEV17-0131", "turns": [{"role": "user", "text": "翻到墙后去"}, {"role": "assistant", "text": "翻过去了<sep><cmd>MOVE_TO 地点墙后<eos>"}]}
+{"id": "SEED-DEV17-0132", "turns": [{"role": "user", "text": "爬到洞口"}, {"role": "assistant", "text": "爬过去了<sep><cmd>MOVE_TO 地点洞口<eos>"}]}
+{"id": "SEED-DEV17-0133", "turns": [{"role": "user", "text": "爬到洞口那儿"}, {"role": "assistant", "text": "我到了<sep><cmd>MOVE_TO 地点洞口<eos>"}]}
+{"id": "SEED-DEV17-0134", "turns": [{"role": "user", "text": "在楼梯守着"}, {"role": "assistant", "text": "楼梯我盯着<sep><cmd>HOLD 地点楼梯<eos>"}]}
+{"id": "SEED-DEV17-0135", "turns": [{"role": "user", "text": "在楼梯蹲着"}, {"role": "assistant", "text": "楼梯我盯着<sep><cmd>HOLD 地点楼梯<eos>"}]}
+{"id": "SEED-DEV17-0136", "turns": [{"role": "user", "text": "楼梯那儿趴着"}, {"role": "assistant", "text": "我不走<sep><cmd>HOLD 地点楼梯<eos>"}]}
+{"id": "SEED-DEV17-0137", "turns": [{"role": "user", "text": "就楼梯这儿守着"}, {"role": "assistant", "text": "楼梯我盯着<sep><cmd>HOLD 地点楼梯<eos>"}]}
+{"id": "SEED-DEV17-0138", "turns": [{"role": "user", "text": "在门口守着"}, {"role": "assistant", "text": "我不走<sep><cmd>HOLD 地点门口<eos>"}]}
+{"id": "SEED-DEV17-0139", "turns": [{"role": "user", "text": "在门口蹲着"}, {"role": "assistant", "text": "我不走<sep><cmd>HOLD 地点门口<eos>"}]}
+{"id": "SEED-DEV17-0140", "turns": [{"role": "user", "text": "门口那儿趴着"}, {"role": "assistant", "text": "门口我盯着<sep><cmd>HOLD 地点门口<eos>"}]}
+{"id": "SEED-DEV17-0141", "turns": [{"role": "user", "text": "就门口这儿守着"}, {"role": "assistant", "text": "门口我盯着<sep><cmd>HOLD 地点门口<eos>"}]}
+{"id": "SEED-DEV17-0142", "turns": [{"role": "user", "text": "在拐角守着"}, {"role": "assistant", "text": "我不走<sep><cmd>HOLD 地点拐角<eos>"}]}
+{"id": "SEED-DEV17-0143", "turns": [{"role": "user", "text": "在拐角蹲着"}, {"role": "assistant", "text": "我不走<sep><cmd>HOLD 地点拐角<eos>"}]}
+{"id": "SEED-DEV17-0144", "turns": [{"role": "user", "text": "拐角那儿趴着"}, {"role": "assistant", "text": "拐角我盯着<sep><cmd>HOLD 地点拐角<eos>"}]}
+{"id": "SEED-DEV17-0145", "turns": [{"role": "user", "text": "就拐角这儿守着"}, {"role": "assistant", "text": "我不走<sep><cmd>HOLD 地点拐角<eos>"}]}
+{"id": "SEED-DEV17-0146", "turns": [{"role": "user", "text": "在房顶守着"}, {"role": "assistant", "text": "守着呢<sep><cmd>HOLD 地点房顶<eos>"}]}
+{"id": "SEED-DEV17-0147", "turns": [{"role": "user", "text": "在房顶蹲着"}, {"role": "assistant", "text": "守着呢<sep><cmd>HOLD 地点房顶<eos>"}]}
+{"id": "SEED-DEV17-0148", "turns": [{"role": "user", "text": "房顶那儿趴着"}, {"role": "assistant", "text": "守着呢<sep><cmd>HOLD 地点房顶<eos>"}]}
+{"id": "SEED-DEV17-0149", "turns": [{"role": "user", "text": "就房顶这儿守着"}, {"role": "assistant", "text": "我不走<sep><cmd>HOLD 地点房顶<eos>"}]}
+{"id": "SEED-DEV17-0150", "turns": [{"role": "user", "text": "在高台守着"}, {"role": "assistant", "text": "高台我盯着<sep><cmd>HOLD 地点高台<eos>"}]}
+{"id": "SEED-DEV17-0151", "turns": [{"role": "user", "text": "在高台蹲着"}, {"role": "assistant", "text": "守着呢<sep><cmd>HOLD 地点高台<eos>"}]}
+{"id": "SEED-DEV17-0152", "turns": [{"role": "user", "text": "高台那儿趴着"}, {"role": "assistant", "text": "盯着呢<sep><cmd>HOLD 地点高台<eos>"}]}
+{"id": "SEED-DEV17-0153", "turns": [{"role": "user", "text": "就高台这儿守着"}, {"role": "assistant", "text": "我不走<sep><cmd>HOLD 地点高台<eos>"}]}
+{"id": "SEED-DEV17-0154", "turns": [{"role": "user", "text": "在通道守着"}, {"role": "assistant", "text": "通道我盯着<sep><cmd>HOLD 地点通道<eos>"}]}
+{"id": "SEED-DEV17-0155", "turns": [{"role": "user", "text": "在通道蹲着"}, {"role": "assistant", "text": "守着呢<sep><cmd>HOLD 地点通道<eos>"}]}
+{"id": "SEED-DEV17-0156", "turns": [{"role": "user", "text": "通道那儿趴着"}, {"role": "assistant", "text": "守着呢<sep><cmd>HOLD 地点通道<eos>"}]}
+{"id": "SEED-DEV17-0157", "turns": [{"role": "user", "text": "就通道这儿守着"}, {"role": "assistant", "text": "守着呢<sep><cmd>HOLD 地点通道<eos>"}]}
+{"id": "SEED-DEV17-0158", "turns": [{"role": "user", "text": "在桥守着"}, {"role": "assistant", "text": "盯着呢<sep><cmd>HOLD 地点桥<eos>"}]}
+{"id": "SEED-DEV17-0159", "turns": [{"role": "user", "text": "在桥蹲着"}, {"role": "assistant", "text": "守着呢<sep><cmd>HOLD 地点桥<eos>"}]}
+{"id": "SEED-DEV17-0160", "turns": [{"role": "user", "text": "桥那儿趴着"}, {"role": "assistant", "text": "盯着呢<sep><cmd>HOLD 地点桥<eos>"}]}
+{"id": "SEED-DEV17-0161", "turns": [{"role": "user", "text": "就桥这儿守着"}, {"role": "assistant", "text": "盯着呢<sep><cmd>HOLD 地点桥<eos>"}]}
+{"id": "SEED-DEV17-0162", "turns": [{"role": "user", "text": "在箱子守着"}, {"role": "assistant", "text": "守着呢<sep><cmd>HOLD 地点箱子<eos>"}]}
+{"id": "SEED-DEV17-0163", "turns": [{"role": "user", "text": "在箱子蹲着"}, {"role": "assistant", "text": "盯着呢<sep><cmd>HOLD 地点箱子<eos>"}]}
+{"id": "SEED-DEV17-0164", "turns": [{"role": "user", "text": "箱子那儿趴着"}, {"role": "assistant", "text": "我不走<sep><cmd>HOLD 地点箱子<eos>"}]}
+{"id": "SEED-DEV17-0165", "turns": [{"role": "user", "text": "就箱子这儿守着"}, {"role": "assistant", "text": "盯着呢<sep><cmd>HOLD 地点箱子<eos>"}]}
+{"id": "SEED-DEV17-0166", "turns": [{"role": "user", "text": "哪个点"}, {"role": "assistant", "text": "你指一下<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-DEV17-0167", "turns": [{"role": "user", "text": "哪儿啊"}, {"role": "assistant", "text": "你指一下<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-DEV17-0168", "turns": [{"role": "user", "text": "啥地方"}, {"role": "assistant", "text": "你指一下<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-DEV17-0169", "turns": [{"role": "user", "text": "哪个位置来着"}, {"role": "assistant", "text": "你指一下<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-DEV17-0170", "turns": [{"role": "user", "text": "说的是哪个地方"}, {"role": "assistant", "text": "你指一下<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-DEV17-0171", "turns": [{"role": "user", "text": "哪一块"}, {"role": "assistant", "text": "你指一下<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-DEV17-0172", "turns": [{"role": "user", "text": "你说的是哪儿"}, {"role": "assistant", "text": "说个地标<sep><cmd>CLARIFY 地点<eos>"}]}
+{"id": "SEED-DEV17-0173", "turns": [{"role": "user", "text": "朝哪边"}, {"role": "assistant", "text": "东西南北哪个<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-DEV17-0174", "turns": [{"role": "user", "text": "哪边啊"}, {"role": "assistant", "text": "哪边啊<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-DEV17-0175", "turns": [{"role": "user", "text": "什么方向"}, {"role": "assistant", "text": "东西南北哪个<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-DEV17-0176", "turns": [{"role": "user", "text": "哪个方向来着"}, {"role": "assistant", "text": "哪边啊<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-DEV17-0177", "turns": [{"role": "user", "text": "哪边来着"}, {"role": "assistant", "text": "哪个方位<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-DEV17-0178", "turns": [{"role": "user", "text": "往哪边看"}, {"role": "assistant", "text": "哪边啊<sep><cmd>CLARIFY 方位<eos>"}]}
+{"id": "SEED-DEV17-0179", "turns": [{"role": "user", "text": "打哪一个"}, {"role": "assistant", "text": "说清楚打谁<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-DEV17-0180", "turns": [{"role": "user", "text": "目标是谁"}, {"role": "assistant", "text": "指一下<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-DEV17-0181", "turns": [{"role": "user", "text": "说的是谁"}, {"role": "assistant", "text": "哪个目标<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-DEV17-0182", "turns": [{"role": "user", "text": "哪个目标"}, {"role": "assistant", "text": "指一下<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-DEV17-0183", "turns": [{"role": "user", "text": "打哪个人"}, {"role": "assistant", "text": "哪个目标<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-DEV17-0184", "turns": [{"role": "user", "text": "朝谁打"}, {"role": "assistant", "text": "说清楚打谁<sep><cmd>CLARIFY 目标<eos>"}]}
+{"id": "SEED-DEV17-0185", "turns": [{"role": "user", "text": "什么意思"}, {"role": "assistant", "text": "我再说一遍<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-DEV17-0186", "turns": [{"role": "user", "text": "你说的是啥"}, {"role": "assistant", "text": "哪句没懂<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-DEV17-0187", "turns": [{"role": "user", "text": "没听懂"}, {"role": "assistant", "text": "我再说一遍<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-DEV17-0188", "turns": [{"role": "user", "text": "没听清"}, {"role": "assistant", "text": "我再说一遍<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-DEV17-0189", "turns": [{"role": "user", "text": "再说一遍"}, {"role": "assistant", "text": "你问哪部分<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-DEV17-0190", "turns": [{"role": "user", "text": "你指的是哪"}, {"role": "assistant", "text": "哪句没懂<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-DEV17-0191", "turns": [{"role": "user", "text": "啥意思啊"}, {"role": "assistant", "text": "说清点<sep><cmd>CLARIFY 指令<eos>"}]}
+{"id": "SEED-DEV17-0192", "turns": [{"role": "user", "text": "掩护我换弹"}, {"role": "assistant", "text": "我盯着<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-DEV17-0193", "turns": [{"role": "user", "text": "我换弹你盯着"}, {"role": "assistant", "text": "护着呢<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-DEV17-0194", "turns": [{"role": "user", "text": "换弹的时候护着我"}, {"role": "assistant", "text": "我盯着<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-DEV17-0195", "turns": [{"role": "user", "text": "给我掩护，我换弹"}, {"role": "assistant", "text": "换吧，我看着<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-DEV17-0196", "turns": [{"role": "user", "text": "你盯着我换弹"}, {"role": "assistant", "text": "换吧，我看着<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-DEV17-0197", "turns": [{"role": "user", "text": "我换弹，你看着"}, {"role": "assistant", "text": "我盯着<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-DEV17-0198", "turns": [{"role": "user", "text": "护着我换弹"}, {"role": "assistant", "text": "换吧，我看着<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-DEV17-0199", "turns": [{"role": "user", "text": "我换弹，掩护一下"}, {"role": "assistant", "text": "换吧，我看着<sep><cmd>COVER_ME 目标我<eos>"}]}
+{"id": "SEED-DEV17-0200", "turns": [{"role": "user", "text": "看见人了"}, {"role": "assistant", "text": "我看到了<sep><cmd>REPORT_ENEMY<eos>"}]}
+{"id": "SEED-DEV17-0201", "turns": [{"role": "user", "text": "看到敌人了"}, {"role": "assistant", "text": "几个？在哪边<sep><cmd>REPORT_ENEMY<eos>"}]}
+{"id": "SEED-DEV17-0202", "turns": [{"role": "user", "text": "发现敌人"}, {"role": "assistant", "text": "哪个方向<sep><cmd>REPORT_ENEMY<eos>"}]}
+{"id": "SEED-DEV17-0203", "turns": [{"role": "user", "text": "前面发现敌人"}, {"role": "assistant", "text": "我看到了<sep><cmd>REPORT_ENEMY<eos>"}]}
+{"id": "SEED-DEV17-0204", "turns": [{"role": "user", "text": "敌人来了"}, {"role": "assistant", "text": "哪个方向<sep><cmd>REPORT_ENEMY<eos>"}]}
+{"id": "SEED-DEV17-0205", "turns": [{"role": "user", "text": "有人露头了"}, {"role": "assistant", "text": "收到，我盯着<sep><cmd>REPORT_ENEMY<eos>"}]}
+{"id": "SEED-DEV17-0206", "turns": [{"role": "user", "text": "看到人了"}, {"role": "assistant", "text": "几个？在哪边<sep><cmd>REPORT_ENEMY<eos>"}]}
+{"id": "SEED-DEV17-0207", "turns": [{"role": "user", "text": "那边有人影"}, {"role": "assistant", "text": "收到，我盯着<sep><cmd>REPORT_ENEMY<eos>"}]}
+{"id": "SEED-DEV17-0208", "turns": [{"role": "user", "text": "汇报一下状态"}, {"role": "assistant", "text": "弹不多了<sep><cmd>REPORT_STATUS<eos>"}]}
+{"id": "SEED-DEV17-0209", "turns": [{"role": "user", "text": "报下你的状态"}, {"role": "assistant", "text": "弹不多了<sep><cmd>REPORT_STATUS<eos>"}]}
+{"id": "SEED-DEV17-0210", "turns": [{"role": "user", "text": "说下你的状态"}, {"role": "assistant", "text": "状态还行<sep><cmd>REPORT_STATUS<eos>"}]}
+{"id": "SEED-DEV17-0211", "turns": [{"role": "user", "text": "状态报一下"}, {"role": "assistant", "text": "状态还行<sep><cmd>REPORT_STATUS<eos>"}]}
+{"id": "SEED-DEV17-0212", "turns": [{"role": "user", "text": "说说你现在啥情况"}, {"role": "assistant", "text": "状态还行<sep><cmd>REPORT_STATUS<eos>"}]}
+{"id": "SEED-DEV17-0213", "turns": [{"role": "user", "text": "你眼下什么状态"}, {"role": "assistant", "text": "弹不多了<sep><cmd>REPORT_STATUS<eos>"}]}
+{"id": "SEED-DEV17-0214", "turns": [{"role": "user", "text": "明白，马上到"}, {"role": "assistant", "text": "收到<sep><cmd>ACK<eos>"}]}
+{"id": "SEED-DEV17-0215", "turns": [{"role": "user", "text": "好，我去办"}, {"role": "assistant", "text": "好<sep><cmd>ACK<eos>"}]}
+{"id": "SEED-DEV17-0216", "turns": [{"role": "user", "text": "收到收到，马上去"}, {"role": "assistant", "text": "去了<sep><cmd>ACK<eos>"}]}
+{"id": "SEED-DEV17-0217", "turns": [{"role": "user", "text": "知道了，这就办"}, {"role": "assistant", "text": "去了<sep><cmd>ACK<eos>"}]}
+{"id": "SEED-DEV17-0218", "turns": [{"role": "user", "text": "好，马上去做"}, {"role": "assistant", "text": "嗯<sep><cmd>ACK<eos>"}]}
+{"id": "SEED-DEV17-0219", "turns": [{"role": "user", "text": "明白，这就过去"}, {"role": "assistant", "text": "去了<sep><cmd>ACK<eos>"}]}
+{"id": "SEED-DEV17-0220", "turns": [{"role": "user", "text": "收到，马上办"}, {"role": "assistant", "text": "收到<sep><cmd>ACK<eos>"}]}
+{"id": "SEED-DEV17-0221", "turns": [{"role": "user", "text": "行，我这就去"}, {"role": "assistant", "text": "好<sep><cmd>ACK<eos>"}]}

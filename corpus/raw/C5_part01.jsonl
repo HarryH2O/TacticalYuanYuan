@@ -1,0 +1,100 @@
+{"user": "你血还有多少", "reply": "我血还剩一半", "intent": "REPORT_STATUS", "slots": ["血50"]}
+{"user": "你血还撑得住吗", "reply": "我快没血了", "intent": "REPORT_STATUS", "slots": ["血8"]}
+{"user": "你血是不是满了", "reply": "我满血着呢", "intent": "REPORT_STATUS", "slots": ["血99"]}
+{"user": "你还剩多少血", "reply": "我就剩几滴了", "intent": "REPORT_STATUS", "slots": ["血4"]}
+{"user": "你子弹还剩多少", "reply": "弹药不多了", "intent": "REPORT_STATUS", "slots": ["弹3"]}
+{"user": "你还有几个弹匣", "reply": "我还有两个弹匣", "intent": "REPORT_STATUS", "slots": ["弹2"]}
+{"user": "你子弹打完了吗", "reply": "我打空了", "intent": "REPORT_STATUS", "slots": ["弹0"]}
+{"user": "你现在在哪儿", "reply": "我在补给点", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "你躲在哪儿了", "reply": "我在高台上面", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "你跟在我后面吗", "reply": "我跟着你呢", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "你那边怎么样", "reply": "我这边没事", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "你挨了几枪", "reply": "我挨了两枪", "intent": "REPORT_STATUS", "slots": ["血70"]}
+{"user": "你还行不行", "reply": "我还扛得住", "intent": "REPORT_STATUS", "slots": ["血40"]}
+{"user": "你血条还剩啥", "reply": "我血条见底了", "intent": "REPORT_STATUS", "slots": ["血6"]}
+{"user": "你子弹还有多少", "reply": "我子弹还剩半匣", "intent": "REPORT_STATUS", "slots": ["弹15"]}
+{"user": "你在门口吗", "reply": "我在门口蹲着", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "你跑哪去了", "reply": "我刚躲进隧道", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "你血快没了吧", "reply": "我血快干了", "intent": "REPORT_STATUS", "slots": ["血7"]}
+{"user": "你还能打吗", "reply": "我还好能打", "intent": "REPORT_STATUS", "slots": ["血60"]}
+{"user": "你弹匣满没满", "reply": "我弹匣满着", "intent": "REPORT_STATUS", "slots": ["弹30"]}
+{"user": "你在楼梯那边吗", "reply": "我在楼梯这儿", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "你掉血了没", "reply": "我掉了一点血", "intent": "REPORT_STATUS", "slots": ["血85"]}
+{"user": "你还撑得住吗", "reply": "我快撑不住了", "intent": "REPORT_STATUS", "slots": ["血9"]}
+{"user": "你还有几匣子弹", "reply": "我还剩一匣子弹", "intent": "REPORT_STATUS", "slots": ["弹12"]}
+{"user": "你在桥上吗", "reply": "我在桥上待着", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "你还有子弹吗", "reply": "我没子弹了", "intent": "REPORT_STATUS", "slots": ["弹0"]}
+{"user": "你血还剩大半吧", "reply": "我血还有大半", "intent": "REPORT_STATUS", "slots": ["血75"]}
+{"user": "你在房顶吗", "reply": "我在房顶趴着", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "你在箱子旁边吗", "reply": "我就在箱子旁", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "你还能跑动吗", "reply": "我还行还能跑", "intent": "REPORT_STATUS", "slots": ["血65"]}
+{"user": "你子弹剩几发", "reply": "我剩三发子弹", "intent": "REPORT_STATUS", "slots": ["弹3"]}
+{"user": "你在洞口吗", "reply": "我在洞口这儿", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "你血掉得快吗", "reply": "我血掉得挺快", "intent": "REPORT_STATUS", "slots": ["血30"]}
+{"user": "你跟上来了吗", "reply": "我跟着你走呢", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "你藏在什么地方", "reply": "我在墙后躲着", "intent": "REPORT_STATUS", "slots": ["目标我"]}
+{"user": "[血45 弹8]你弹药还有几匣", "reply": "我还有好几匣", "intent": "REPORT_STATUS", "slots": ["血45", "弹8"]}
+{"user": "[血20 弹3]你血是不是快没了", "reply": "我血快空了", "intent": "REPORT_STATUS", "slots": ["血20", "弹3"]}
+{"user": "[血60 弹5]你人在哪儿呢", "reply": "我在路口等你", "intent": "REPORT_STATUS", "slots": ["血60", "弹5"]}
+{"user": "[血80 弹20]你子弹够不够", "reply": "我子弹够用", "intent": "REPORT_STATUS", "slots": ["血80", "弹20"]}
+{"user": "[血15 弹0]你是不是挨打了", "reply": "我挨了一枪", "intent": "REPORT_STATUS", "slots": ["血15", "弹0"]}
+{"user": "[血55 弹18]你躲哪块了", "reply": "我在广场这边", "intent": "REPORT_STATUS", "slots": ["血55", "弹18"]}
+{"user": "[血70 弹25]你还能接着打吗", "reply": "我还能再打会", "intent": "REPORT_STATUS", "slots": ["血70", "弹25"]}
+{"user": "[血90 弹30]你还剩几匣弹", "reply": "我就剩一个匣", "intent": "REPORT_STATUS", "slots": ["血90", "弹30"]}
+{"user": "[血25 弹2]你在哪个拐角", "reply": "我在拐角蹲着", "intent": "REPORT_STATUS", "slots": ["血25", "弹2"]}
+{"user": "[血50 弹10]你血还剩多少", "reply": "我血还剩一点", "intent": "REPORT_STATUS", "slots": ["血50", "弹10"]}
+{"user": "[血40 弹14]你跟在我后头吗", "reply": "我跟着你后面", "intent": "REPORT_STATUS", "slots": ["血40", "弹14"]}
+{"user": "[血10 弹1]你钻哪条道了", "reply": "我在通道里面", "intent": "REPORT_STATUS", "slots": ["血10", "弹1"]}
+{"user": "[血65 弹16]你弹匣还满吗", "reply": "我弹匣快空了", "intent": "REPORT_STATUS", "slots": ["血65", "弹16"]}
+{"user": "[血35 弹6]你那边危险不", "reply": "我这边挺安全", "intent": "REPORT_STATUS", "slots": ["血35", "弹6"]}
+{"user": "[血28 弹11]你在低地吗", "reply": "我在低地这边", "intent": "REPORT_STATUS", "slots": ["血28", "弹11"]}
+{"user": "叫个人过来帮忙", "reply": "我叫人了", "intent": "REQUEST_SUPPORT", "slots": ["地点路口"]}
+{"user": "你帮我喊一下", "reply": "我去喊一下", "intent": "REQUEST_SUPPORT", "slots": ["地点高台"]}
+{"user": "你跟他们说一声", "reply": "我这就说", "intent": "REQUEST_SUPPORT", "slots": ["地点门口"]}
+{"user": "你喊过了没有", "reply": "已经喊了", "intent": "REQUEST_SUPPORT", "slots": ["地点低地"]}
+{"user": "人还得等多久", "reply": "人一会儿就到", "intent": "REQUEST_SUPPORT", "slots": ["地点楼梯"]}
+{"user": "能拉个人过来吗", "reply": "我拉一个过来", "intent": "REQUEST_SUPPORT", "slots": ["地点箱子"]}
+{"user": "你叫了几个", "reply": "我叫了两个", "intent": "REQUEST_SUPPORT", "slots": ["地点广场"]}
+{"user": "你叫得动人吗", "reply": "我叫不动人", "intent": "REQUEST_SUPPORT", "slots": ["地点墙后"]}
+{"user": "有人理你吗", "reply": "没人应我", "intent": "REQUEST_SUPPORT", "slots": ["地点洞口"]}
+{"user": "再喊一遍试试", "reply": "我再说一遍", "intent": "REQUEST_SUPPORT", "slots": ["地点拐角"]}
+{"user": "去叫人过来啊", "reply": "我去叫人过来", "intent": "REQUEST_SUPPORT", "slots": ["地点隧道"]}
+{"user": "你喊了几个人", "reply": "我喊了俩人", "intent": "REQUEST_SUPPORT", "slots": ["地点桥"]}
+{"user": "人什么时候来", "reply": "人马上就来", "intent": "REQUEST_SUPPORT", "slots": ["地点通道"]}
+{"user": "帮我叫人了吗", "reply": "我帮你叫了", "intent": "REQUEST_SUPPORT", "slots": ["地点开阔地"]}
+{"user": "你这就去喊吗", "reply": "我这就去喊", "intent": "REQUEST_SUPPORT", "slots": ["地点出生点"]}
+{"user": "你喊了多久了", "reply": "我喊了半天", "intent": "REQUEST_SUPPORT", "slots": ["地点撤离点"]}
+{"user": "有人过来了吗", "reply": "有个兄弟过来", "intent": "REQUEST_SUPPORT", "slots": ["地点补给点"]}
+{"user": "再喊喊看呗", "reply": "我再喊喊看", "intent": "REQUEST_SUPPORT", "slots": ["地点房顶"]}
+{"user": "你刚才喊了吗", "reply": "我刚喊了一声", "intent": "REQUEST_SUPPORT", "slots": ["地点路口"]}
+{"user": "人走到哪了", "reply": "人已经在路上", "intent": "REQUEST_SUPPORT", "slots": ["地点高台"]}
+{"user": "你去拉人吧", "reply": "我去拉人去", "intent": "REQUEST_SUPPORT", "slots": ["地点门口"]}
+{"user": "你叫得到人吗", "reply": "我叫不到人啊", "intent": "REQUEST_SUPPORT", "slots": ["地点低地"]}
+{"user": "喊完你就回来", "reply": "我喊完就回", "intent": "REQUEST_SUPPORT", "slots": ["地点楼梯"]}
+{"user": "让人过来帮我", "reply": "我让人过去了", "intent": "REQUEST_SUPPORT", "slots": ["地点箱子"]}
+{"user": "再试试喊人", "reply": "我再试试喊", "intent": "REQUEST_SUPPORT", "slots": ["地点广场"]}
+{"user": "你打算怎么说", "reply": "我这就开口", "intent": "REQUEST_SUPPORT", "slots": ["地点墙后"]}
+{"user": "有人答应吗", "reply": "有两个人答应", "intent": "REQUEST_SUPPORT", "slots": ["地点洞口"]}
+{"user": "你喊了几遍了", "reply": "我喊了好几遍", "intent": "REQUEST_SUPPORT", "slots": ["地点拐角"]}
+{"user": "你马上叫人吗", "reply": "我马上叫", "intent": "REQUEST_SUPPORT", "slots": ["地点隧道"]}
+{"user": "去招呼人过来", "reply": "我去招呼一下", "intent": "REQUEST_SUPPORT", "slots": ["地点桥"]}
+{"user": "你拉了几个人", "reply": "我拉了两个来", "intent": "REQUEST_SUPPORT", "slots": ["地点通道"]}
+{"user": "人快到了吧", "reply": "人很快就到", "intent": "REQUEST_SUPPORT", "slots": ["地点开阔地"]}
+{"user": "他们没理你吗", "reply": "我喊了没人理", "intent": "REQUEST_SUPPORT", "slots": ["地点出生点"]}
+{"user": "你传个话过去", "reply": "我这就传话", "intent": "REQUEST_SUPPORT", "slots": ["地点撤离点"]}
+{"user": "你帮我喊人了吗", "reply": "我帮你喊了", "intent": "REQUEST_SUPPORT", "slots": ["地点补给点"]}
+{"user": "[血40 弹9]再去叫一趟", "reply": "我再去叫一趟", "intent": "REQUEST_SUPPORT", "slots": ["地点房顶"]}
+{"user": "[血22 弹4]你喊了三个人吗", "reply": "我喊了三个人", "intent": "REQUEST_SUPPORT", "slots": ["地点路口"]}
+{"user": "[血68 弹15]人都叫齐了吗", "reply": "人都叫齐了", "intent": "REQUEST_SUPPORT", "slots": ["地点高台"]}
+{"user": "[血33 弹7]你这就去叫吗", "reply": "我这就去叫", "intent": "REQUEST_SUPPORT", "slots": ["地点门口"]}
+{"user": "[血77 弹22]喊了没人过来吗", "reply": "我喊了没人来", "intent": "REQUEST_SUPPORT", "slots": ["地点低地"]}
+{"user": "[血18 弹2]你找人去了吗", "reply": "我找人去了", "intent": "REQUEST_SUPPORT", "slots": ["地点楼梯"]}
+{"user": "[血52 弹11]你马上拉人吗", "reply": "我马上拉人", "intent": "REQUEST_SUPPORT", "slots": ["地点箱子"]}
+{"user": "[血29 弹6]你刚才喊了什么", "reply": "我喊了一声", "intent": "REQUEST_SUPPORT", "slots": ["地点广场"]}
+{"user": "[血61 弹18]再去喊喊呗", "reply": "我再去喊喊", "intent": "REQUEST_SUPPORT", "slots": ["地点墙后"]}
+{"user": "[血44 弹13]人到了没有", "reply": "人都到了", "intent": "REQUEST_SUPPORT", "slots": ["地点洞口"]}
+{"user": "[血12 弹1]你叫了几个人", "reply": "我叫了一个", "intent": "REQUEST_SUPPORT", "slots": ["地点拐角"]}
+{"user": "[血86 弹27]你去找他们了吗", "reply": "我去找他们", "intent": "REQUEST_SUPPORT", "slots": ["地点隧道"]}
+{"user": "[血37 弹8]喊了人马上到吗", "reply": "我喊了马上到", "intent": "REQUEST_SUPPORT", "slots": ["地点桥"]}
+{"user": "[血55 弹19]你这就叫人吗", "reply": "我这就叫人", "intent": "REQUEST_SUPPORT", "slots": ["地点通道"]}
+{"user": "[血26 弹5]你传话了没有", "reply": "我传话过去了", "intent": "REQUEST_SUPPORT", "slots": ["地点开阔地"]}

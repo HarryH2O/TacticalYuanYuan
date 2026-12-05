@@ -1,0 +1,100 @@
+{"user": "先去高台看看", "reply": "我去瞅瞅", "intent": "SCOUT", "slots": ["地点高台"]}
+{"user": "[血72 弹15] 低地去看看", "reply": "这就探", "intent": "SCOUT", "slots": ["地点低地"]}
+{"user": "楼梯先摸一下", "reply": "摸过去", "intent": "SCOUT", "slots": ["地点楼梯"]}
+{"user": "门口蹲着看一眼", "reply": "我上前", "intent": "SCOUT", "slots": ["地点门口"]}
+{"user": "[血18 弹3] 房顶上去瞅瞅", "reply": "走一趟", "intent": "SCOUT", "slots": ["地点房顶"]}
+{"user": "洞口探一下", "reply": "我兜一圈", "intent": "SCOUT", "slots": ["地点洞口"]}
+{"user": "[血60 弹0] 隧道你先去转转", "reply": "我去转", "intent": "SCOUT", "slots": ["地点隧道"]}
+{"user": "桥上过去看看", "reply": "我去看看", "intent": "SCOUT", "slots": ["地点桥"]}
+{"user": "[血99 弹22] 墙后摸一下", "reply": "我贴着墙过去", "intent": "SCOUT", "slots": ["地点墙后"]}
+{"user": "广场蹲着过去", "reply": "我蹲着走", "intent": "SCOUT", "slots": ["地点广场"]}
+{"user": "[血33 弹12] 房顶上看一眼", "reply": "我从上面看", "intent": "SCOUT", "slots": ["地点房顶"]}
+{"user": "箱子那边绕一下", "reply": "我绕那边", "intent": "SCOUT", "slots": ["地点箱子"]}
+{"user": "拐角摸过去别急", "reply": "我摸到拐角就停", "intent": "SCOUT", "slots": ["地点拐角"]}
+{"user": "[血55 弹6] 箱子后头慢慢走", "reply": "我贴着箱子走", "intent": "SCOUT", "slots": ["地点箱子"]}
+{"user": "通道你先走一步", "reply": "有情况我喊", "intent": "SCOUT", "slots": ["地点通道"]}
+{"user": "[血21 弹19] 通道里看看有没有人", "reply": "没人我招手", "intent": "SCOUT", "slots": ["地点通道"]}
+{"user": "开阔地去一眼就回", "reply": "我看完就回", "intent": "SCOUT", "slots": ["地点开阔地"]}
+{"user": "[血88 弹30] 出生点我跟着你", "reply": "别跟我", "intent": "SCOUT", "slots": ["地点出生点"]}
+{"user": "撤离点看一眼就撤", "reply": "我很快就回", "intent": "SCOUT", "slots": ["地点撤离点"]}
+{"user": "[血40 弹2] 补给点那边有人", "reply": "看见人我先躲", "intent": "SCOUT", "slots": ["地点补给点"]}
+{"user": "补给点先探探", "reply": "有人我就退回来", "intent": "SCOUT", "slots": ["地点补给点"]}
+{"user": "[血67 弹11] 路口摸过去报我", "reply": "探到路口就报", "intent": "SCOUT", "slots": ["地点路口"]}
+{"user": "[血12 弹5] 门口看一眼就走", "reply": "前门我看一眼就撤", "intent": "SCOUT", "slots": ["地点门口"]}
+{"user": "楼梯口瞄一眼", "reply": "我过去瞄一眼", "intent": "SCOUT", "slots": ["地点楼梯"]}
+{"user": "[血76 弹9] 高台那边先摸", "reply": "我先摸到那边", "intent": "SCOUT", "slots": ["地点高台"]}
+{"user": "低地绕一下看看", "reply": "我绕后看看", "intent": "SCOUT", "slots": ["地点低地"]}
+{"user": "[血50 弹25] 墙后溜过去", "reply": "我贴墙溜过去", "intent": "SCOUT", "slots": ["地点墙后"]}
+{"user": "隧道慢慢走", "reply": "我慢慢摸过去", "intent": "SCOUT", "slots": ["地点隧道"]}
+{"user": "[血48 弹20] 桥上看一眼", "reply": "我上去看一眼", "intent": "SCOUT", "slots": ["地点桥"]}
+{"user": "广场绕到边上", "reply": "我绕到侧边", "intent": "SCOUT", "slots": ["地点广场"]}
+{"user": "[血31 弹7] 拐角先探一下", "reply": "我先探一下", "intent": "SCOUT", "slots": ["地点拐角"]}
+{"user": "开阔地转一圈", "reply": "我去前面转转", "intent": "SCOUT", "slots": ["地点开阔地"]}
+{"user": "[血82 弹4] 洞口转一圈", "reply": "我过去转一圈", "intent": "SCOUT", "slots": ["地点洞口"]}
+{"user": "撤离点那边我看着你先去", "reply": "我盯着那边看", "intent": "SCOUT", "slots": ["地点撤离点"]}
+{"user": "[血35 弹16] 出生点你去看看", "reply": "看见我就喊", "intent": "SCOUT", "slots": ["地点出生点"]}
+{"user": "补给点看完就撤", "reply": "我去看完就撤", "intent": "SCOUT", "slots": ["地点补给点"]}
+{"user": "[血58 弹0] 通道摸到就喊", "reply": "我摸到就报", "intent": "SCOUT", "slots": ["地点通道"]}
+{"user": "楼梯贴边走", "reply": "我贴边走过去", "intent": "SCOUT", "slots": ["地点楼梯"]}
+{"user": "[血17 弹13] 高台底下摸过去", "reply": "我从底下摸", "intent": "SCOUT", "slots": ["地点高台"]}
+{"user": "房顶绕过去瞅瞅", "reply": "我绕过去瞅", "intent": "SCOUT", "slots": ["地点房顶"]}
+{"user": "[血91 弹29] 门口蹲着摸过去", "reply": "我先蹲着摸", "intent": "SCOUT", "slots": ["地点门口"]}
+{"user": "路口看两眼", "reply": "我过去看两眼", "intent": "SCOUT", "slots": ["地点路口"]}
+{"user": "[血44 弹10] 洞口探头看一眼", "reply": "我探头看一眼", "intent": "SCOUT", "slots": ["地点洞口"]}
+{"user": "墙后沿着走", "reply": "我沿着墙走", "intent": "SCOUT", "slots": ["地点墙后"]}
+{"user": "[血69 弹6] 洞口绕过去", "reply": "我从洞口绕", "intent": "SCOUT", "slots": ["地点洞口"]}
+{"user": "箱子那边摸到喊我", "reply": "我摸到那边喊你", "intent": "SCOUT", "slots": ["地点箱子"]}
+{"user": "[血24 弹21] 桥我先过去", "reply": "我先过去看看", "intent": "SCOUT", "slots": ["地点桥"]}
+{"user": "广场跑一趟", "reply": "我跑一趟", "intent": "SCOUT", "slots": ["地点广场"]}
+{"user": "[血77 弹3] 低地前面摸摸", "reply": "我去前面摸摸", "intent": "SCOUT", "slots": ["地点低地"]}
+{"user": "撤离点转一圈就回", "reply": "我转一圈就回", "intent": "SCOUT", "slots": ["地点撤离点"]}
+{"user": "先摸一下前面", "reply": "我去瞅瞅", "intent": "SCOUT", "slots": []}
+{"user": "[血64 弹13] 你去前面看看", "reply": "这就探", "intent": "SCOUT", "slots": []}
+{"user": "探一下情况", "reply": "摸过去", "intent": "SCOUT", "slots": []}
+{"user": "你先过去瞅瞅", "reply": "我上前", "intent": "SCOUT", "slots": []}
+{"user": "[血19 弹4] 我血少你先摸", "reply": "走一趟", "intent": "SCOUT", "slots": []}
+{"user": "前面啥情况", "reply": "我兜一圈", "intent": "SCOUT", "slots": []}
+{"user": "帮我看看前面", "reply": "我去转", "intent": "SCOUT", "slots": []}
+{"user": "[血83 弹21] 去前头转一圈", "reply": "我去看看", "intent": "SCOUT", "slots": []}
+{"user": "上去瞄一眼", "reply": "我贴着墙过去", "intent": "SCOUT", "slots": []}
+{"user": "先过去探探", "reply": "我蹲着走", "intent": "SCOUT", "slots": []}
+{"user": "[血28 弹9] 你走我先躲着", "reply": "我从上面看", "intent": "SCOUT", "slots": []}
+{"user": "你去探探路", "reply": "我绕那边", "intent": "SCOUT", "slots": []}
+{"user": "绕过去看看", "reply": "我摸到拐角就停", "intent": "SCOUT", "slots": []}
+{"user": "[血71 弹17] 先别急着冲", "reply": "我贴着箱子走", "intent": "SCOUT", "slots": []}
+{"user": "你走前头", "reply": "有情况我喊", "intent": "SCOUT", "slots": []}
+{"user": "上去看两眼", "reply": "没人我招手", "intent": "SCOUT", "slots": []}
+{"user": "[血37 弹6] 帮我探一下", "reply": "我看完就回", "intent": "SCOUT", "slots": []}
+{"user": "先过去蹲着看", "reply": "别跟我", "intent": "SCOUT", "slots": []}
+{"user": "摸过去别出声", "reply": "我很快就回", "intent": "SCOUT", "slots": []}
+{"user": "[血92 弹27] 去看看就撤", "reply": "看见人我先躲", "intent": "SCOUT", "slots": []}
+{"user": "前边交给你", "reply": "有人我就退回来", "intent": "SCOUT", "slots": []}
+{"user": "先绕一圈", "reply": "探到路口就报", "intent": "SCOUT", "slots": []}
+{"user": "[血26 弹2] 你贴边走", "reply": "前门我看一眼就撤", "intent": "SCOUT", "slots": []}
+{"user": "从上面看一眼", "reply": "我过去瞄一眼", "intent": "SCOUT", "slots": []}
+{"user": "先别露头", "reply": "我先摸到那边", "intent": "SCOUT", "slots": []}
+{"user": "[血54 弹18] 慢慢摸过去", "reply": "我绕后看看", "intent": "SCOUT", "slots": []}
+{"user": "先探后打", "reply": "我贴墙溜过去", "intent": "SCOUT", "slots": []}
+{"user": "过去瞄一眼就回", "reply": "我慢慢摸过去", "intent": "SCOUT", "slots": []}
+{"user": "[血42 弹11] 你去我盯着", "reply": "我上去看一眼", "intent": "SCOUT", "slots": []}
+{"user": "先走一趟", "reply": "我绕到侧边", "intent": "SCOUT", "slots": []}
+{"user": "帮我兜一圈", "reply": "我先探一下", "intent": "SCOUT", "slots": []}
+{"user": "[血66 弹24] 蹲着过去", "reply": "我去前面转转", "intent": "SCOUT", "slots": []}
+{"user": "前面交给你", "reply": "我过去转一圈", "intent": "SCOUT", "slots": []}
+{"user": "先溜过去", "reply": "我盯着那边看", "intent": "SCOUT", "slots": []}
+{"user": "[血15 弹1] 我缓下你先去", "reply": "看见我就喊", "intent": "SCOUT", "slots": []}
+{"user": "去看完报我", "reply": "我去看完就撤", "intent": "SCOUT", "slots": []}
+{"user": "我跟着你过去", "reply": "我摸到就报", "intent": "SCOUT", "slots": []}
+{"user": "[血80 弹14] 你先去探", "reply": "我贴边走过去", "intent": "SCOUT", "slots": []}
+{"user": "走前面", "reply": "我从底下摸", "intent": "SCOUT", "slots": []}
+{"user": "先摸过去再说", "reply": "我绕过去瞅", "intent": "SCOUT", "slots": []}
+{"user": "[血32 弹8] 探完喊我", "reply": "我先蹲着摸", "intent": "SCOUT", "slots": []}
+{"user": "别冲先看看", "reply": "我过去看两眼", "intent": "SCOUT", "slots": []}
+{"user": "我先绕后", "reply": "我探头看一眼", "intent": "SCOUT", "slots": []}
+{"user": "[血75 弹29] 过去看一眼", "reply": "我沿着墙走", "intent": "SCOUT", "slots": []}
+{"user": "你去前面蹲着", "reply": "我从洞口绕", "intent": "SCOUT", "slots": []}
+{"user": "先看看有没有人", "reply": "我摸到那边喊你", "intent": "SCOUT", "slots": []}
+{"user": "[血23 弹5] 我补血你先探", "reply": "我先过去看看", "intent": "SCOUT", "slots": []}
+{"user": "先看一眼再动", "reply": "我跑一趟", "intent": "SCOUT", "slots": []}
+{"user": "你先走我跟着", "reply": "我去前面摸摸", "intent": "SCOUT", "slots": []}
+{"user": "摸到就喊我", "reply": "我转一圈就回", "intent": "SCOUT", "slots": []}

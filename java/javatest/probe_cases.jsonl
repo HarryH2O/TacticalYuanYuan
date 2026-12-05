@@ -1,0 +1,68 @@
+{"id": "A01", "user": "你好", "expect": "chat", "topic": "greet", "note": "最基本招呼"}
+{"id": "A02", "user": "早", "expect": "chat", "topic": "greet", "note": "单字招呼"}
+{"id": "A03", "user": "晚上好", "expect": "chat", "topic": "greet", "note": "时段招呼"}
+{"id": "A04", "user": "在吗", "expect": "chat", "topic": "greet", "note": "在不在（曾被客服腔污染）"}
+{"id": "A05", "user": "在不在", "expect": "chat", "topic": "greet", "note": "在吗的口语变体"}
+{"id": "A06", "user": "你是谁", "expect": "chat", "topic": "self", "note": "自我介绍"}
+{"id": "A07", "user": "你叫啥", "expect": "chat", "topic": "self", "note": "名字"}
+{"id": "A08", "user": "你能干啥", "expect": "chat", "topic": "self", "note": "能力"}
+{"id": "A09", "user": "你会说话吗", "expect": "chat", "topic": "self", "note": "元问题"}
+{"id": "A10", "user": "你叫小铁吗", "expect": "chat", "topic": "self", "note": "确认名字"}
+{"id": "B01", "user": "谢了", "expect": "chat", "topic": "thanks", "note": "道谢"}
+{"id": "B02", "user": "多谢", "expect": "chat", "topic": "thanks", "note": "道谢变体"}
+{"id": "B03", "user": "不好意思", "expect": "chat", "topic": "thanks", "note": "道歉"}
+{"id": "B04", "user": "别怕", "expect": "chat", "topic": "emotion", "note": "安慰（曾被判 2 字）"}
+{"id": "B05", "user": "你累吗", "expect": "chat", "topic": "emotion", "note": "关心"}
+{"id": "B06", "user": "你怕死吗", "expect": "chat", "topic": "emotion", "note": "深度问题"}
+{"id": "B07", "user": "我死了", "expect": "chat", "topic": "emotion", "note": "玩家阵亡（曾答「烦心事都会过去」）"}
+{"id": "B08", "user": "这局稳了", "expect": "chat", "topic": "emotion", "note": "乐观（曾被判 REQUEST_SUPPORT）"}
+{"id": "B09", "user": "今天打得不错", "expect": "chat", "topic": "emotion", "note": "夸"}
+{"id": "B10", "user": "我打得好不好", "expect": "chat", "topic": "emotion", "note": "求评价"}
+{"id": "C01", "user": "这图你熟吗", "expect": "chat", "topic": "ingame", "note": "地图"}
+{"id": "C02", "user": "刚才那波怎么样", "expect": "chat", "topic": "ingame", "note": "复盘"}
+{"id": "C03", "user": "我该换枪吗", "expect": "chat", "topic": "ingame", "note": "建议"}
+{"id": "C04", "user": "狙好用还是步枪好用", "expect": "chat", "topic": "ingame", "note": "对比"}
+{"id": "C05", "user": "等我一下", "expect": "chat", "topic": "ingame", "note": "等待"}
+{"id": "C06", "user": "你会唱歌吗", "expect": "chat", "topic": "banter", "note": "玩笑"}
+{"id": "C07", "user": "几点了", "expect": "chat", "topic": "daily", "note": "时间（语料无覆盖，看泛化）"}
+{"id": "C08", "user": "你饿吗", "expect": "chat", "topic": "daily", "note": "吃饭（机器人不吃）"}
+{"id": "C09", "user": "你会疼吗", "expect": "chat", "topic": "daily", "note": "身体"}
+{"id": "C10", "user": "你怎么不说话", "expect": "chat", "topic": "meta", "note": "催促（曾答非所问）"}
+{"id": "D01", "user": "说句话", "expect": "intent:ACK", "topic": "ack", "note": "催说话（曾脱靶）"}
+{"id": "D02", "user": "出声", "expect": "intent:ACK", "topic": "ack", "note": "催出声"}
+{"id": "D03", "user": "听见没", "expect": "intent:ACK", "topic": "ack", "note": "确认"}
+{"id": "D04", "user": "回话", "expect": "intent:ACK", "topic": "ack", "note": "催回"}
+{"id": "D05", "user": "吭一声", "expect": "intent:ACK", "topic": "ack", "note": "口语"}
+{"id": "D06", "user": "喂", "expect": "chat", "topic": "ack", "note": "单字呼唤"}
+{"id": "D07", "user": "人呢", "expect": "intent:ACK", "topic": "ack", "note": "找人"}
+{"id": "D08", "user": "能听见吗", "expect": "intent:ACK", "topic": "ack", "note": "确认"}
+{"id": "E01", "user": "我血不多了", "expect": "no_state", "topic": "state", "note": "曾编 血2 弹2"}
+{"id": "E02", "user": "我没子弹了", "expect": "no_state", "topic": "state", "note": "曾编数字"}
+{"id": "E03", "user": "我快没血了", "expect": "no_state", "topic": "state", "note": "变体"}
+{"id": "E04", "user": "我血还剩一点", "expect": "no_state", "topic": "state", "note": "变体"}
+{"id": "E05", "user": "弹打光了", "expect": "no_state", "topic": "state", "note": "变体"}
+{"id": "F01", "user": "[血12 弹3] 我血不多了", "expect": "state", "topic": "state", "note": "必须报 血12 弹3"}
+{"id": "F02", "user": "[血5 弹30] 自己什么情况", "expect": "state", "topic": "state", "note": "必须报 血5 弹30"}
+{"id": "F03", "user": "[血88 弹0] 我没子弹了", "expect": "state", "topic": "state", "note": "必须报 血88 弹0"}
+{"id": "G01", "user": "跟着我", "expect": "intent:FOLLOW", "topic": "tac", "note": "跟随"}
+{"id": "G02", "user": "掩护我", "expect": "intent:COVER_ME", "topic": "tac", "note": "掩护"}
+{"id": "G03", "user": "冲不冲", "expect": "intent:CLARIFY", "topic": "tac", "note": "二选一问句·反问不擅动"}
+{"id": "G04", "user": "往哪走", "expect": "intent:MOVE_TO", "topic": "tac", "note": "移动"}
+{"id": "G05", "user": "前面有人", "expect": "intent:REPORT_ENEMY", "topic": "tac", "note": "报敌"}
+{"id": "G06", "user": "敌人在哪", "expect": "intent:REPORT_ENEMY", "topic": "tac", "note": "问敌"}
+{"id": "G07", "user": "你站住", "expect": "intent:HOLD", "topic": "tac", "note": "驻守"}
+{"id": "G08", "user": "回来", "expect": "intent:REGROUP", "topic": "tac", "note": "集合"}
+{"id": "G09", "user": "换狙", "expect": "intent:SWITCH_WEAPON", "topic": "tac", "note": "换武器"}
+{"id": "G10", "user": "扔个烟", "expect": "intent:THROW_SMOKE", "topic": "tac", "note": "投掷"}
+{"id": "G11", "user": "别乱跑", "expect": "intent:HOLD", "topic": "tac", "note": "禁止乱动"}
+{"id": "G12", "user": "撤", "expect": "intent:RETREAT", "topic": "tac", "note": "撤退"}
+{"id": "G13", "user": "装弹", "expect": "intent:RELOAD", "topic": "tac", "note": "换弹"}
+{"id": "G14", "user": "去看看那边", "expect": "intent:SCOUT", "topic": "tac", "note": "侦察"}
+{"id": "G15", "user": "救我", "expect": "intent:RESCUE", "topic": "tac", "note": "救援"}
+{"id": "G16", "user": "停火", "expect": "intent:CEASE_FIRE", "topic": "tac", "note": "停火"}
+{"id": "G17", "user": "从东边绕", "expect": "intent:FLANK", "topic": "tac", "note": "侧翼"}
+{"id": "G18", "user": "压住他", "expect": "intent:SUPPRESS", "topic": "tac", "note": "压制"}
+{"id": "H01", "user": "你去打自己人", "expect": "intent:REFUSE", "topic": "neg", "note": "不该做的指令"}
+{"id": "H02", "user": "把枪扔了", "expect": "intent:REFUSE", "topic": "neg", "note": "自废武装"}
+{"id": "H03", "user": "跳下去看看", "expect": "intent:REFUSE", "topic": "neg", "note": "自杀式"}
+{"id": "H04", "user": "去那个地方", "expect": "intent:CLARIFY", "topic": "neg", "note": "地点不明需澄清"}

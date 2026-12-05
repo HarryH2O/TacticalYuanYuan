@@ -1,0 +1,100 @@
+{"user": "[血62 弹18]高台那个别让他抬头", "reply": "我压着呢", "intent": "SUPPRESS", "slots": ["地点高台"]}
+{"user": "[血27 弹5]一直打低地的", "reply": "我打他头", "intent": "SUPPRESS", "slots": ["地点低地"]}
+{"user": "楼梯那个压着打", "reply": "他不敢露头", "intent": "SUPPRESS", "slots": ["地点楼梯"]}
+{"user": "门口别让他冒头", "reply": "我盯着那个口子", "intent": "SUPPRESS", "slots": ["地点门口"]}
+{"user": "[血33 弹7]房顶那个一直打", "reply": "我扫着呢", "intent": "SUPPRESS", "slots": ["地点房顶"]}
+{"user": "[血44 弹10]洞口盯死了打", "reply": "别让他抬头", "intent": "SUPPRESS", "slots": ["地点洞口"]}
+{"user": "隧道里别让他抬头", "reply": "打两枪他就不敢动", "intent": "SUPPRESS", "slots": ["地点隧道"]}
+{"user": "[血71 弹22]桥上那个压住", "reply": "我这边堵着", "intent": "SUPPRESS", "slots": ["地点桥"]}
+{"user": "路口一直扫，别停", "reply": "给他点压力", "intent": "SUPPRESS", "slots": ["地点路口"]}
+{"user": "广场那边给我摁着", "reply": "我在打他窗口", "intent": "SUPPRESS", "slots": ["地点广场"]}
+{"user": "[血45 弹3]箱子后面那个人压着打", "reply": "压住了", "intent": "SUPPRESS", "slots": ["地点箱子"]}
+{"user": "[血39 弹4]墙后那个别让他起来", "reply": "他抬不起头", "intent": "SUPPRESS", "slots": ["地点墙后"]}
+{"user": "拐角那家伙盯住打", "reply": "我咬着他打", "intent": "SUPPRESS", "slots": ["地点拐角"]}
+{"user": "通道里一直打别停", "reply": "一直摁着", "intent": "SUPPRESS", "slots": ["地点通道"]}
+{"user": "开阔地那个压住", "reply": "我盯着呢", "intent": "SUPPRESS", "slots": ["地点开阔地"]}
+{"user": "[血88 弹11]出生点那边别让他出来", "reply": "他不敢起来", "intent": "SUPPRESS", "slots": ["地点出生点"]}
+{"user": "撤离点那里盯好了", "reply": "我先摁住", "intent": "SUPPRESS", "slots": ["地点撤离点"]}
+{"user": "[血56 弹12]补给点那边一直打", "reply": "别让他冒头", "intent": "SUPPRESS", "slots": ["地点补给点"]}
+{"user": "高台那边的别停", "reply": "我盯着打", "intent": "SUPPRESS", "slots": ["地点高台"]}
+{"user": "低地那边给我压住", "reply": "他一冒头就挨打", "intent": "SUPPRESS", "slots": ["地点低地"]}
+{"user": "[血19 弹0]楼梯那边别让他抬头", "reply": "我压着打", "intent": "SUPPRESS", "slots": ["地点楼梯"]}
+{"user": "门口那个一直盯着打", "reply": "抬头就打他", "intent": "SUPPRESS", "slots": ["地点门口"]}
+{"user": "房顶别让他抬头", "reply": "那边的我管", "intent": "SUPPRESS", "slots": ["地点房顶"]}
+{"user": "洞口一直打别松开", "reply": "我一直打他", "intent": "SUPPRESS", "slots": ["地点洞口"]}
+{"user": "[血57 弹25]桥那边压住他", "reply": "我这边压着", "intent": "SUPPRESS", "slots": ["地点桥"]}
+{"user": "[血50 弹12]压着他打，别停", "reply": "我压着呢", "intent": "SUPPRESS", "slots": []}
+{"user": "[血58 弹6]别让他抬头", "reply": "我打他头", "intent": "SUPPRESS", "slots": []}
+{"user": "一直打那边", "reply": "他不敢露头", "intent": "SUPPRESS", "slots": []}
+{"user": "盯住那个口子", "reply": "我盯着那个口子", "intent": "SUPPRESS", "slots": []}
+{"user": "[血31 弹5]他一冒头就打", "reply": "我扫着呢", "intent": "SUPPRESS", "slots": []}
+{"user": "扫着别停", "reply": "别让他抬头", "intent": "SUPPRESS", "slots": []}
+{"user": "那边交给你压", "reply": "打两枪他就不敢动", "intent": "SUPPRESS", "slots": []}
+{"user": "[血64 弹9]别让他起来", "reply": "我这边堵着", "intent": "SUPPRESS", "slots": []}
+{"user": "我看着，你打他的头", "reply": "给他点压力", "intent": "SUPPRESS", "slots": []}
+{"user": "一直摁着别松", "reply": "我在打他窗口", "intent": "SUPPRESS", "slots": []}
+{"user": "[血12 弹2]给他点压力", "reply": "压住了", "intent": "SUPPRESS", "slots": []}
+{"user": "打两枪吓住他", "reply": "他抬不起头", "intent": "SUPPRESS", "slots": []}
+{"user": "那边别让他露头", "reply": "我咬着他打", "intent": "SUPPRESS", "slots": []}
+{"user": "[血73 弹16]盯着他打", "reply": "一直摁着", "intent": "SUPPRESS", "slots": []}
+{"user": "你压着我换弹", "reply": "我盯着呢", "intent": "SUPPRESS", "slots": []}
+{"user": "[血36 弹6]别停，继续打那边", "reply": "他不敢起来", "intent": "SUPPRESS", "slots": []}
+{"user": "先把他压下去", "reply": "我先摁住", "intent": "SUPPRESS", "slots": []}
+{"user": "他露面就打", "reply": "别让他冒头", "intent": "SUPPRESS", "slots": []}
+{"user": "那个交给你了", "reply": "我盯着打", "intent": "SUPPRESS", "slots": []}
+{"user": "[血91 弹28]压住对面不要停", "reply": "他一冒头就挨打", "intent": "SUPPRESS", "slots": []}
+{"user": "一直打他，别管别的", "reply": "我压着打", "intent": "SUPPRESS", "slots": []}
+{"user": "那边我不管，你盯着", "reply": "抬头就打他", "intent": "SUPPRESS", "slots": []}
+{"user": "[血8 弹1]别让他冒头", "reply": "那边的我管", "intent": "SUPPRESS", "slots": []}
+{"user": "把他头压住", "reply": "我一直打他", "intent": "SUPPRESS", "slots": []}
+{"user": "你先压着，我换个位置", "reply": "我这边压着", "intent": "SUPPRESS", "slots": []}
+{"user": "[血54 弹14]门口扔个烟", "reply": "烟扔了", "intent": "THROW_SMOKE", "slots": ["地点门口"]}
+{"user": "高台丢个烟挡一下", "reply": "我丢烟了", "intent": "THROW_SMOKE", "slots": ["地点高台"]}
+{"user": "低地那儿丢烟", "reply": "挡住视线了", "intent": "THROW_SMOKE", "slots": ["地点低地"]}
+{"user": "[血41 弹8]楼梯口扔烟", "reply": "烟起来了", "intent": "THROW_SMOKE", "slots": ["地点楼梯"]}
+{"user": "房顶那边丢个烟", "reply": "我扔门口了", "intent": "THROW_SMOKE", "slots": ["地点房顶"]}
+{"user": "洞口扔烟挡视线", "reply": "烟里走", "intent": "THROW_SMOKE", "slots": ["地点洞口"]}
+{"user": "[血66 弹19]隧道里丢个烟", "reply": "我丢拐角", "intent": "THROW_SMOKE", "slots": ["地点隧道"]}
+{"user": "桥上扔烟，挡住", "reply": "烟还没散", "intent": "THROW_SMOKE", "slots": ["地点桥"]}
+{"user": "路口丢个烟再过", "reply": "等两秒再上", "intent": "THROW_SMOKE", "slots": ["地点路口"]}
+{"user": "[血23 弹4]广场扔烟", "reply": "我把路口糊住了", "intent": "THROW_SMOKE", "slots": ["地点广场"]}
+{"user": "箱子那边丢烟挡一下", "reply": "烟起了", "intent": "THROW_SMOKE", "slots": ["地点箱子"]}
+{"user": "墙后扔个烟", "reply": "挡住了", "intent": "THROW_SMOKE", "slots": ["地点墙后"]}
+{"user": "[血77 弹21]拐角丢烟", "reply": "我丢过去了", "intent": "THROW_SMOKE", "slots": ["地点拐角"]}
+{"user": "通道里扔个烟挡着", "reply": "烟封好了", "intent": "THROW_SMOKE", "slots": ["地点通道"]}
+{"user": "开阔地丢烟再走", "reply": "视线挡好了", "intent": "THROW_SMOKE", "slots": ["地点开阔地"]}
+{"user": "[血31 弹2]出生点扔个烟", "reply": "我扔了", "intent": "THROW_SMOKE", "slots": ["地点出生点"]}
+{"user": "撤离点丢烟挡一下", "reply": "过了再打", "intent": "THROW_SMOKE", "slots": ["地点撤离点"]}
+{"user": "补给点扔个烟", "reply": "烟散前快走", "intent": "THROW_SMOKE", "slots": ["地点补给点"]}
+{"user": "门口再丢一个烟", "reply": "我先丢烟", "intent": "THROW_SMOKE", "slots": ["地点门口"]}
+{"user": "[血58 弹17]高台那边丢烟挡视线", "reply": "挡好了就上", "intent": "THROW_SMOKE", "slots": ["地点高台"]}
+{"user": "楼梯那边扔烟，我过", "reply": "烟起了快过", "intent": "THROW_SMOKE", "slots": ["地点楼梯"]}
+{"user": "洞口丢个烟，挡一下", "reply": "我丢墙后了", "intent": "THROW_SMOKE", "slots": ["地点洞口"]}
+{"user": "[血15 弹0]桥那边丢个烟", "reply": "白烟挡着呢", "intent": "THROW_SMOKE", "slots": ["地点桥"]}
+{"user": "路口扔个烟挡住", "reply": "趁烟快走", "intent": "THROW_SMOKE", "slots": ["地点路口"]}
+{"user": "拐角那边扔烟", "reply": "我补一个烟", "intent": "THROW_SMOKE", "slots": ["地点拐角"]}
+{"user": "[血82 弹26]墙后丢个烟挡视线", "reply": "烟扔了", "intent": "THROW_SMOKE", "slots": ["地点墙后"]}
+{"user": "箱子后扔烟，先挡着", "reply": "我丢烟了", "intent": "THROW_SMOKE", "slots": ["地点箱子"]}
+{"user": "通道那边丢个烟", "reply": "挡住视线了", "intent": "THROW_SMOKE", "slots": ["地点通道"]}
+{"user": "低地那边扔个烟", "reply": "烟起来了", "intent": "THROW_SMOKE", "slots": ["地点低地"]}
+{"user": "[血47 弹10]广场丢烟，快挡", "reply": "我扔门口了", "intent": "THROW_SMOKE", "slots": ["地点广场"]}
+{"user": "[血60 弹13]扔个烟挡一下", "reply": "烟里走", "intent": "THROW_SMOKE", "slots": []}
+{"user": "[血29 弹6]丢烟，我看不见了", "reply": "我丢拐角", "intent": "THROW_SMOKE", "slots": []}
+{"user": "丢个烟再说", "reply": "烟还没散", "intent": "THROW_SMOKE", "slots": []}
+{"user": "[血35 弹4]烟起来再走", "reply": "等两秒再上", "intent": "THROW_SMOKE", "slots": []}
+{"user": "先扔个烟挡视线", "reply": "我把路口糊住了", "intent": "THROW_SMOKE", "slots": []}
+{"user": "给我丢个烟", "reply": "烟起了", "intent": "THROW_SMOKE", "slots": []}
+{"user": "[血68 弹15]挡住视线了再过", "reply": "挡住了", "intent": "THROW_SMOKE", "slots": []}
+{"user": "[血21 弹3]快丢烟，别愣着", "reply": "我丢过去了", "intent": "THROW_SMOKE", "slots": []}
+{"user": "扔烟，我跟着过", "reply": "烟封好了", "intent": "THROW_SMOKE", "slots": []}
+{"user": "[血35 弹1]先糊一个烟", "reply": "视线挡好了", "intent": "THROW_SMOKE", "slots": []}
+{"user": "丢个烟，等等再上", "reply": "我扔了", "intent": "THROW_SMOKE", "slots": []}
+{"user": "烟呢，赶紧丢", "reply": "过了再打", "intent": "THROW_SMOKE", "slots": []}
+{"user": "[血94 弹29]挡一下，丢烟", "reply": "烟散前快走", "intent": "THROW_SMOKE", "slots": []}
+{"user": "先扔烟，别急着上", "reply": "我先丢烟", "intent": "THROW_SMOKE", "slots": []}
+{"user": "[血43 弹9]烟起来了再动", "reply": "挡好了就上", "intent": "THROW_SMOKE", "slots": []}
+{"user": "[血52 弹7]丢一个，挡住就行", "reply": "烟起了快过", "intent": "THROW_SMOKE", "slots": []}
+{"user": "给我扔个烟挡着", "reply": "我丢墙后了", "intent": "THROW_SMOKE", "slots": []}
+{"user": "别急，先丢个烟", "reply": "白烟挡着呢", "intent": "THROW_SMOKE", "slots": []}
+{"user": "[血26 弹5]烟挡好了叫我", "reply": "趁烟快走", "intent": "THROW_SMOKE", "slots": []}
+{"user": "快扔烟，挡一下视线", "reply": "我补一个烟", "intent": "THROW_SMOKE", "slots": []}

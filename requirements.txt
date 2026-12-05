@@ -1,0 +1,30 @@
+# 战术沅沅 TacticalYuanYuan —— Python 侧依赖（训练 / 评测 / 报告）
+#
+# 只有 Python 侧需要这些；**推理侧不需要**，线上推理走 java/ 的纯 JDK 内核。
+# 安装：
+#   python -m venv .venv
+#   .venv/Scripts/python.exe -m pip install -r requirements.txt      # Windows
+#   .venv/bin/python -m pip install -r requirements.txt              # Linux / macOS
+#
+# 版本是实测通过的组合（CPU 单核训练 + 评测 + 出图）。没写死小版本号，
+# 但 torch 与 numpy 的次版本不要跨太大 —— ref_numpy.py 的数值对齐是按这组版本核对的。
+
+# --- 必需：训练与评测 ---
+torch>=2.9,<3
+numpy>=2.5,<3
+
+# --- 必需：报告出图 ---
+matplotlib>=3.11,<4
+
+# --- 可选：教师语料提取（.xz 压缩包） ---
+# tools/extract_teacher.py 用到；不跑教师语料提取可以不装。
+zstandard>=0.25,<1
+
+# --- 可选：ONNX 导出对照（bench/bench_onnx.py） ---
+# 仅用于「ONNX Runtime 会不会更省内存」这类对照实验，
+# 结论是运行时本身吃掉 200 MB+，已否决该路线。不跑对照实验可以不装。
+# onnxruntime>=1.32,<2
+
+# --- 可选：AMD 显卡训练（Windows + DirectML） ---
+# 见 docs/GPU_TRAIN.md。CPU 训练不需要。
+# torch-directml>=0.2

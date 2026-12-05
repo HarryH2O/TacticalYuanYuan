@@ -1,0 +1,67 @@
+== 环境 ==
+可用核数 1
+最大堆 92 MB
+加载耗时 129 ms
+
+== 10 轮会话（1k 上下文）==
+第 1轮 hist=0 东北那边几个人      -> 东北边两个，近      REPORT_ENEMY[方位东北]  (555 ms)
+第 2轮 hist=1 多远           -> 后面跟着         FOLLOW[]         期望 REPORT_ENEMY (70 ms)
+第 3轮 hist=2 打他们          -> 压上了          SUPPRESS[]        (0 ms)
+第 4轮 hist=3 我血不多了，掩护我    -> 我压着          COVER_ME[目标我]     (143 ms)
+第 5轮 hist=4 先退一下         -> 退了           RETREAT[]         (53 ms)
+第 6轮 hist=5 退到哪          -> 先撤           RETREAT[]         (56 ms)
+第 7轮 hist=6 路口集合         -> 我过去          REGROUP[]         (62 ms)
+第 8轮 hist=7 谁还有烟         -> 我还有一根        THROW_SMOKE[]     (0 ms)
+第 9轮 hist=8 门口扔个烟        -> 封上了          THROW_SMOKE[]     (165 ms)
+第10轮 hist=9 跟我上          -> 跟上了          PUSH[]            (0 ms)
+会话轮数 1 ｜ 意图命中 9/10
+
+== 冷启动单轮延迟 ==
+LAT 45 去高台
+LAT 0 掩护我
+LAT 48 对面在楼梯口架着
+LAT 43 换个狙
+LAT 0 撤
+LAT 38 扔个雷
+LAT 0 你好
+LAT 0 往哪走
+LAT 33 守住这个口子
+LAT 0 跟我走
+LAT 0 救我
+LAT 0 停火
+LAT 41 去高台
+LAT 0 掩护我
+LAT 48 对面在楼梯口架着
+LAT 46 换个狙
+LAT 0 撤
+LAT 36 扔个雷
+LAT 0 你好
+LAT 0 往哪走
+LAT 31 守住这个口子
+LAT 0 跟我走
+LAT 0 救我
+LAT 0 停火
+LAT 41 去高台
+LAT 0 掩护我
+LAT 56 对面在楼梯口架着
+LAT 47 换个狙
+LAT 0 撤
+LAT 34 扔个雷
+LAT 0 你好
+LAT 0 往哪走
+LAT 29 守住这个口子
+LAT 0 跟我走
+LAT 0 救我
+LAT 0 停火
+样本 36 ｜ 平均 17.1 ms ｜ 最差 56 ms
+
+== 内存 ==
+堆 已用 65 MB / 已提交 92 MB / 上限 92 MB
+进程 RSS 143 MB
+
+[stderr]
+WARNING: Using incubator modules: jdk.incubator.vector
+12月 05, 2026 5:13:40 下午 com.Harry_H2O.tacticalyuanyuan.core.chat.BotChatEngine open
+信息: [tcb-llm] 已加载 sft_v16_int8.tcbw，权重 40MB，词表 8302
+12月 05, 2026 5:13:40 下午 com.Harry_H2O.tacticalyuanyuan.core.chat.BotPhrasebook load
+信息: [tcb-llm] 短语表 3199 条

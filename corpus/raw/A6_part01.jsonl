@@ -1,0 +1,100 @@
+{"user": "你回家里补一下", "reply": "这就过去", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "[血63 弹12] 回老家吧", "reply": "我回去了", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "回出生地，快", "reply": "行，马上", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "先去复活点待着", "reply": "家里是吧", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "[血42 弹8] 家里见", "reply": "我过去补", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "老家那边等我", "reply": "好的", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "撤回家里面", "reply": "走，我去", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "[血15 弹3] 回出生地补补", "reply": "补一下就来", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "复活点走一趟", "reply": "我回家", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "去家里拿点东西", "reply": "复活点是吧", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "[血71 弹20] 回老家歇会", "reply": "这就过去", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "家里蹲着别动", "reply": "我回去了", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "出生地集合", "reply": "行，马上", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "[血33 弹11] 我先回家里了", "reply": "家里是吧", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "往复活点撤", "reply": "我过去补", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "老家回一下", "reply": "好的", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "[血88 弹25] 回家里补弹", "reply": "走，我去", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "去出生地那边", "reply": "补一下就来", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "家里我去看看", "reply": "我回家", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "[血5 弹1] 赶紧回复活点", "reply": "复活点是吧", "intent": "MOVE_TO", "slots": ["地点出生点"]}
+{"user": "去撤离区", "reply": "撤离点是吧", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "[血20 弹6] 撤离线那边走", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "撤的地方在哪", "reply": "我撤了", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "往撤离区靠", "reply": "行嘞", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "[血55 弹14] 先撤离线集合", "reply": "这就走", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "撤离区等你", "reply": "撤的地方是吧", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "撤的地方我去了", "reply": "我先撤了", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "[血9 弹2] 快去撤离区", "reply": "行，撤", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "撤离线走起", "reply": "这就撤", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "撤离区我过去", "reply": "我这就去", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "[血66 弹19] 撤的地方是这吗", "reply": "撤离点是吧", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "先撤到撤离区", "reply": "马上到", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "撤离区走一趟", "reply": "我撤了", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "[血40 弹9] 我往撤离区去", "reply": "行嘞", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "撤离线碰头", "reply": "这就走", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "去撤的地方", "reply": "撤的地方是吧", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "[血30 弹7] 撤离区见", "reply": "我先撤了", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "撤的地方等着", "reply": "行，撤", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "撤离区方向走", "reply": "这就撤", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "[血74 弹22] 先去撤离线", "reply": "我这就去", "intent": "MOVE_TO", "slots": ["地点撤离点"]}
+{"user": "去补给箱拿点", "reply": "我去拿点东西", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "[血50 弹4] 补给区走一下", "reply": "收到", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "拿补给那有东西吗", "reply": "去拿补给", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "补给箱这边来", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "[血12 弹0] 去补给箱补弹", "reply": "补给箱是吧", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "补给区我去", "reply": "拿完就回", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "拿补给那等我", "reply": "我去补给区", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "[血60 弹17] 补给箱那边走", "reply": "好嘞", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "去补给区看看", "reply": "补完过来", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "拿补给那走起", "reply": "补给那我去", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "[血35 弹5] 补给箱补一下", "reply": "我去拿点东西", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "补给区有啥", "reply": "收到", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "往补给箱去", "reply": "去拿补给", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "[血80 弹26] 拿补给那集合", "reply": "我过去", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "补给箱我先去", "reply": "补给箱是吧", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "补给区等我", "reply": "拿完就回", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "[血25 弹10] 去拿补给那", "reply": "我去补给区", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "补给箱见", "reply": "好嘞", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "补给区走一趟", "reply": "补完过来", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "[血45 弹13] 先去补给箱", "reply": "补给那我去", "intent": "MOVE_TO", "slots": ["地点补给点"]}
+{"user": "去空地看看", "reply": "我去空地", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "[血58 弹15] 外面空地走", "reply": "空地收到", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "大开阔那边去", "reply": "去空地看看", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "空地集合", "reply": "知道了", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "[血18 弹3] 外面空地等我", "reply": "外面空地是吧", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "大开阔我过去", "reply": "我到空地了", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "空地走一趟", "reply": "大开阔收到", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "[血69 弹21] 去空地转转", "reply": "我先过去", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "外面空地有动静", "reply": "空地我去", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "大开阔见", "reply": "开阔地收到", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "[血28 弹8] 空地这边来", "reply": "我去空地", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "去大开阔", "reply": "空地收到", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "外面空地走起", "reply": "去空地看看", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "[血91 弹29] 空地我先去", "reply": "知道了", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "大开阔等等我", "reply": "外面空地是吧", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "空地那边等我", "reply": "我到空地了", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "[血7 弹2] 赶紧去空地", "reply": "大开阔收到", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "外面空地集合", "reply": "我先过去", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "大开阔走一下", "reply": "空地我去", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "[血47 弹11] 去外面空地", "reply": "开阔地收到", "intent": "MOVE_TO", "slots": ["地点开阔地"]}
+{"user": "上面有人吗", "reply": "上面是吧", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血62 弹16] 台上走一趟", "reply": "我去高台", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "高处等我", "reply": "高处见", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "上面我去", "reply": "我上去了", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血22 弹4] 去上面看看", "reply": "台上见", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "台上集合", "reply": "高处我去", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "高处这边来", "reply": "我这就上", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血73 弹18] 上面走起", "reply": "上面我去", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "去台上蹲着", "reply": "高台收到", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "高处我过去", "reply": "台上等我", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血38 弹9] 上面见", "reply": "上面是吧", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "台上等我", "reply": "我去高台", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "高处有位置吗", "reply": "高处见", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血84 弹24] 去上面占个高点", "reply": "我上去了", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "台上我先上", "reply": "台上见", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "上面那边集合", "reply": "高处我去", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血14 弹6] 赶紧上高处", "reply": "我这就上", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "台上走一趟", "reply": "上面我去", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "上面等我", "reply": "高台收到", "intent": "MOVE_TO", "slots": ["地点高台"]}
+{"user": "[血51 弹12] 高处走起", "reply": "台上等我", "intent": "MOVE_TO", "slots": ["地点高台"]}

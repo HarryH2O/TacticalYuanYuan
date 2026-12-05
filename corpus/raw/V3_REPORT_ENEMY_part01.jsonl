@@ -1,0 +1,40 @@
+{"user": "他们几个人呢", "reply": "东那边三个，中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量三", "距离中"]}
+{"user": "哪边有人啊", "reply": "一个，右边，远", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量一", "距离远"]}
+{"user": "对面还有几个", "reply": "南面一个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量一", "距离中"]}
+{"user": "人多不多呀", "reply": "一个在东南，近", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量一", "距离近"]}
+{"user": "离得远不远呢", "reply": "西南那边三个，近", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量三", "距离近"]}
+{"user": "前面有几个啊", "reply": "三个，前边，近", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量三", "距离近"]}
+{"user": "左边有人没", "reply": "左角两个，中", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量两", "距离中"]}
+{"user": "右边有几个呢", "reply": "三个，右边，近", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量三", "距离近"]}
+{"user": "桥那头有人啊", "reply": "东边有三个，近", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量三", "距离近"]}
+{"user": "[血28 弹20] 高台上有几个呢", "reply": "东南面多个，挺近", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量多", "距离近"]}
+{"user": "门口站着几个呀", "reply": "西南边有多个，远", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量多", "距离远"]}
+{"user": "楼梯口有人呀", "reply": "两个，左边，近", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量两", "距离近"]}
+{"user": "房顶上有人没", "reply": "西北边多个，远", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量多", "距离远"]}
+{"user": "墙后躲着几个呢", "reply": "后边有三个，近", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离近"]}
+{"user": "[血25 弹2] 拐角那边几个啊", "reply": "北角一个，远", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量一", "距离远"]}
+{"user": "[血8 弹2] 路口那边有人呀", "reply": "一个在东北边，近", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量一", "距离近"]}
+{"user": "[血18 弹2] 广场上人多呀", "reply": "多个在西南，近", "intent": "REPORT_ENEMY", "slots": ["方位西南", "数量多", "距离近"]}
+{"user": "箱子后面几个呢", "reply": "多个在后，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量多", "距离远"]}
+{"user": "通道里有人啊", "reply": "一个在左边，近", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量一", "距离近"]}
+{"user": "[血25 弹3] 开阔地有人没", "reply": "东那边两个，中", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量两", "距离中"]}
+{"user": "[血22 弹0] 出生点那边几个呀", "reply": "东南角多个，中", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量多", "距离中"]}
+{"user": "撤离点有人守啊", "reply": "两个在南，近", "intent": "REPORT_ENEMY", "slots": ["方位南", "数量两", "距离近"]}
+{"user": "补给点还剩几个呢", "reply": "西北角三个，中", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量三", "距离中"]}
+{"user": "低地那边几个呀", "reply": "左边有多个，中", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量多", "距离中"]}
+{"user": "洞口有没有人啊", "reply": "西北边有一个，近", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量一", "距离近"]}
+{"user": "隧道里几个呢", "reply": "东南面一个，挺远", "intent": "REPORT_ENEMY", "slots": ["方位东南", "数量一", "距离远"]}
+{"user": "[血7 弹0] 他们离得多远呀", "reply": "前边两个，近", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量两", "距离近"]}
+{"user": "离这儿远不远啊", "reply": "北面两个，挺近", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量两", "距离近"]}
+{"user": "敌人大概多远呢", "reply": "右那边多个，中", "intent": "REPORT_ENEMY", "slots": ["方位右", "数量多", "距离中"]}
+{"user": "还有多少没打呀", "reply": "东北那边三个，远", "intent": "REPORT_ENEMY", "slots": ["方位东北", "数量三", "距离远"]}
+{"user": "[血12 弹30] 对面剩几个啊", "reply": "三个在北边，近", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量三", "距离近"]}
+{"user": "后边还有人呀", "reply": "后那边三个，远", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离远"]}
+{"user": "旁边有人没", "reply": "前角两个，近", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量两", "距离近"]}
+{"user": "[血8 弹0] 墙后有没有人呀", "reply": "后角三个，中", "intent": "REPORT_ENEMY", "slots": ["方位后", "数量三", "距离中"]}
+{"user": "前面大概几人啊", "reply": "两个在前边，中", "intent": "REPORT_ENEMY", "slots": ["方位前", "数量两", "距离中"]}
+{"user": "近处有人呀", "reply": "多个在北，远", "intent": "REPORT_ENEMY", "slots": ["方位北", "数量多", "距离远"]}
+{"user": "[血5 弹30] 远处还有几个呢", "reply": "东角多个，近", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量多", "距离近"]}
+{"user": "他们还在高台呀", "reply": "西北面一个，挺中", "intent": "REPORT_ENEMY", "slots": ["方位西北", "数量一", "距离中"]}
+{"user": "桥下有人蹲着呀", "reply": "多个，东边，近", "intent": "REPORT_ENEMY", "slots": ["方位东", "数量多", "距离近"]}
+{"user": "人数比我们多呀", "reply": "一个在左边，近", "intent": "REPORT_ENEMY", "slots": ["方位左", "数量一", "距离近"]}

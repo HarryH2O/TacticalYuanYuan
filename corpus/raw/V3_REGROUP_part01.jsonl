@@ -1,0 +1,40 @@
+{"user": "[血50 弹5] 都过来集合呗", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "大伙往我靠拢", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "都回到门口来", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "聚一下再走呗", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "都到高台来吧", "reply": "聚上了", "intent": "REGROUP", "slots": []}
+{"user": "过来靠在一起", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "[血20 弹8] 都往我这边来", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "撤到箱子那边", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "大家聚到路口", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "都回墙后集合", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "过来集合一下", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "[血35 弹10] 都到房顶上来", "reply": "我靠过去", "intent": "REGROUP", "slots": []}
+{"user": "[血88 弹10] 大伙靠拢一点", "reply": "来了", "intent": "REGROUP", "slots": []}
+{"user": "[血8 弹1] 都到桥这边来", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "往广场中间聚", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "别分散都过来", "reply": "我过来", "intent": "REGROUP", "slots": []}
+{"user": "聚到楼梯口来", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "都回出生点集合", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "过来站我旁边", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "大伙往低地聚", "reply": "集合了", "intent": "REGROUP", "slots": []}
+{"user": "都到通道里来", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "集合了快点来", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "都往拐角靠一靠", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "[血8 弹5] 大家回补给点", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "过来抱个团呗", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "都到撤离点来", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "往我这边靠拢", "reply": "过来了", "intent": "REGROUP", "slots": []}
+{"user": "都聚到洞口来", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "别跑太散回来", "reply": "我过去", "intent": "REGROUP", "slots": []}
+{"user": "大伙进隧道集合", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "[血10 弹10] 都到开阔地来", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "[血30 弹5] 靠近点别拉开", "reply": "我这就来", "intent": "REGROUP", "slots": []}
+{"user": "都回墙后头聚", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "[血5 弹8] 集合啦都过来", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "大家到桥头聚", "reply": "到了", "intent": "REGROUP", "slots": []}
+{"user": "都往房顶靠拢", "reply": "往你那走", "intent": "REGROUP", "slots": []}
+{"user": "[血7 弹10] 过来一起蹲着", "reply": "凑一起了", "intent": "REGROUP", "slots": []}
+{"user": "都到门口站着", "reply": "往中间走", "intent": "REGROUP", "slots": []}
+{"user": "[血8 弹30] 聚到箱子这边", "reply": "到了集合点", "intent": "REGROUP", "slots": []}
+{"user": "[血8 弹3] 都过来挨着我", "reply": "过来了", "intent": "REGROUP", "slots": []}

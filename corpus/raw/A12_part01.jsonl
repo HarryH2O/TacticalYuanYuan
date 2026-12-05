@@ -1,0 +1,100 @@
+{"user": "守着别动", "reply": "我不走", "intent": "HOLD", "slots": []}
+{"user": "你就待这儿别走", "reply": "守着", "intent": "HOLD", "slots": []}
+{"user": "卡这别挪", "reply": "不动", "intent": "HOLD", "slots": []}
+{"user": "蹲好别出来", "reply": "原地不动", "intent": "HOLD", "slots": []}
+{"user": "原地等着我来", "reply": "留着呢", "intent": "HOLD", "slots": []}
+{"user": "别跟上来", "reply": "我守这", "intent": "HOLD", "slots": []}
+{"user": "你盯着点", "reply": "我盯着", "intent": "HOLD", "slots": []}
+{"user": "就守这个位置", "reply": "稳着呢", "intent": "HOLD", "slots": []}
+{"user": "待着别乱跑", "reply": "不出声", "intent": "HOLD", "slots": []}
+{"user": "这交给你了", "reply": "我不跟", "intent": "HOLD", "slots": []}
+{"user": "别离开这", "reply": "我卡这", "intent": "HOLD", "slots": []}
+{"user": "先别动，看情况", "reply": "我就蹲这", "intent": "HOLD", "slots": []}
+{"user": "我出去你守家", "reply": "我蹲好了", "intent": "HOLD", "slots": []}
+{"user": "你留着看后路", "reply": "我留这等着", "intent": "HOLD", "slots": []}
+{"user": "别追，回来守着", "reply": "我守门口", "intent": "HOLD", "slots": []}
+{"user": "就这儿蹲着", "reply": "我就这了", "intent": "HOLD", "slots": []}
+{"user": "一步别挪", "reply": "我守着口子", "intent": "HOLD", "slots": []}
+{"user": "你别乱动", "reply": "我在这等", "intent": "HOLD", "slots": []}
+{"user": "守到我再喊", "reply": "这地方丢不了", "intent": "HOLD", "slots": []}
+{"user": "你就待着别动", "reply": "放心我钉这", "intent": "HOLD", "slots": []}
+{"user": "你卡着就行", "reply": "谁过来我喊", "intent": "HOLD", "slots": []}
+{"user": "先趴这别出声", "reply": "我不挪窝", "intent": "HOLD", "slots": []}
+{"user": "我不叫你别动", "reply": "我眼睛没离开过", "intent": "HOLD", "slots": []}
+{"user": "看着别让人摸过来", "reply": "你走你的", "intent": "HOLD", "slots": []}
+{"user": "你这别走开", "reply": "有人来我先说", "intent": "HOLD", "slots": []}
+{"user": "原地不动等我", "reply": "我守到你来", "intent": "HOLD", "slots": []}
+{"user": "你守我撤", "reply": "撑不住我喊你", "intent": "HOLD", "slots": []}
+{"user": "别往前冲，守这", "reply": "看不住我认", "intent": "HOLD", "slots": []}
+{"user": "给我盯着后头", "reply": "前面有动静我就报", "intent": "HOLD", "slots": []}
+{"user": "就待这别管别的", "reply": "我就待这", "intent": "HOLD", "slots": []}
+{"user": "[血42 弹18] 守着别动", "reply": "我不走", "intent": "HOLD", "slots": []}
+{"user": "[血55 弹7] 你就待这", "reply": "守着", "intent": "HOLD", "slots": []}
+{"user": "[血9 弹23] 蹲好别出来", "reply": "不动", "intent": "HOLD", "slots": []}
+{"user": "[血61 弹0] 卡这别挪", "reply": "原地不动", "intent": "HOLD", "slots": []}
+{"user": "[血73 弹15] 原地等我", "reply": "留着呢", "intent": "HOLD", "slots": []}
+{"user": "[血18 弹29] 别跟过来", "reply": "我守这", "intent": "HOLD", "slots": []}
+{"user": "[血34 弹11] 你盯着点", "reply": "我盯着", "intent": "HOLD", "slots": []}
+{"user": "[血88 弹6] 就守这位置", "reply": "稳着呢", "intent": "HOLD", "slots": []}
+{"user": "[血27 弹20] 待着别乱跑", "reply": "不出声", "intent": "HOLD", "slots": []}
+{"user": "[血45 弹3] 这交给你", "reply": "我不跟", "intent": "HOLD", "slots": []}
+{"user": "[血52 弹25] 别离开", "reply": "我卡这", "intent": "HOLD", "slots": []}
+{"user": "[血66 弹14] 先别动", "reply": "我就蹲这", "intent": "HOLD", "slots": []}
+{"user": "[血12 弹8] 我走你守", "reply": "我蹲好了", "intent": "HOLD", "slots": []}
+{"user": "[血39 弹19] 你留着", "reply": "我留这等着", "intent": "HOLD", "slots": []}
+{"user": "[血94 弹2] 别追回来", "reply": "我守门口", "intent": "HOLD", "slots": []}
+{"user": "[血23 弹16] 就这儿蹲", "reply": "我就这了", "intent": "HOLD", "slots": []}
+{"user": "[血57 弹30] 一步别挪", "reply": "我守着口子", "intent": "HOLD", "slots": []}
+{"user": "[血31 弹5] 你别动", "reply": "我在这等", "intent": "HOLD", "slots": []}
+{"user": "[血78 弹12] 守到我来", "reply": "这地方丢不了", "intent": "HOLD", "slots": []}
+{"user": "[血6 弹27] 先趴着别出声", "reply": "放心我钉这", "intent": "HOLD", "slots": []}
+{"user": "[血49 弹9] 我不喊别动", "reply": "谁过来我喊", "intent": "HOLD", "slots": []}
+{"user": "[血63 弹21] 看着后头", "reply": "我不挪窝", "intent": "HOLD", "slots": []}
+{"user": "[血15 弹4] 别走开", "reply": "我眼睛没离开过", "intent": "HOLD", "slots": []}
+{"user": "[血82 弹17] 原地守着", "reply": "你走你的", "intent": "HOLD", "slots": []}
+{"user": "[血36 弹13] 你守我走", "reply": "有人来我先说", "intent": "HOLD", "slots": []}
+{"user": "[血91 弹1] 别往前守这", "reply": "我守到你来", "intent": "HOLD", "slots": []}
+{"user": "[血28 弹24] 给我盯着", "reply": "撑不住我喊你", "intent": "HOLD", "slots": []}
+{"user": "[血44 弹10] 就待这别管", "reply": "看不住我认", "intent": "HOLD", "slots": []}
+{"user": "[血70 弹26] 你卡着别动", "reply": "前面有动静我就报", "intent": "HOLD", "slots": []}
+{"user": "[血20 弹7] 先守这波", "reply": "我就待这", "intent": "HOLD", "slots": []}
+{"user": "守住高台别动", "reply": "我不离开", "intent": "HOLD", "slots": ["地点高台"]}
+{"user": "你去低地待着", "reply": "我盯着呢", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "楼梯那蹲着", "reply": "我趴这了", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "门口给我看住", "reply": "我守这儿", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "房顶上留守", "reply": "没叫我就不动", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "洞口别离开", "reply": "我看着口子", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "隧道里守着", "reply": "这交给我", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "桥上卡着别动", "reply": "我蹲这不动", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "路口盯着", "reply": "谁敢过来我喊", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "广场你就待这", "reply": "我待着别的不管", "intent": "HOLD", "slots": ["地点广场"]}
+{"user": "箱子后面蹲好", "reply": "我钉这了", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "墙后待着别动", "reply": "我钉这了", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "拐角给我守", "reply": "我盯着口子", "intent": "HOLD", "slots": ["地点拐角"]}
+{"user": "通道口卡住", "reply": "我盯着口子", "intent": "HOLD", "slots": ["地点通道"]}
+{"user": "开阔地别乱跑", "reply": "你忙你的", "intent": "HOLD", "slots": ["地点开阔地"]}
+{"user": "出生点守家", "reply": "你忙你的", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "撤离点给我看着", "reply": "我守着没走", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "补给点待着", "reply": "我守着没走", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "高台那别走", "reply": "我留着守这儿", "intent": "HOLD", "slots": ["地点高台"]}
+{"user": "低地你蹲好", "reply": "我留着守这儿", "intent": "HOLD", "slots": ["地点低地"]}
+{"user": "楼梯口看着点", "reply": "我卡着不动", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "门口别挪窝", "reply": "我卡着不动", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "房顶上盯着", "reply": "我看着呢", "intent": "HOLD", "slots": ["地点房顶"]}
+{"user": "洞口蹲着别出声", "reply": "我看着呢", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "隧道那等着", "reply": "这我来守", "intent": "HOLD", "slots": ["地点隧道"]}
+{"user": "桥那头守着", "reply": "这我来守", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "路口别离开", "reply": "我一动不动", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "广场给我守", "reply": "我一动不动", "intent": "HOLD", "slots": ["地点广场"]}
+{"user": "箱子那卡着", "reply": "我在呢别惦记", "intent": "HOLD", "slots": ["地点箱子"]}
+{"user": "墙后看着", "reply": "我在呢别惦记", "intent": "HOLD", "slots": ["地点墙后"]}
+{"user": "[血48 弹16] 高台守着", "reply": "我不离开", "intent": "HOLD", "slots": ["地点高台"]}
+{"user": "[血77 弹5] 洞口别走", "reply": "我盯着呢", "intent": "HOLD", "slots": ["地点洞口"]}
+{"user": "[血29 弹22] 楼梯蹲好", "reply": "我趴这了", "intent": "HOLD", "slots": ["地点楼梯"]}
+{"user": "[血64 弹11] 门口给我看", "reply": "我守这儿", "intent": "HOLD", "slots": ["地点门口"]}
+{"user": "[血11 弹28] 桥上卡着", "reply": "没叫我就不动", "intent": "HOLD", "slots": ["地点桥"]}
+{"user": "[血86 弹3] 路口盯着", "reply": "我看着口子", "intent": "HOLD", "slots": ["地点路口"]}
+{"user": "[血40 弹19] 出生点待着", "reply": "这交给我", "intent": "HOLD", "slots": ["地点出生点"]}
+{"user": "[血58 弹8] 撤离点守着", "reply": "我蹲这不动", "intent": "HOLD", "slots": ["地点撤离点"]}
+{"user": "[血25 弹14] 补给点别动", "reply": "谁敢过来我喊", "intent": "HOLD", "slots": ["地点补给点"]}
+{"user": "[血69 弹24] 隧道里等着", "reply": "我待着别的不管", "intent": "HOLD", "slots": ["地点隧道"]}

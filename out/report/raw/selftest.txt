@@ -1,0 +1,29 @@
+== 加载模型 ==
+  参数规模 d=384 L=12 nh=12 nkv=2 hd=32 inter=1152 vocab=8302
+  加载耗时 44 ms
+
+== 数值对齐 ==
+  step  0 tok=    2 argmax ref=  628 got=  628 OK   max|Δ|=0.00000
+  step  1 tok=    5 argmax ref=  544 got=  544 OK   max|Δ|=0.00001
+  step  2 tok=  310 argmax ref=   12 got=   12 OK   max|Δ|=0.00001
+  step  3 tok=  500 argmax ref=  445 got=  445 OK   max|Δ|=0.00001
+  step  4 tok= 1200 argmax ref=  375 got=  375 OK   max|Δ|=0.00001
+  step  5 tok=   13 argmax ref=    4 got=    4 OK   max|Δ|=0.00001
+  step  6 tok= 3300 argmax ref= 5414 got= 5414 OK   max|Δ|=0.00001
+  step  7 tok= 5000 argmax ref= 1283 got= 1283 OK   max|Δ|=0.00004
+  step  8 tok=    7 argmax ref= 3529 got= 3529 OK   max|Δ|=0.00002
+  step  9 tok=  900 argmax ref=   12 got=   12 OK   max|Δ|=0.00001
+  step 10 tok= 1000 argmax ref=   15 got=   15 OK   max|Δ|=0.00001
+  step 11 tok=   14 argmax ref=    4 got=    4 OK   max|Δ|=0.00001
+  step 12 tok= 6000 argmax ref=   12 got=   12 OK   max|Δ|=0.00002
+  worst max|Δ| = 0.00004 (step 7), worst rel = 0.0068
+  top1 不一致 0 / 13
+  结论: PASS
+
+== 单线程性能 ==
+  解码 65 次（5 轮 × 13 token）平均 1.528 ms/token
+  20 token 回复预计 30.6 ms
+  堆占用 加载前 54 MB → 生成后 54 MB
+
+[stderr]
+WARNING: Using incubator modules: jdk.incubator.vector
